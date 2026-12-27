@@ -1,0 +1,79 @@
+{
+  "month": "2026-11",
+  "updated_at": "2026-12-01T09:00:00+08:00",
+  "count": 4,
+  "articles": [
+    {
+      "id": "demo-arch-01",
+      "url": "https://techcrunch.com/category/artificial-intelligence/",
+      "source": "TechCrunch AI",
+      "source_lang": "EN",
+      "category": "商業動態",
+      "published_at": "2026-11-28T10:15:00+08:00",
+      "title_orig": "Enterprise AI budgets shift from pilot experiments to measurable ROI workflows",
+      "summary_orig": "Chief information officers report trimming scattered AI proofs of concept in favor of fewer, deeply integrated production workflows.",
+      "title_yue": "企業 AI 預算由「試玩 PoC」轉向講求實際回報嘅核心流程",
+      "summary_yue": "唔少企業 CIO 表示已經收緊零散嘅 AI 試驗項目，改為集中資源落去幾個真係省到時間、睇到實際 ROI 嘅生產流程。",
+      "key_points_yue": [
+        "散彈式 PoC 好難批預算，必須有清晰量度指標",
+        "整合現有 ERP / CRM 比獨立 chatbot 更容易留存用戶"
+      ],
+      "translation_engine": "demo-cantonese",
+      "is_demo": true
+    },
+    {
+      "id": "demo-arch-02",
+      "url": "https://www.theverge.com/ai-artificial-intelligence",
+      "source": "The Verge",
+      "source_lang": "EN",
+      "category": "開發工具",
+      "published_at": "2026-11-22T19:40:00+08:00",
+      "title_orig": "Browser-based developer sandboxes gain faster cold starts and offline caching",
+      "summary_orig": "WebAssembly-powered dev environments continue narrowing the gap with local machines for prototyping and reviewing small repos.",
+      "title_yue": "瀏覽器開發沙盒冷啟動越嚟越快，快速試 code 唔使再裝一大堆嘢",
+      "summary_yue": "靠 WebAssembly 推動嘅雲端同瀏覽器開發環境進步明顯，開 repo 做 demo 或者 review 細專案已經幾接近本機速度。",
+      "key_points_yue": [
+        "新同事一撳連結即刻試到專案，省卻環境設定時間",
+        "大型編譯任務仍然較適合用返本機或遠端 Linux VM"
+      ],
+      "translation_engine": "demo-cantonese",
+      "is_demo": true
+    },
+    {
+      "id": "demo-arch-03",
+      "url": "https://www.itmedia.co.jp/news/",
+      "source": "ITmedia AI+",
+      "source_lang": "JA",
+      "category": "硬件晶片",
+      "published_at": "2026-11-16T08:30:00+08:00",
+      "title_orig": "省電力エッジAI端末の普及で工場・小売りの現場解析が加速",
+      "summary_orig": "Low-power edge AI devices are seeing broader adoption across factories and retail stores to handle real-time inspection without streaming raw video to the cloud.",
+      "title_yue": "低功耗 Edge AI 裝置普及，工廠同零售鋪頭直接喺現場做即時分析",
+      "summary_yue": "新一代省電邊緣運算晶片令工廠檢查同零售人流統計唔使再將全部影片上傳上雲端，既慳頻寬又少咗私隱顧慮。",
+      "key_points_yue": [
+        "即時檢測延遲更低，斷網都可以繼續運作",
+        "唔上傳原始畫面，更容易符合私隱法規"
+      ],
+      "translation_engine": "demo-cantonese",
+      "is_demo": true
+    },
+    {
+      "id": "demo-arch-04",
+      "url": "https://www.ithome.com.tw/",
+      "source": "iThome",
+      "source_lang": "ZH",
+      "category": "網絡安全",
+      "published_at": "2026-11-09T16:05:00+08:00",
+      "title_orig": "企業強化自動化備份演練，縮短勒索軟體復原時間",
+      "summary_orig": "Security teams are scheduling regular restore drills and immutable off-site backups to verify recovery procedures before an incident occurs.",
+      "title_yue": "企業定期做自動備份還原演練，確保真係中勒索軟體都救得返",
+      "summary_yue": "越嚟越多 IT 團隊發現「有備份」唔等於「還原到」，因此開始定期排程自動還原測試，兼且留一份離線或唯讀雲端複本保底。",
+      "key_points_yue": [
+        "定期做還原演練先搵到設定甩漏",
+        "將超舊但有用嘅資料同步留底去 Google Drive 等獨立空間更穩陣"
+      ],
+      "translation_engine": "demo-cantonese",
+      "is_demo": true
+    }
+  ]
+}

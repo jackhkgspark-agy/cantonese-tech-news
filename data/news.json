@@ -1,0 +1,168 @@
+{
+  "updated_at": "2026-12-27T08:00:00+08:00",
+  "translation_engine": "demo-cantonese (Gemini API ready)",
+  "archive_after_days": 30,
+  "total_active": 8,
+  "available_months": [
+    {
+      "month": "2026-11",
+      "file": "data/archive/2026-11.json",
+      "count": 4,
+      "updated_at": "2026-12-01T09:00:00+08:00"
+    }
+  ],
+  "articles": [
+    {
+      "id": "demo-en-01",
+      "url": "https://news.ycombinator.com/",
+      "source": "Hacker News (AI)",
+      "source_lang": "EN",
+      "category": "AI 模型",
+      "published_at": "2026-12-27T07:40:00+08:00",
+      "title_orig": "Lightweight reasoning models now run smoothly on laptops with 16GB RAM",
+      "summary_orig": "Developers on Hacker News discuss quantized small reasoning models delivering strong coding and tool-use benchmarks locally without cloud GPU costs.",
+      "title_yue": "輕量推理 AI 模型突破，16GB RAM 手提電腦都可以順暢離線跑",
+      "summary_yue": "Hacker News 開發者熱議新一代量化小型推理模型，唔使駁雲端 GPU、冇月費壓力，喺普通 16GB 記憶體 laptop 都做到穩定寫 code 同埋 tool-use 任務，特別啱注重私隱嘅個人同細團隊。",
+      "key_points_yue": [
+        "量化後佔用記憶體大減，普通文書或開發機都頂得順",
+        "簡單寫 code 同文件總結速度接近雲端細模型",
+        "完全本機運作，公司內部資料唔使送上第三方 API"
+      ],
+      "translation_engine": "demo-cantonese",
+      "is_demo": true
+    },
+    {
+      "id": "demo-ja-01",
+      "url": "https://www.itmedia.co.jp/news/",
+      "source": "ITmedia AI+",
+      "source_lang": "JA",
+      "category": "AI 模型",
+      "published_at": "2026-12-27T06:55:00+08:00",
+      "title_orig": "日本企業で進む社内ドキュメント検索RAGの実運用、最大の課題は精度よりデータ整備",
+      "summary_orig": "Japanese enterprise surveys show that data hygiene, access permissions, and stale PDFs remain bigger bottlenecks for internal RAG search than LLM model selection.",
+      "title_yue": "日本企業導入 RAG 內部搜尋，最大難題原來唔係 AI 模型而係「執資料」",
+      "summary_yue": "日本企業調查顯示，好多公司部署內部文件 RAG 搜尋之後先發現，真正拖慢成效嘅唔係揀邊個 LLM，而係舊 PDF 版本混亂、權限設定唔清同埋資料冇定期更新。",
+      "key_points_yue": [
+        "比起再換貴啲嘅模型，清走過期文件更能即時提升準確度",
+        "部門權限同步係企業版 RAG 落地嘅主要關卡",
+        "越嚟越多團隊改為先建立簡單知識庫規範再接 Agent"
+      ],
+      "translation_engine": "demo-cantonese",
+      "is_demo": true
+    },
+    {
+      "id": "demo-ko-01",
+      "url": "https://news.hada.io/",
+      "source": "GeekNews Korea",
+      "source_lang": "KO",
+      "category": "開發工具",
+      "published_at": "2026-12-27T05:30:00+08:00",
+      "title_orig": "AI 코딩 에이전트 도입 후 코드 리뷰 병목 현상을 줄이는 팀 운영 전략",
+      "summary_orig": "Engineering teams report that AI coding agents accelerate PR creation, creating new bottlenecks in code review unless automated checks and smaller PR budgets are enforced.",
+      "title_yue": "用咗 AI Agent 寫 code 快咗，但點樣解決 Code Review 塞車問題？",
+      "summary_yue": "韓國開發者社群分享實戰經驗：自從引入 AI coding agent 之後，開 PR 嘅速度急升，結果反而令資深工程師審 code 審到爆棚。有效做法係拆細 PR 體積，同埋交畀 CI 自動做第一輪安全同風格檢查。",
+      "key_points_yue": [
+        "PR 越細越易審，限制每次改動範圍可大幅減低漏 bug 風險",
+        "將 lint、單元測試同基本安全掃描前移至自動 workflow",
+        "人類工程師集中睇架構設計同商業邏輯，唔好逐行捉錯字"
+      ],
+      "translation_engine": "demo-cantonese",
+      "is_demo": true
+    },
+    {
+      "id": "demo-en-02",
+      "url": "https://www.bleepingcomputer.com/",
+      "source": "BleepingComputer",
+      "source_lang": "EN",
+      "category": "網絡安全",
+      "published_at": "2026-12-26T22:15:00+08:00",
+      "title_orig": "Malicious browser extensions masquerading as AI summarizers harvest session tokens",
+      "summary_orig": "Security researchers warn about newly spotted browser extensions posing as free AI reading assistants that silently exfiltrate cookies and OAuth tokens.",
+      "title_yue": "扮成免費 AI 摘要工具嘅瀏覽器插件，暗中偷取登入 Token",
+      "summary_yue": "資安研究員發現有幾款偽裝做「AI 網頁總結」嘅 browser extension，要求過大網站存取權限，喺背景靜雞雞拎走用戶 cookie 同 OAuth token，提醒大家裝插件前要睇清楚開發者同權限範圍。",
+      "key_points_yue": [
+        "避免安裝要求讀取「所有網站資料」嘅冷門 AI 插件",
+        "如懷疑中招，即時移除插件並登出重設主要帳戶 session",
+        "敏感開發者帳戶建議開硬體金鑰或 passkey 2FA"
+      ],
+      "translation_engine": "demo-cantonese",
+      "is_demo": true
+    },
+    {
+      "id": "demo-zh-01",
+      "url": "https://www.ithome.com.tw/",
+      "source": "iThome",
+      "source_lang": "ZH",
+      "category": "開源",
+      "published_at": "2026-12-26T18:45:00+08:00",
+      "title_orig": "開源資料庫工具強化向量檢索支援，讓中小團隊免額外架設向量資料庫",
+      "summary_orig": "Mainstream open-source relational databases continue adding built-in hybrid keyword and vector search features to simplify production architectures.",
+      "title_yue": "主流開源資料庫內建向量搜尋，細團隊唔使特登再起一套 Vector DB",
+      "summary_yue": "越嚟越多開源關聯式資料庫直接強化關鍵字加向量嘅混合搜尋效能，中小 IT 團隊用返現有資料庫就可以搞掂大部分語意搜尋場景，減少維運同備份成本。",
+      "key_points_yue": [
+        "少咗獨立系統，資料同步同交易一致性簡單好多",
+        "幾百萬筆以下資料量嘅查詢延遲已夠一般商業應用",
+        "團隊可以專注做應用體驗，唔使花時間養多一套服務"
+      ],
+      "translation_engine": "demo-cantonese",
+      "is_demo": true
+    },
+    {
+      "id": "demo-en-03",
+      "url": "https://arstechnica.com/",
+      "source": "Ars Technica",
+      "source_lang": "EN",
+      "category": "硬件晶片",
+      "published_at": "2026-12-25T21:10:00+08:00",
+      "title_orig": "High-bandwidth memory supply remains the key constraint for next-gen AI accelerators",
+      "summary_orig": "Even as compute density climbs on new silicon, analysts note that HBM packaging capacity and power delivery increasingly dictate real-world inference throughput.",
+      "title_yue": "新一代 AI 晶片仲係卡住喺 HBM 記憶體供應同埋散熱電力",
+      "summary_yue": "雖然晶片運算密度越做越高，但分析指出真正決定 AI 推理速度同出貨量嘅樽頸，越嚟越集中喺高頻寬記憶體（HBM）封裝產能同埋機房電力供應。",
+      "key_points_yue": [
+        "LLM 推理好多時候係受限於記憶體頻寬，唔單止算力",
+        "雲端服務商開始更注重每瓦效能（performance per watt）",
+        "專用推理晶片競爭加劇，長遠有望拉低 API 成本"
+      ],
+      "translation_engine": "demo-cantonese",
+      "is_demo": true
+    },
+    {
+      "id": "demo-ja-02",
+      "url": "https://www.publickey1.jp/",
+      "source": "Publickey",
+      "source_lang": "JA",
+      "category": "開發工具",
+      "published_at": "2026-12-24T14:20:00+08:00",
+      "title_orig": "GitHub Actionsを活用した小規模サイトの自動更新と静的ホスティング事例",
+      "summary_orig": "Small engineering teams increasingly pair static site generators with scheduled GitHub Actions jobs to eliminate always-on servers and cut hosting bills to zero.",
+      "title_yue": "細網站點樣用 GitHub Actions 加靜態託管做到零伺服器成本自動更新？",
+      "summary_yue": "越嚟越多獨立開發者同細團隊改用 GitHub Pages 配搭 GitHub Actions 定時排程，自動抓資料、產生 JSON 同埋更新網頁，唔使再租長開 server，保養同電費成本幾乎係零。",
+      "key_points_yue": [
+        "內容存成 JSON/Markdown 放喺 repo，自帶版本歷史紀錄",
+        "配合免費定時排程同手動 workflow_dispatch 已經夠每日用",
+        "安全做法係將 API Key 全部收埋喺 GitHub Secrets"
+      ],
+      "translation_engine": "demo-cantonese",
+      "is_demo": true
+    },
+    {
+      "id": "demo-zh-02",
+      "url": "https://www.inside.com.tw/",
+      "source": "INSIDE 硬塞的",
+      "source_lang": "ZH",
+      "category": "商業動態",
+      "published_at": "2026-12-23T11:05:00+08:00",
+      "title_orig": "SaaS 企業從單純賣帳號轉向「成果導向」收費模式",
+      "summary_orig": "As AI automates routine tasks, software vendors are experimenting with hybrid subscription and outcome-based pricing tied to resolved tickets or completed workflows.",
+      "title_yue": "AI 搶做重複工作，SaaS 軟體開始由「人頭月費」改行按成果收費",
+      "summary_yue": "隨住 AI 自動處理越嚟越多客服同文書流程，客戶未必需要咁多帳號位，唔少 B2B 軟體商開始試推「底薪加按完成單量收費」嘅混合定價，睇下邊種先留得住客。",
+      "key_points_yue": [
+        "傳統 per-seat 收費模式喺自動化時代正面對增長壓力",
+        "企業客戶傾向為「真正解決咗幾多問題」而埋單",
+        "供應商需要更透明嘅用量監測同成本上限機制"
+      ],
+      "translation_engine": "demo-cantonese",
+      "is_demo": true
+    }
+  ]
+}

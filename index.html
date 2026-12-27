@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI・IT 廣東話日報 — 每日全球科技新聞廣東話速報</title>
+  <meta name="description" content="將全球英文、日文、韓文、中文 AI 同 IT 新聞自動譯成自然香港廣東話，支援即時 Refresh、舊聞保留搜尋，同埋 Google Drive 歸檔備份。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="utility-bar">
+    <div class="container utility-inner">
+      <div class="utility-date">
+        <span id="hk-date-display">載入香港日期中…</span>
+        <span aria-hidden="true">·</span>
+        <span id="engine-badge">翻譯引擎：初始化中</span>
+      </div>
+      <div class="utility-controls">
+        <div class="lang-toggle" role="group" aria-label="語言顯示模式">
+          <button type="button" class="lang-btn active" data-view-mode="yue" id="mode-yue">廣東話</button>
+          <button type="button" class="lang-btn" data-view-mode="bilingual" id="mode-bilingual">雙語對照</button>
+          <button type="button" class="lang-btn" data-view-mode="orig" id="mode-orig">原文</button>
+        </div>
+        <button type="button" class="icon-btn" id="theme-toggle-btn" title="切換深色／淺色模式">深色</button>
+        <button type="button" class="icon-btn" id="settings-open-btn" title="設定來源、API Key 同 GitHub Actions">設定</button>
+      </div>
+    </div>
+  </div>
+
+  <header class="masthead">
+    <div class="container masthead-inner">
+      <div>
+        <p class="brand-kicker">Hong Kong Cantonese Tech Edition</p>
+        <h1 class="masthead-title">AI・IT 廣東話日報</h1>
+        <p class="masthead-subtitle">任何語言（EN / JA / KO / ZH）嘅科技新聞，自動變做自然香港廣東話；舊聞長留、太舊歸檔 Google Drive。</p>
+      </div>
+      <div class="masthead-actions">
+        <div class="refresh-group">
+          <button type="button" class="btn btn-primary" id="refresh-live-btn">
+            <span id="refresh-icon" aria-hidden="true">↻</span>
+            <span>即時 Refresh</span>
+          </button>
+          <button type="button" class="btn btn-secondary" id="trigger-actions-btn" title="觸發 GitHub Actions workflow 永久更新 Repo">
+            <span>更新 GitHub</span>
+          </button>
+        </div>
+        <p class="last-updated" id="last-updated-text">上次更新：--</p>
+      </div>
+    </div>
+  </header>
+
+  <nav class="nav-strip" aria-label="主導覽">
+    <div class="container nav-inner">
+      <div class="tabs" role="tablist">
+        <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-tab="today" id="tab-today">
+          今日焦點 <span class="tab-count" id="count-today">0</span>
+        </button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="archive" id="tab-archive">
+          舊聞庫 <span class="tab-count" id="count-archive">0</span>
+        </button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="saved" id="tab-saved">
+          已收藏 <span class="tab-count" id="count-saved">0</span>
+        </button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="gdrive" id="tab-gdrive">
+          Google Drive 歸檔
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container">
+    <div id="status-banner" class="status-banner" hidden>
+      <span id="status-banner-text"></span>
+      <button type="button" class="btn btn-ghost btn-sm" id="status-banner-close">收埋</button>
+    </div>
+
+    <section id="filter-bar" class="filter-bar" aria-label="篩選與搜尋">
+      <div class="chip-row" id="category-chips">
+        <button type="button" class="chip active" data-category="ALL">全部</button>
+        <button type="button" class="chip" data-category="AI 模型">AI 模型</button>
+        <button type="button" class="chip" data-category="開發工具">開發工具</button>
+        <button type="button" class="chip" data-category="硬件晶片">硬件晶片</button>
+        <button type="button" class="chip" data-category="網絡安全">網絡安全</button>
+        <button type="button" class="chip" data-category="商業動態">商業動態</button>
+        <button type="button" class="chip" data-category="開源">開源</button>
+      </div>
+      <div class="search-controls">
+        <label class="sr-only" for="lang-filter">原文語言</label>
+        <select id="lang-filter" class="select-input">
+          <option value="ALL">全部語言</option>
+          <option value="EN">EN 英文</option>
+          <option value="JA">JA 日文</option>
+          <option value="KO">KO 韓文</option>
+          <option value="ZH">ZH 中文</option>
+        </select>
+        <label class="sr-only" for="search-input">搜尋新聞</label>
+        <input id="search-input" type="search" class="search-input" placeholder="搜尋廣東話或原文關鍵字…" />
+      </div>
+    </section>
+  </div>
+
+  <main class="container">
+    <section id="view-feed"></section>
+    <section id="view-gdrive" hidden></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>AI・IT 廣東話日報 · 專為 GitHub Pages + GitHub Actions 設計</span>
+      <span>API Key 同收藏只會存喺你本機瀏覽器 `localStorage`，唔會上傳去其他伺服器。</span>
+    </div>
+  </footer>
+
+  <!-- Article Reader Drawer -->
+  <div id="article-backdrop" class="backdrop" aria-hidden="true">
+    <div class="drawer" role="dialog" aria-modal="true" aria-labelledby="reader-title">
+      <div class="drawer-header">
+        <div class="card-meta" style="margin-bottom:0" id="reader-meta"></div>
+        <button type="button" class="icon-btn" id="reader-close-btn">關閉</button>
+      </div>
+      <div class="drawer-body">
+        <h2 id="reader-title" class="drawer-title"></h2>
+        <p id="reader-summary" class="lead-summary" style="margin-bottom:0"></p>
+        <div id="reader-takeaways-wrap">
+          <p class="takeaways-title">重點速睇</p>
+          <ul id="reader-takeaways" class="takeaways-list"></ul>
+        </div>
+        <div id="reader-orig-box" class="orig-box">
+          <h4>原文對照 (<span id="reader-orig-lang">EN</span>)</h4>
+          <p><strong id="reader-orig-title"></strong></p>
+          <p id="reader-orig-summary"></p>
+        </div>
+      </div>
+      <div class="drawer-footer">
+        <div class="footer-actions">
+          <button type="button" class="btn btn-secondary btn-sm" id="reader-bookmark-btn">收藏</button>
+          <button type="button" class="btn btn-secondary btn-sm" id="reader-copy-btn">複製廣東話摘要</button>
+        </div>
+        <a id="reader-source-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">去原文網站 ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Settings Drawer -->
+  <div id="settings-backdrop" class="backdrop" aria-hidden="true">
+    <div class="drawer" role="dialog" aria-modal="true" aria-labelledby="settings-title">
+      <div class="drawer-header">
+        <h2 id="settings-title" class="panel-title" style="margin:0">網站設定</h2>
+        <button type="button" class="icon-btn" id="settings-close-btn">關閉</button>
+      </div>
+      <div class="drawer-body">
+        <div class="field">
+          <label for="setting-gemini-key">Gemini API Key（即時 Refresh 用，選填）</label>
+          <input id="setting-gemini-key" type="password" class="text-input" placeholder="AIza..." autocomplete="off" />
+          <p class="field-hint">填入後，喺網頁撳「即時 Refresh」就會直接用 Gemini 將任何語言新聞譯做地道香港廣東話。唔填就會自動轉用免費 Google Translate `yue` 後備。</p>
+        </div>
+
+        <hr class="section-divider" />
+
+        <div class="field-row">
+          <div class="field">
+            <label for="setting-gh-repo">GitHub Repo（觸發更新用）</label>
+            <input id="setting-gh-repo" type="text" class="text-input" placeholder="username/cantonese-tech-news" />
+          </div>
+          <div class="field">
+            <label for="setting-gh-branch">分支名稱</label>
+            <input id="setting-gh-branch" type="text" class="text-input" value="main" />
+          </div>
+        </div>
+        <div class="field">
+          <label for="setting-gh-token">GitHub Fine-grained PAT（只存瀏覽器）</label>
+          <input id="setting-gh-token" type="password" class="text-input" placeholder="github_pat_..." autocomplete="off" />
+          <p class="field-hint">需要給予該 Repo 嘅 `Actions: Read and write` 權限，咁就可以喺網站一撳「更新 GitHub」遠端觸發 `fetch-news.yml`。</p>
+        </div>
+
+        <hr class="section-divider" />
+
+        <div class="field-row">
+          <div class="field">
+            <label for="setting-archive-days">幾多日當「太舊」要歸檔？</label>
+            <select id="setting-archive-days" class="select-input">
+              <option value="7">超過 7 日</option>
+              <option value="14">超過 14 日</option>
+              <option value="30" selected>超過 30 日</option>
+              <option value="60">超過 60 日</option>
+              <option value="90">超過 90 日</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="setting-gdrive-folder">Google Drive 資料夾連結（備忘）</label>
+            <input id="setting-gdrive-folder" type="url" class="text-input" placeholder="https://drive.google.com/drive/folders/..." />
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="setting-custom-rss">自訂 RSS 來源（每行一條，選填）</label>
+          <textarea id="setting-custom-rss" rows="3" class="textarea-input" placeholder="https://techcrunch.com/category/artificial-intelligence/feed/&#10;https://rss.itmedia.co.jp/rss/2.0/aiplus.xml"></textarea>
+          <p class="field-hint">即時 Refresh 會優先拉取 Hacker News AI，並透過 `rss2json` 讀取以下自訂 RSS（支援英文、日文、韓文、中文等）。</p>
+        </div>
+
+        <button type="button" class="btn btn-secondary btn-sm" id="clear-cache-btn" style="align-self:flex-start">清除本機暫存嘅即時新聞</button>
+      </div>
+      <div class="drawer-footer">
+        <span class="field-hint">所有設定只存放於此裝置</span>
+        <button type="button" class="btn btn-primary btn-sm" id="settings-save-btn">儲存設定</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+name: Archive Old News to Google Drive
+
+on:
+  schedule:
+    # 每月 1 號香港時間 09:00 自動將舊聞歸檔上 Google Drive (UTC 01:00)
+    - cron: "0 1 1 * *"
+  workflow_dispatch:
+    inputs:
+      prune_local:
+        description: "上傳 Google Drive 後係咪順便移除 repo 入面超舊檔案？(true/false)"
+        required: false
+        default: "false"
+
+permissions:
+  contents: write
+
+jobs:
+  archive-gdrive:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r scripts/requirements.txt
+
+      - name: Export and upload monthly archives to Google Drive
+        env:
+          GDRIVE_FOLDER_ID: ${{ secrets.GDRIVE_FOLDER_ID }}
+          GDRIVE_CLIENT_ID: ${{ secrets.GDRIVE_CLIENT_ID }}
+          GDRIVE_CLIENT_SECRET: ${{ secrets.GDRIVE_CLIENT_SECRET }}
+          GDRIVE_REFRESH_TOKEN: ${{ secrets.GDRIVE_REFRESH_TOKEN }}
+          GDRIVE_SERVICE_ACCOUNT_JSON: ${{ secrets.GDRIVE_SERVICE_ACCOUNT_JSON }}
+          PRUNE_ARCHIVED_LOCAL: ${{ github.event.inputs.prune_local || vars.PRUNE_ARCHIVED_LOCAL || 'false' }}
+          KEEP_LOCAL_MONTHS: ${{ vars.KEEP_LOCAL_MONTHS || '3' }}
+        run: python scripts/archive_to_gdrive.py
+
+      - name: Commit updated Google Drive index
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/gdrive-index.json data/archive/
+          if git diff --staged --quiet; then
+            echo "No archive changes."
+            exit 0
+          fi
+          git commit -m "chore: archive old news to Google Drive ($(date -u +'%Y-%m-%d'))"
+          git push
