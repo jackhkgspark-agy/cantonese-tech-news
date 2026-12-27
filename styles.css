@@ -389,6 +389,11 @@ button {
   gap: 12px;
 }
 
+.status-banner[hidden],
+[hidden] {
+  display: none !important;
+}
+
 .status-banner.success {
   border-color: color-mix(in srgb, var(--jade) 40%, transparent);
   background: var(--jade-soft);

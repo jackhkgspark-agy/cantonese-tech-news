@@ -142,7 +142,10 @@
     push(state.archiveArticles);
     push(state.activeArticles);
     push(state.liveArticles);
-    return Array.from(map.values()).sort(
+    const all = Array.from(map.values());
+    const real = all.filter((item) => !item.is_demo);
+    const chosen = real.length > 0 ? real : all;
+    return chosen.sort(
       (a, b) => new Date(b.published_at || 0) - new Date(a.published_at || 0)
     );
   }
@@ -708,46 +711,73 @@
     try {
       const fetched = [];
 
-      // 1. Hacker News Algolia API (CORS friendly, no API key required)
-      const hnResp = await fetch(
-        "https://hn.algolia.com/api/v1/search_by_date?query=AI%20OR%20LLM%20OR%20OpenAI%20OR%20Claude%20OR%20Gemini&tags=story&hitsPerPage=8"
-      );
-      if (hnResp.ok) {
-        const hnData = await hnResp.json();
-        for (const hit of hnData.hits || []) {
-          if (!hit.title) continue;
-          const url = hit.url || `https://news.ycombinator.com/item?id=${hit.objectID}`;
-          fetched.push({
-            id: `hn-${hit.objectID}`,
-            url,
-            source: "Hacker News (AI)",
-            source_lang: "EN",
-            category: "AI 模型",
-            published_at: hit.created_at || new Date().toISOString(),
-            title_orig: hit.title,
-            summary_orig: `Hacker News 熱門討論（${hit.points || 0} 分，${hit.num_comments || 0} 條留言）。`,
-            title_yue: hit.title,
-            summary_yue: `Hacker News 熱門討論（${hit.points || 0} 分，${hit.num_comments || 0} 條留言）。`,
-            key_points_yue: [],
-            is_demo: false,
-          });
+      // 1. Hacker News Algolia API (fresh AI + front page stories, CORS friendly)
+      const hnEndpoints = [
+        {
+          url: "https://hn.algolia.com/api/v1/search_by_date?query=AI&tags=story&hitsPerPage=6",
+          source: "Hacker News (AI)",
+          category: "AI 模型",
+        },
+        {
+          url: "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=4",
+          source: "Hacker News 頭條",
+          category: "開發工具",
+        },
+      ];
+
+      for (const ep of hnEndpoints) {
+        try {
+          const hnResp = await fetch(ep.url);
+          if (!hnResp.ok) continue;
+          const hnData = await hnResp.json();
+          for (const hit of hnData.hits || []) {
+            if (!hit.title) continue;
+            const url = hit.url || `https://news.ycombinator.com/item?id=${hit.objectID}`;
+            fetched.push({
+              id: `hn-${hit.objectID}`,
+              url,
+              source: ep.source,
+              source_lang: "EN",
+              category: ep.category,
+              published_at: hit.created_at || new Date().toISOString(),
+              title_orig: hit.title,
+              summary_orig: `Hacker News discussion (${hit.points || 0} points, ${hit.num_comments || 0} comments).`,
+              title_yue: hit.title,
+              summary_yue: `Hacker News 熱門討論（${hit.points || 0} 分，${hit.num_comments || 0} 條留言）。`,
+              key_points_yue: [],
+              is_demo: false,
+            });
+          }
+        } catch {
+          // Continue with remaining sources
         }
       }
 
-      // 2. Optional user-configured RSS feeds via rss2json
-      const rssLines = (state.settings.customRss || "")
+      // 2. Multilingual RSS feeds via rss2json (defaults when customRss is empty)
+      const defaultRss = [
+        { url: "https://techcrunch.com/category/artificial-intelligence/feed/", name: "TechCrunch AI", lang: "EN", category: "AI 模型" },
+        { url: "https://rss.itmedia.co.jp/rss/2.0/aiplus.xml", name: "ITmedia AI+", lang: "JA", category: "AI 模型" },
+        { url: "https://www.ithome.com.tw/rss", name: "iThome", lang: "ZH", category: "開源" },
+        { url: "https://news.hada.io/rss/news", name: "GeekNews Korea", lang: "KO", category: "開發工具" },
+      ];
+
+      const customLines = (state.settings.customRss || "")
         .split(/\r?\n/)
         .map((s) => s.trim())
         .filter(Boolean)
-        .slice(0, 4);
+        .slice(0, 4)
+        .map((url) => ({ url, name: "", lang: "", category: "AI 模型" }));
 
-      for (const rssUrl of rssLines) {
+      const rssTargets = customLines.length ? customLines : defaultRss;
+
+      for (const feedCfg of rssTargets) {
         try {
-          const r = await fetch(`https://api.rss2json.com/v1/api.json?rss_url=${encodeURIComponent(rssUrl)}`);
+          const r = await fetch(`https://api.rss2json.com/v1/api.json?rss_url=${encodeURIComponent(feedCfg.url)}`);
           if (!r.ok) continue;
           const data = await r.json();
-          const feedTitle = data.feed?.title || "自訂 RSS";
-          for (const entry of (data.items || []).slice(0, 4)) {
+          if (data.status && data.status !== "ok") continue;
+          const feedTitle = feedCfg.name || data.feed?.title || "自訂 RSS";
+          for (const entry of (data.items || []).slice(0, 3)) {
             const plain = String(entry.description || "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim().slice(0, 260);
             const rawKey = entry.link || entry.title || "";
             let hash = 2166136261;
@@ -755,13 +785,14 @@
               hash ^= rawKey.charCodeAt(i);
               hash = Math.imul(hash, 16777619);
             }
+            const detectedLang = feedCfg.lang || (/[\u3040-\u30ff]/.test(entry.title || "") ? "JA" : /[\uac00-\ud7af]/.test(entry.title || "") ? "KO" : /[\u4e00-\u9fff]/.test(entry.title || "") ? "ZH" : "EN");
             fetched.push({
               id: `rss-${(hash >>> 0).toString(16)}`,
-              url: entry.link || rssUrl,
+              url: entry.link || feedCfg.url,
               source: feedTitle,
-              source_lang: /[\u3040-\u30ff]/.test(entry.title || "") ? "JA" : /[\uac00-\ud7af]/.test(entry.title || "") ? "KO" : /[\u4e00-\u9fff]/.test(entry.title || "") ? "ZH" : "EN",
-              category: "AI 模型",
-              published_at: entry.pubDate ? new Date(entry.pubDate).toISOString() : new Date().toISOString(),
+              source_lang: detectedLang,
+              category: feedCfg.category || "AI 模型",
+              published_at: entry.pubDate ? new Date(entry.pubDate.replace(" ", "T") + (entry.pubDate.includes("Z") || entry.pubDate.includes("+") ? "" : "Z")).toISOString() : new Date().toISOString(),
               title_orig: entry.title || "",
               summary_orig: plain || entry.title || "",
               title_yue: entry.title || "",
@@ -779,48 +810,57 @@
         throw new Error("暫時無法連接外部新聞 API，請稍後再試或改用 GitHub Actions。");
       }
 
-      let translated = fetched;
+      // Deduplicate fetched batch
+      const uniq = new Map();
+      for (const item of fetched) {
+        if (!uniq.has(item.id)) uniq.set(item.id, item);
+      }
+      const deduped = Array.from(uniq.values());
+
+      let translated = deduped;
       let engine = "google-yue (browser)";
 
-      if (state.settings.geminiKey) {
-        try {
-          translated = await translateWithGemini(fetched, state.settings.geminiKey);
-          engine = "gemini-2.5-flash (browser)";
-        } catch {
-          // Fall back to Google Translate yue
-          translated = await Promise.all(
-            fetched.map(async (item) => {
-              try {
-                const t = await translateWithGoogleYue(item.title_orig);
-                return { ...item, title_yue: t || item.title_orig, translation_engine: "google-yue (fallback)" };
-              } catch {
-                return { ...item, translation_engine: "untranslated" };
-              }
-            })
-          );
-          engine = "google-yue (fallback)";
-        }
-      } else {
-        translated = await Promise.all(
-          fetched.map(async (item) => {
+      const translateFallbackAll = async (list, label) =>
+        Promise.all(
+          list.map(async (item) => {
             try {
-              const t = await translateWithGoogleYue(item.title_orig);
-              return { ...item, title_yue: t || item.title_orig, translation_engine: "google-yue (browser)" };
+              const titleYue = await translateWithGoogleYue(item.title_orig);
+              const isShortHn = item.summary_orig.startsWith("Hacker News discussion");
+              const summaryYue = isShortHn
+                ? item.summary_yue
+                : await translateWithGoogleYue(item.summary_orig).catch(() => item.summary_orig);
+              return {
+                ...item,
+                title_yue: titleYue || item.title_orig,
+                summary_yue: summaryYue || item.summary_orig,
+                translation_engine: label,
+              };
             } catch {
               return { ...item, translation_engine: "untranslated" };
             }
           })
         );
+
+      if (state.settings.geminiKey) {
+        try {
+          translated = await translateWithGemini(deduped, state.settings.geminiKey);
+          engine = "gemini-2.5-flash (browser)";
+        } catch {
+          translated = await translateFallbackAll(deduped, "google-yue (fallback)");
+          engine = "google-yue (fallback)";
+        }
+      } else {
+        translated = await translateFallbackAll(deduped, "google-yue (browser)");
       }
 
       const existingIds = new Set(state.liveArticles.map((a) => a.id));
-      state.liveArticles = [...translated.filter((a) => !existingIds.has(a.id)), ...state.liveArticles].slice(0, 60);
+      state.liveArticles = [...translated.filter((a) => !existingIds.has(a.id)), ...state.liveArticles].slice(0, 80);
       writeJSON(STORAGE_KEYS.liveCache, state.liveArticles);
       state.updatedAt = new Date().toISOString();
       state.translationEngine = engine;
       updateHeaderStats();
       renderFeedView();
-      showBanner(`已即時抓取並更新 ${translated.length} 條最新 AI / IT 新聞（翻譯引擎：${engine}）。`, "success");
+      showBanner(`已即時抓取並更新 ${translated.length} 條最新多語言 AI / IT 新聞（翻譯引擎：${engine}）。`, "success");
     } catch (err) {
       showBanner(`即時 Refresh 失敗：${err.message || err}`, "warning");
     } finally {

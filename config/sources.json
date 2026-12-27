@@ -8,7 +8,15 @@
       "lang": "EN",
       "category": "AI 模型",
       "type": "hn_algolia",
-      "url": "https://hn.algolia.com/api/v1/search_by_date?query=AI%20OR%20LLM%20OR%20OpenAI%20OR%20Claude%20OR%20Gemini&tags=story&hitsPerPage=8"
+      "url": "https://hn.algolia.com/api/v1/search_by_date?query=AI&tags=story&hitsPerPage=8"
+    },
+    {
+      "id": "hn-frontpage",
+      "name": "Hacker News 頭條",
+      "lang": "EN",
+      "category": "開發工具",
+      "type": "hn_algolia",
+      "url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=8"
     },
     {
       "id": "techcrunch-ai",
