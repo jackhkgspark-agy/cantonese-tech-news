@@ -194,9 +194,11 @@
 
   function renderMeta(item) {
     const lang = (item.source_lang || "EN").toUpperCase();
+    const isUntranslated = item.translation_engine === "untranslated";
+    const badgeLabel = isUntranslated ? `${lang} 原文（待翻譯）` : `${lang} → 粵`;
     const demoBadge = item.is_demo ? `<span class="demo-mark">示範資料</span>` : "";
     return `
-      <span class="lang-badge" data-lang="${escapeHTML(lang)}" title="原文語言：${escapeHTML(LANG_LABELS[lang] || lang)}">${escapeHTML(lang)} → 粵</span>
+      <span class="lang-badge" data-lang="${escapeHTML(lang)}" title="原文語言：${escapeHTML(LANG_LABELS[lang] || lang)}">${escapeHTML(badgeLabel)}</span>
       <span class="cat-label">${escapeHTML(item.category || "科技")}</span>
       <span>${escapeHTML(item.source || "未知來源")}</span>
       <span aria-hidden="true">·</span>
@@ -701,6 +703,20 @@
     return (data[0] || []).map((seg) => seg[0] || "").join("").trim();
   }
 
+  async function translateWithMyMemoryYue(text, sourceLang = "EN") {
+    if (!text) return "";
+    const map = { EN: "en", JA: "ja", KO: "ko", ZH: "zh-TW", FR: "fr", DE: "de", ES: "es" };
+    const src = map[(sourceLang || "EN").toUpperCase()] || "en";
+    const clipped = text.length > 260 ? text.slice(0, 260) : text;
+    const url = `https://api.mymemory.translated.net/get?q=${encodeURIComponent(clipped)}&langpair=${src}|yue`;
+    const resp = await fetch(url);
+    if (!resp.ok) throw new Error("MyMemory failed");
+    const data = await resp.json();
+    const out = data?.responseData?.translatedText || "";
+    if (!out || /MYMEMORY WARNING/i.test(out)) throw new Error("MyMemory quota warning");
+    return out.trim();
+  }
+
   async function fetchLiveNews() {
     const btn = document.getElementById("refresh-live-btn");
     const icon = document.getElementById("refresh-icon");
@@ -823,9 +839,9 @@
       const translateFallbackAll = async (list, label) =>
         Promise.all(
           list.map(async (item) => {
+            const isShortHn = item.summary_orig.startsWith("Hacker News discussion");
             try {
               const titleYue = await translateWithGoogleYue(item.title_orig);
-              const isShortHn = item.summary_orig.startsWith("Hacker News discussion");
               const summaryYue = isShortHn
                 ? item.summary_yue
                 : await translateWithGoogleYue(item.summary_orig).catch(() => item.summary_orig);
@@ -836,7 +852,20 @@
                 translation_engine: label,
               };
             } catch {
-              return { ...item, translation_engine: "untranslated" };
+              try {
+                const titleYue = await translateWithMyMemoryYue(item.title_orig, item.source_lang);
+                const summaryYue = isShortHn
+                  ? item.summary_yue
+                  : await translateWithMyMemoryYue(item.summary_orig, item.source_lang).catch(() => item.summary_orig);
+                return {
+                  ...item,
+                  title_yue: titleYue || item.title_orig,
+                  summary_yue: summaryYue || item.summary_orig,
+                  translation_engine: "mymemory-yue (browser)",
+                };
+              } catch {
+                return { ...item, translation_engine: "untranslated" };
+              }
             }
           })
         );

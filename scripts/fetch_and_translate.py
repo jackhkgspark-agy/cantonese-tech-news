@@ -250,6 +250,79 @@ def translate_batch_openai_compatible(batch: list[dict[str, Any]], api_key: str)
     return json.loads(strip_json_fences(raw_text))
 
 
+MYMEMORY_LANG_MAP = {
+    "EN": "en",
+    "JA": "ja",
+    "KO": "ko",
+    "ZH": "zh-TW",
+    "FR": "fr",
+    "DE": "de",
+    "ES": "es",
+}
+
+
+def _chunk_text_utf8(text: str, max_bytes: int = 420) -> list[str]:
+    text = text.strip()
+    if not text:
+        return []
+    if len(text.encode("utf-8")) <= max_bytes:
+        return [text]
+    chunks: list[str] = []
+    cur = ""
+    for part in re.split(r"(?<=[。！？.!?\n])\s*", text):
+        if not part:
+            continue
+        candidate = f"{cur} {part}".strip() if cur else part
+        if len(candidate.encode("utf-8")) <= max_bytes:
+            cur = candidate
+        else:
+            if cur:
+                chunks.append(cur)
+            if len(part.encode("utf-8")) <= max_bytes:
+                cur = part
+            else:
+                # Hard slice long single sentence safely by character boundary
+                buf = ""
+                for ch in part:
+                    if len((buf + ch).encode("utf-8")) > max_bytes:
+                        chunks.append(buf)
+                        buf = ch
+                    else:
+                        buf += ch
+                cur = buf
+    if cur:
+        chunks.append(cur)
+    return chunks
+
+
+def mymemory_translate_yue(text: str, source_lang: str) -> str:
+    if not text.strip():
+        return ""
+    src = MYMEMORY_LANG_MAP.get(source_lang.upper(), "en")
+    out_parts: list[str] = []
+    email = os.getenv("MYMEMORY_EMAIL", "").strip()
+    for chunk in _chunk_text_utf8(text, max_bytes=400)[:2]:
+        params = {"q": chunk, "langpair": f"{src}|yue"}
+        if email:
+            params["de"] = email
+        resp = requests.get(
+            "https://api.mymemory.translated.net/get",
+            params=params,
+            headers={"User-Agent": USER_AGENT},
+            timeout=20,
+        )
+        resp.raise_for_status()
+        payload = resp.json()
+        if str(payload.get("responseStatus")) != "200":
+            raise RuntimeError(f"MyMemory status {payload.get('responseStatus')}")
+        translated = (payload.get("responseData") or {}).get("translatedText", "").strip()
+        if not translated or "MYMEMORY WARNING" in translated.upper():
+            raise RuntimeError("MyMemory returned empty or quota warning")
+        out_parts.append(html.unescape(translated))
+        time.sleep(0.15)
+    return " ".join(out_parts).strip()
+
+
 def google_translate_yue(text: str) -> str:
     if not text.strip():
         return ""
@@ -273,10 +346,10 @@ def translate_articles(items: list[dict[str, Any]]) -> tuple[list[dict[str, Any]
 
     batch_size = 8
     translated_map: dict[str, dict[str, Any]] = {}
-    engine_used = "google-yue"
+    llm_engine = ""
 
     if gemini_key:
-        engine_used = f"gemini ({os.getenv('GEMINI_MODEL', 'gemini-2.5-flash')})"
+        llm_engine = f"gemini ({os.getenv('GEMINI_MODEL', 'gemini-2.5-flash')})"
         for i in range(0, len(items), batch_size):
             batch = items[i : i + batch_size]
             try:
@@ -289,7 +362,7 @@ def translate_articles(items: list[dict[str, Any]]) -> tuple[list[dict[str, Any]
                 print(f"[WARN] Gemini batch {i} failed: {exc}", file=sys.stderr)
 
     elif openai_key:
-        engine_used = f"openai-compatible ({os.getenv('OPENAI_MODEL', 'gpt-4o-mini')})"
+        llm_engine = f"openai-compatible ({os.getenv('OPENAI_MODEL', 'gpt-4o-mini')})"
         for i in range(0, len(items), batch_size):
             batch = items[i : i + batch_size]
             try:
@@ -301,6 +374,10 @@ def translate_articles(items: list[dict[str, Any]]) -> tuple[list[dict[str, Any]
             except Exception as exc:
                 print(f"[WARN] OpenAI-compatible batch {i} failed: {exc}", file=sys.stderr)
 
+    google_blocked = False
+    mymemory_blocked = False
+    engines_seen: list[str] = []
+
     enriched: list[dict[str, Any]] = []
     for item in items:
         t = translated_map.get(item["id"])
@@ -309,6 +386,7 @@ def translate_articles(items: list[dict[str, Any]]) -> tuple[list[dict[str, Any]
             kps = t.get("key_points_yue")
             if not isinstance(kps, list):
                 kps = []
+            engines_seen.append(llm_engine)
             enriched.append({
                 **item,
                 "source_lang": (t.get("source_lang") or item["source_lang"]).upper(),
@@ -316,27 +394,60 @@ def translate_articles(items: list[dict[str, Any]]) -> tuple[list[dict[str, Any]
                 "title_yue": (t.get("title_yue") or item["title_orig"]).strip(),
                 "summary_yue": (t.get("summary_yue") or item["summary_orig"]).strip(),
                 "key_points_yue": [str(x).strip() for x in kps[:3] if str(x).strip()],
-                "translation_engine": engine_used,
+                "translation_engine": llm_engine,
             })
-        else:
+            continue
+
+        title_yue = ""
+        summary_yue = ""
+        eng = "untranslated"
+
+        # Free fallback #1: Official MyMemory REST API (reliable on GitHub Actions IPs, supports |yue)
+        if not mymemory_blocked:
+            try:
+                title_yue = mymemory_translate_yue(item["title_orig"], item["source_lang"])
+                summary_yue = mymemory_translate_yue(item["summary_orig"], item["source_lang"])
+                eng = "mymemory-yue"
+            except Exception as exc:
+                print(f"[WARN] MyMemory fallback failed for {item['id']}: {exc}", file=sys.stderr)
+                if "quota" in str(exc).lower() or "429" in str(exc):
+                    mymemory_blocked = True
+
+        # Free fallback #2: Google Translate unofficial endpoint (circuit-break on 429)
+        if eng == "untranslated" and not google_blocked:
             try:
                 title_yue = google_translate_yue(item["title_orig"])
                 summary_yue = google_translate_yue(item["summary_orig"])
                 eng = "google-yue"
             except Exception as exc:
                 print(f"[WARN] Google Translate fallback failed for {item['id']}: {exc}", file=sys.stderr)
-                title_yue = item["title_orig"]
-                summary_yue = item["summary_orig"]
-                eng = "untranslated"
-            enriched.append({
-                **item,
-                "title_yue": title_yue,
-                "summary_yue": summary_yue,
-                "key_points_yue": [],
-                "translation_engine": eng,
-            })
+                if "429" in str(exc):
+                    google_blocked = True
+                    print("[WARN] Google Translate returned 429; skipping further requests this run.", file=sys.stderr)
 
-    return enriched, engine_used
+        if eng == "untranslated":
+            title_yue = item["title_orig"]
+            summary_yue = item["summary_orig"]
+
+        engines_seen.append(eng)
+        enriched.append({
+            **item,
+            "title_yue": title_yue,
+            "summary_yue": summary_yue,
+            "key_points_yue": [],
+            "translation_engine": eng,
+        })
+
+    if llm_engine and llm_engine in engines_seen:
+        engine_summary = llm_engine
+    elif "mymemory-yue" in engines_seen:
+        engine_summary = "mymemory-yue"
+    elif "google-yue" in engines_seen:
+        engine_summary = "google-yue"
+    else:
+        engine_summary = "untranslated"
+
+    return enriched, engine_summary
 
 
 def split_active_and_archive(articles: list[dict[str, Any]], archive_days: int) -> tuple[list[dict[str, Any]], dict[str, list[dict[str, Any]]]]:
@@ -379,18 +490,42 @@ def main() -> int:
 
     existing_payload = load_json(NEWS_PATH, {"articles": []})
     existing_articles = existing_payload.get("articles", [])
-    existing_real_ids = {a["id"] for a in existing_articles if not a.get("is_demo")}
+    existing_translated_ids = {
+        a["id"]
+        for a in existing_articles
+        if not a.get("is_demo") and a.get("translation_engine") != "untranslated"
+    }
+    retry_untranslated = [
+        a for a in existing_articles
+        if not a.get("is_demo") and a.get("translation_engine") == "untranslated"
+    ]
 
     fetched: list[dict[str, Any]] = []
     seen_ids: set[str] = set()
     for src in sources:
         for item in fetch_source(src, limit=limit):
-            if item["id"] in seen_ids or item["id"] in existing_real_ids:
+            if item["id"] in seen_ids or item["id"] in existing_translated_ids:
                 continue
             seen_ids.add(item["id"])
             fetched.append(item)
 
-    print(f"[INFO] Fetched {len(fetched)} new articles from {len(sources)} sources.")
+    # Also re-queue any previously untranslated articles not already re-fetched
+    for old_art in retry_untranslated:
+        if old_art["id"] not in seen_ids:
+            seen_ids.add(old_art["id"])
+            fetched.append({
+                "id": old_art["id"],
+                "url": old_art["url"],
+                "title_orig": old_art["title_orig"],
+                "summary_orig": old_art["summary_orig"],
+                "source": old_art["source"],
+                "source_lang": old_art["source_lang"],
+                "category": old_art["category"],
+                "published_at": old_art["published_at"],
+                "is_demo": False,
+            })
+
+    print(f"[INFO] Fetched/re-queued {len(fetched)} articles ({len(retry_untranslated)} retries) from {len(sources)} sources.")
 
     if fetched:
         translated_new, engine_used = translate_articles(fetched)
