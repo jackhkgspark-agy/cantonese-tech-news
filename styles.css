@@ -907,6 +907,35 @@ main {
   line-height: 1.32;
 }
 
+.reader-content {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+  color: var(--ink-secondary);
+  font-size: 15px;
+  line-height: 1.78;
+}
+
+.reader-content p {
+  margin: 0;
+}
+
+.detail-tag {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  color: var(--jade);
+  background: var(--jade-soft);
+  padding: 1px 6px;
+  border-radius: 3px;
+  font-weight: 600;
+}
+
+.orig-paragraphs {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
 .orig-box {
   padding: 14px;
   border-radius: var(--radius-sm);

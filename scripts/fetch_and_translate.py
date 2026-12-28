@@ -49,7 +49,19 @@ SYSTEM_PROMPT = """你係一位專業嘅香港科技新聞編輯，專門將任�
 7. 必須嚴格輸出 JSON Array，唔好加 markdown code fence 或多餘解釋。"""
 
 
-def clean_html(raw: str, max_len: int = 480) -> str:
+BROWSER_UA = (
+    "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
+    "(KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+)
+BOILERPLATE_RE = re.compile(
+    r"(cookie|subscribe|newsletter|sign up|privacy policy|all rights reserved|"
+    r"advertisement|terms of service|accept all|javascript|enable js|read more on|"
+    r"follow us on|share this article|copyright ©|무단전재|転載|無断複写|版權所有)",
+    re.I,
+)
+
+
+def clean_html(raw: str, max_len: int = 1200) -> str:
     if not raw:
         return ""
     soup = BeautifulSoup(raw, "html.parser")
@@ -58,6 +70,93 @@ def clean_html(raw: str, max_len: int = 480) -> str:
     if len(text) > max_len:
         text = text[: max_len - 1].rstrip() + "…"
     return text
+
+
+def decode_html_bytes(resp: requests.Response) -> str:
+    raw = resp.content[:350000]
+    ctype = (resp.headers.get("Content-Type") or "").lower()
+    m = re.search(r"charset=([\w\-]+)", ctype)
+    enc = m.group(1) if m else ""
+    if not enc:
+        head_sniff = raw[:2048].decode("ascii", errors="ignore")
+        m2 = re.search(r"charset=[\"']?([\w\-]+)", head_sniff, re.I)
+        if m2:
+            enc = m2.group(1)
+    if not enc:
+        enc = resp.apparent_encoding or "utf-8"
+    try:
+        return raw.decode(enc, errors="replace")
+    except Exception:
+        return raw.decode("utf-8", errors="replace")
+
+
+def extract_article_paragraphs(url: str, max_paras: int = 4, max_chars: int = 1100) -> list[str]:
+    if not url or not url.startswith(("http://", "https://")):
+        return []
+    if "news.ycombinator.com/item?" in url or url.lower().endswith(".pdf"):
+        return []
+    try:
+        resp = requests.get(
+            url,
+            headers={"User-Agent": BROWSER_UA, "Accept-Language": "zh-HK,zh-TW,zh,ja,ko,en;q=0.8"},
+            timeout=12,
+        )
+        if resp.status_code != 200:
+            return []
+        ctype = (resp.headers.get("Content-Type") or "").lower()
+        if "html" not in ctype and "xml" not in ctype:
+            return []
+        page_html = decode_html_bytes(resp)
+        soup = BeautifulSoup(page_html, "html.parser")
+        for tag in soup(["script", "style", "noscript", "nav", "header", "footer", "aside", "form", "svg", "figure", "button"]):
+            tag.decompose()
+        root = soup.find("article") or soup.find("main") or soup.body or soup
+        paras: list[str] = []
+        total_len = 0
+        for p in root.find_all("p"):
+            txt = html.unescape(re.sub(r"\s+", " ", p.get_text(" ", strip=True))).strip()
+            if len(txt) < 35:
+                continue
+            if BOILERPLATE_RE.search(txt) and len(txt) < 200:
+                continue
+            if txt in paras:
+                continue
+            if len(txt) > 420:
+                txt = txt[:419].rstrip() + "…"
+            paras.append(txt)
+            total_len += len(txt)
+            if len(paras) >= max_paras or total_len >= max_chars:
+                break
+        if not paras:
+            meta = soup.find("meta", attrs={"property": "og:description"}) or soup.find("meta", attrs={"name": "description"})
+            if meta and meta.get("content"):
+                desc = html.unescape(re.sub(r"\s+", " ", meta["content"])).strip()
+                if len(desc) >= 40:
+                    paras.append(desc[:420])
+        return paras
+    except Exception:
+        return []
+
+
+def extract_key_points_from_text(content_yue: str, summary_yue: str) -> list[str]:
+    text = (content_yue or summary_yue or "").strip()
+    if not text or text.startswith("黑客新聞討論（"):
+        return []
+    raw_parts = re.split(r"(?:\n+|(?<=[。！？；]))", text)
+    points: list[str] = []
+    seen: set[str] = set()
+    for part in raw_parts:
+        s = re.sub(r"\s+", " ", part).strip(" -•·")
+        if len(s) < 18 or len(s) > 130:
+            continue
+        norm = s[:20]
+        if norm in seen:
+            continue
+        seen.add(norm)
+        points.append(s)
+        if len(points) >= 3:
+            break
+    return points
 
 
 def make_article_id(url: str, title: str) -> str:
@@ -97,8 +196,14 @@ def fetch_source(source: dict[str, Any], limit: int) -> list[dict[str, Any]]:
     headers = {"User-Agent": USER_AGENT}
 
     try:
-        if source_type == "hn_algolia":
-            resp = requests.get(url, headers=headers, timeout=20)
+        if source_type in ("hn_algolia", "hn_algolia_recent_top"):
+            req_url = url
+            if source_type == "hn_algolia_recent_top":
+                since = int(time.time()) - 7 * 86400
+                min_pts = int(source.get("min_points", 15))
+                sep = "&" if "?" in url else "?"
+                req_url = f"{url}{sep}numericFilters=points%3E%3D{min_pts},created_at_i%3E{since}"
+            resp = requests.get(req_url, headers=headers, timeout=20)
             resp.raise_for_status()
             hits = resp.json().get("hits", [])[:limit]
             for hit in hits:
@@ -113,12 +218,26 @@ def fetch_source(source: dict[str, Any], limit: int) -> list[dict[str, Any]]:
                     dt = datetime.now(HK_TZ)
                 points = hit.get("points") or 0
                 comments = hit.get("num_comments") or 0
-                excerpt = clean_html(hit.get("story_text") or f"Hacker News discussion ({points} points, {comments} comments).")
+                story_txt = clean_html(hit.get("story_text") or "", max_len=1100)
+                paras = [story_txt] if len(story_txt) >= 60 else extract_article_paragraphs(link)
+                meta_line = f"Hacker News discussion ({points} points, {comments} comments)."
+                if paras:
+                    summary = paras[0][:340]
+                    content = "\n\n".join(paras)
+                    detail_fetched = True
+                else:
+                    summary = story_txt or meta_line
+                    content = summary
+                    detail_fetched = False
                 items.append({
                     "id": make_article_id(link, title),
                     "url": link,
                     "title_orig": title,
-                    "summary_orig": excerpt,
+                    "summary_orig": summary,
+                    "content_orig": content,
+                    "hn_points": points,
+                    "hn_comments": comments,
+                    "detail_fetched": detail_fetched,
                     "source": source["name"],
                     "source_lang": source.get("lang", "EN").upper(),
                     "category": source.get("category", "AI 模型"),
@@ -137,13 +256,24 @@ def fetch_source(source: dict[str, Any], limit: int) -> list[dict[str, Any]]:
                 raw_summary = entry.get("summary") or entry.get("description") or ""
                 if not raw_summary and entry.get("content"):
                     raw_summary = entry["content"][0].get("value", "")
-                summary = clean_html(raw_summary, max_len=480) or title
+                rss_summary = clean_html(raw_summary, max_len=1100) or title
+                paras = extract_article_paragraphs(link)
+                if paras and sum(len(x) for x in paras) > len(rss_summary):
+                    summary = paras[0][:340]
+                    content = "\n\n".join(paras)
+                    detail_fetched = True
+                else:
+                    summary = rss_summary[:340]
+                    content = rss_summary
+                    detail_fetched = len(rss_summary) >= 300
                 dt = parse_published(entry)
                 items.append({
                     "id": make_article_id(link, title),
                     "url": link,
                     "title_orig": title,
                     "summary_orig": summary,
+                    "content_orig": content,
+                    "detail_fetched": detail_fetched,
                     "source": source["name"],
                     "source_lang": source.get("lang", "EN").upper(),
                     "category": source.get("category", "AI 模型"),
@@ -175,14 +305,15 @@ def translate_batch_gemini(batch: list[dict[str, Any]], api_key: str) -> list[di
             "source": item["source"],
             "default_category": item["category"],
             "title": item["title_orig"],
-            "summary": item["summary_orig"],
+            "content": (item.get("content_orig") or item["summary_orig"])[:1200],
         }
         for item in batch
     ]
 
     user_prompt = (
-        "請將以下每一條新聞由原文語言改寫成自然香港廣東話，並輸出對應 JSON Array。\n"
-        "每個 object 必須包含：id, source_lang, category, title_yue, summary_yue, key_points_yue (2-3 點字串陣列)。\n\n"
+        "請將以下每一條新聞由原文語言改寫成詳細、自然嘅香港廣東話，並輸出對應 JSON Array。\n"
+        "每個 object 必須包含：id, source_lang, category, title_yue, summary_yue（2 句精簡導讀）, "
+        "content_yue（分段詳細廣東話內容，保留關鍵數據同背景，用 \\n\\n 分段）, key_points_yue (3-4 點字串陣列)。\n\n"
         + json.dumps(prompt_payload, ensure_ascii=False)
     )
 
@@ -218,14 +349,15 @@ def translate_batch_openai_compatible(batch: list[dict[str, Any]], api_key: str)
             "source": item["source"],
             "default_category": item["category"],
             "title": item["title_orig"],
-            "summary": item["summary_orig"],
+            "content": (item.get("content_orig") or item["summary_orig"])[:1200],
         }
         for item in batch
     ]
 
     user_prompt = (
-        "請將以下每一條新聞由原文語言改寫成自然香港廣東話，並輸出對應 JSON Array。\n"
-        "每個 object 必須包含：id, source_lang, category, title_yue, summary_yue, key_points_yue (2-3 點字串陣列)。\n\n"
+        "請將以下每一條新聞由原文語言改寫成詳細、自然嘅香港廣東話，並輸出對應 JSON Array。\n"
+        "每個 object 必須包含：id, source_lang, category, title_yue, summary_yue（2 句精簡導讀）, "
+        "content_yue（分段詳細廣東話內容，保留關鍵數據同背景，用 \\n\\n 分段）, key_points_yue (3-4 點字串陣列)。\n\n"
         + json.dumps(prompt_payload, ensure_ascii=False)
     )
 
@@ -295,13 +427,13 @@ def _chunk_text_utf8(text: str, max_bytes: int = 420) -> list[str]:
     return chunks
 
 
-def mymemory_translate_yue(text: str, source_lang: str) -> str:
+def mymemory_translate_yue(text: str, source_lang: str, max_chunks: int = 4) -> str:
     if not text.strip():
         return ""
     src = MYMEMORY_LANG_MAP.get(source_lang.upper(), "en")
     out_parts: list[str] = []
     email = os.getenv("MYMEMORY_EMAIL", "").strip()
-    for chunk in _chunk_text_utf8(text, max_bytes=400)[:2]:
+    for chunk in _chunk_text_utf8(text, max_bytes=420)[:max_chunks]:
         params = {"q": chunk, "langpair": f"{src}|yue"}
         if email:
             params["de"] = email
@@ -321,6 +453,18 @@ def mymemory_translate_yue(text: str, source_lang: str) -> str:
         out_parts.append(html.unescape(translated))
         time.sleep(0.15)
     return " ".join(out_parts).strip()
+
+
+def translate_paragraphs_yue(content_orig: str, source_lang: str, fn: Any) -> str:
+    paras = [p.strip() for p in (content_orig or "").split("\n\n") if p.strip()]
+    if not paras:
+        return ""
+    translated_paras: list[str] = []
+    for p in paras[:4]:
+        tr = fn(p)
+        if tr:
+            translated_paras.append(tr)
+    return "\n\n".join(translated_paras).strip()
 
 
 def google_translate_yue(text: str) -> str:
@@ -380,33 +524,46 @@ def translate_articles(items: list[dict[str, Any]]) -> tuple[list[dict[str, Any]
 
     enriched: list[dict[str, Any]] = []
     for item in items:
+        content_orig = (item.get("content_orig") or item.get("summary_orig") or "").strip()
         t = translated_map.get(item["id"])
         if t:
             cat = t.get("category") if t.get("category") in CATEGORIES else item["category"]
             kps = t.get("key_points_yue")
             if not isinstance(kps, list):
                 kps = []
+            sum_yue = (t.get("summary_yue") or item["summary_orig"]).strip()
+            cnt_yue = (t.get("content_yue") or sum_yue).strip()
+            kps_clean = [str(x).strip() for x in kps[:4] if str(x).strip()] or extract_key_points_from_text(cnt_yue, sum_yue)
             engines_seen.append(llm_engine)
             enriched.append({
                 **item,
+                "content_orig": content_orig,
                 "source_lang": (t.get("source_lang") or item["source_lang"]).upper(),
                 "category": cat,
                 "title_yue": (t.get("title_yue") or item["title_orig"]).strip(),
-                "summary_yue": (t.get("summary_yue") or item["summary_orig"]).strip(),
-                "key_points_yue": [str(x).strip() for x in kps[:3] if str(x).strip()],
+                "summary_yue": sum_yue,
+                "content_yue": cnt_yue,
+                "key_points_yue": kps_clean,
                 "translation_engine": llm_engine,
             })
             continue
 
         title_yue = ""
         summary_yue = ""
+        content_yue = ""
         eng = "untranslated"
 
         # Free fallback #1: Official MyMemory REST API (reliable on GitHub Actions IPs, supports |yue)
         if not mymemory_blocked:
             try:
-                title_yue = mymemory_translate_yue(item["title_orig"], item["source_lang"])
-                summary_yue = mymemory_translate_yue(item["summary_orig"], item["source_lang"])
+                title_yue = mymemory_translate_yue(item["title_orig"], item["source_lang"], max_chunks=2)
+                content_yue = translate_paragraphs_yue(
+                    content_orig,
+                    item["source_lang"],
+                    lambda p: mymemory_translate_yue(p, item["source_lang"], max_chunks=2),
+                )
+                first_para = content_yue.split("\n\n")[0].strip() if content_yue else ""
+                summary_yue = first_para or mymemory_translate_yue(item["summary_orig"], item["source_lang"], max_chunks=2)
                 eng = "mymemory-yue"
             except Exception as exc:
                 print(f"[WARN] MyMemory fallback failed for {item['id']}: {exc}", file=sys.stderr)
@@ -417,7 +574,13 @@ def translate_articles(items: list[dict[str, Any]]) -> tuple[list[dict[str, Any]
         if eng == "untranslated" and not google_blocked:
             try:
                 title_yue = google_translate_yue(item["title_orig"])
-                summary_yue = google_translate_yue(item["summary_orig"])
+                content_yue = translate_paragraphs_yue(
+                    content_orig,
+                    item["source_lang"],
+                    google_translate_yue,
+                )
+                first_para = content_yue.split("\n\n")[0].strip() if content_yue else ""
+                summary_yue = first_para or google_translate_yue(item["summary_orig"])
                 eng = "google-yue"
             except Exception as exc:
                 print(f"[WARN] Google Translate fallback failed for {item['id']}: {exc}", file=sys.stderr)
@@ -428,13 +591,17 @@ def translate_articles(items: list[dict[str, Any]]) -> tuple[list[dict[str, Any]
         if eng == "untranslated":
             title_yue = item["title_orig"]
             summary_yue = item["summary_orig"]
+            content_yue = content_orig
 
+        kps_clean = extract_key_points_from_text(content_yue, summary_yue) if eng != "untranslated" else []
         engines_seen.append(eng)
         enriched.append({
             **item,
+            "content_orig": content_orig,
             "title_yue": title_yue,
             "summary_yue": summary_yue,
-            "key_points_yue": [],
+            "content_yue": content_yue,
+            "key_points_yue": kps_clean,
             "translation_engine": eng,
         })
 
@@ -487,6 +654,7 @@ def main() -> int:
     sources = config.get("sources", [])
     limit = int(os.getenv("MAX_ITEMS_PER_SOURCE", config.get("max_items_per_source", 6)))
     archive_days = int(os.getenv("ARCHIVE_AFTER_DAYS", config.get("default_archive_days", 30)))
+    max_enrich = int(os.getenv("MAX_ENRICH_PER_RUN", "16"))
 
     existing_payload = load_json(NEWS_PATH, {"articles": []})
     existing_articles = existing_payload.get("articles", [])
@@ -509,15 +677,20 @@ def main() -> int:
             seen_ids.add(item["id"])
             fetched.append(item)
 
-    # Also re-queue any previously untranslated articles not already re-fetched
+    # Re-queue any previously untranslated articles not already re-fetched
     for old_art in retry_untranslated:
         if old_art["id"] not in seen_ids:
             seen_ids.add(old_art["id"])
+            paras = extract_article_paragraphs(old_art.get("url", ""))
+            content_orig = "\n\n".join(paras) if paras else (old_art.get("content_orig") or old_art.get("summary_orig", ""))
+            summary_orig = paras[0][:340] if paras else old_art.get("summary_orig", "")
             fetched.append({
                 "id": old_art["id"],
                 "url": old_art["url"],
                 "title_orig": old_art["title_orig"],
-                "summary_orig": old_art["summary_orig"],
+                "summary_orig": summary_orig,
+                "content_orig": content_orig,
+                "detail_fetched": bool(paras),
                 "source": old_art["source"],
                 "source_lang": old_art["source_lang"],
                 "category": old_art["category"],
@@ -525,7 +698,46 @@ def main() -> int:
                 "is_demo": False,
             })
 
-    print(f"[INFO] Fetched/re-queued {len(fetched)} articles ({len(retry_untranslated)} retries) from {len(sources)} sources.")
+    # Backfill richer multi-paragraph detail for newest short/teaser existing articles
+    enriched_count = 0
+    if max_enrich > 0:
+        candidates = sorted(
+            [
+                a for a in existing_articles
+                if not a.get("is_demo")
+                and a["id"] not in seen_ids
+                and not a.get("detail_fetched")
+                and len(a.get("content_yue") or a.get("summary_yue") or "") < 260
+            ],
+            key=lambda x: x.get("published_at", ""),
+            reverse=True,
+        )
+        for cand in candidates:
+            if enriched_count >= max_enrich:
+                break
+            paras = extract_article_paragraphs(cand.get("url", ""))
+            old_len = len(cand.get("summary_orig") or "")
+            if not paras or sum(len(x) for x in paras) <= max(old_len + 80, 180):
+                # Mark checked so we don't repeatedly hammer paywalled/403 URLs
+                cand["detail_fetched"] = True
+                continue
+            seen_ids.add(cand["id"])
+            enriched_count += 1
+            fetched.append({
+                "id": cand["id"],
+                "url": cand["url"],
+                "title_orig": cand["title_orig"],
+                "summary_orig": paras[0][:340],
+                "content_orig": "\n\n".join(paras),
+                "detail_fetched": True,
+                "source": cand["source"],
+                "source_lang": cand["source_lang"],
+                "category": cand["category"],
+                "published_at": cand["published_at"],
+                "is_demo": False,
+            })
+
+    print(f"[INFO] Fetched/queued {len(fetched)} articles ({len(retry_untranslated)} retries, {enriched_count} detail backfills) from {len(sources)} sources.")
 
     if fetched:
         translated_new, engine_used = translate_articles(fetched)
@@ -536,6 +748,15 @@ def main() -> int:
     if not all_articles and existing_articles:
         # Keep existing demo data if network fetch returned zero items on first run
         all_articles = existing_articles
+
+    # Ensure every translated article with sufficient text has bullet takeaways
+    for art in all_articles:
+        if not art.get("content_yue"):
+            art["content_yue"] = art.get("summary_yue") or ""
+        if not art.get("key_points_yue") and art.get("translation_engine") != "untranslated":
+            kps = extract_key_points_from_text(art.get("content_yue", ""), art.get("summary_yue", ""))
+            if kps:
+                art["key_points_yue"] = kps
 
     active, older_by_month = split_active_and_archive(all_articles, archive_days=archive_days)
 

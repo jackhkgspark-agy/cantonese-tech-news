@@ -150,9 +150,21 @@
     );
   }
 
+  function isBareStub(item) {
+    const txt = (item.content_yue || item.summary_yue || "").trim();
+    return txt.length < 36 || txt.startsWith("黑客新聞討論（") || txt.startsWith("Hacker News discussion");
+  }
+
   function getTodayList() {
     const cutoff = Date.now() - Number(state.settings.archiveDays || 30) * 86400000;
-    return getAllMergedArticles().filter((a) => new Date(a.published_at || 0).getTime() >= cutoff);
+    return getAllMergedArticles()
+      .filter((a) => new Date(a.published_at || 0).getTime() >= cutoff)
+      .sort((a, b) => {
+        const sa = isBareStub(a) ? 1 : 0;
+        const sb = isBareStub(b) ? 1 : 0;
+        if (sa !== sb) return sa - sb;
+        return new Date(b.published_at || 0) - new Date(a.published_at || 0);
+      });
   }
 
   function getOlderList(days = state.settings.archiveDays) {
@@ -197,9 +209,12 @@
     const isUntranslated = item.translation_engine === "untranslated";
     const badgeLabel = isUntranslated ? `${lang} 原文（待翻譯）` : `${lang} → 粵`;
     const demoBadge = item.is_demo ? `<span class="demo-mark">示範資料</span>` : "";
+    const detailLen = (item.content_yue || item.summary_yue || "").length;
+    const detailBadge = detailLen >= 220 && !isUntranslated ? `<span class="detail-tag">詳細內文</span>` : "";
     return `
       <span class="lang-badge" data-lang="${escapeHTML(lang)}" title="原文語言：${escapeHTML(LANG_LABELS[lang] || lang)}">${escapeHTML(badgeLabel)}</span>
       <span class="cat-label">${escapeHTML(item.category || "科技")}</span>
+      ${detailBadge}
       <span>${escapeHTML(item.source || "未知來源")}</span>
       <span aria-hidden="true">·</span>
       <time datetime="${escapeHTML(item.published_at || "")}" title="${escapeHTML(formatHKDate(item.published_at))}">${escapeHTML(formatRelativeHK(item.published_at))}</time>
@@ -486,7 +501,7 @@
         lines.push(`- **原文標題**：${a.title_orig}`);
       }
       if (a.url) lines.push(`- **連結**：${a.url}`);
-      lines.push("", a.summary_yue || a.summary_orig || "");
+      lines.push("", a.content_yue || a.summary_yue || a.summary_orig || "");
       if ((a.key_points_yue || []).length) {
         lines.push("", "**重點速睇：**");
         for (const kp of a.key_points_yue) lines.push(`- ${kp}`);
@@ -563,7 +578,12 @@
 
     document.getElementById("reader-meta").innerHTML = renderMeta(item);
     document.getElementById("reader-title").textContent = item.title_yue || item.title_orig;
-    document.getElementById("reader-summary").textContent = item.summary_yue || item.summary_orig;
+
+    const fullYue = (item.content_yue || item.summary_yue || item.summary_orig || "").trim();
+    const yueParas = fullYue.split(/\n{2,}/).map((p) => p.trim()).filter(Boolean);
+    document.getElementById("reader-summary").innerHTML = yueParas.length
+      ? yueParas.map((p) => `<p>${escapeHTML(p)}</p>`).join("")
+      : `<p>${escapeHTML(fullYue)}</p>`;
 
     const kps = item.key_points_yue || [];
     const kpWrap = document.getElementById("reader-takeaways-wrap");
@@ -576,7 +596,11 @@
 
     document.getElementById("reader-orig-lang").textContent = item.source_lang || "EN";
     document.getElementById("reader-orig-title").textContent = item.title_orig || "";
-    document.getElementById("reader-orig-summary").textContent = item.summary_orig || "";
+    const fullOrig = (item.content_orig || item.summary_orig || "").trim();
+    const origParas = fullOrig.split(/\n{2,}/).map((p) => p.trim()).filter(Boolean);
+    document.getElementById("reader-orig-summary").innerHTML = origParas.length
+      ? origParas.map((p) => `<p>${escapeHTML(p)}</p>`).join("")
+      : `<p>${escapeHTML(fullOrig)}</p>`;
     document.getElementById("reader-source-link").href = item.url || "#";
 
     const bmBtn = document.getElementById("reader-bookmark-btn");

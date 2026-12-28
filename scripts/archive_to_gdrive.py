@@ -66,7 +66,7 @@ def build_markdown(month: str, articles: list[dict[str, Any]]) -> str:
         if art.get("url"):
             lines.append(f"- **連結**：{art['url']}")
         lines.append("")
-        lines.append(art.get("summary_yue") or art.get("summary_orig", ""))
+        lines.append(art.get("content_yue") or art.get("summary_yue") or art.get("summary_orig", ""))
         kps = art.get("key_points_yue") or []
         if kps:
             lines.append("")

@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css?v=20261228a" />
+  <link rel="stylesheet" href="./styles.css?v=20261228b" />
 </head>
 <body>
   <div class="utility-bar">
@@ -124,7 +124,7 @@
       </div>
       <div class="drawer-body">
         <h2 id="reader-title" class="drawer-title"></h2>
-        <p id="reader-summary" class="lead-summary" style="margin-bottom:0"></p>
+        <div id="reader-summary" class="reader-content"></div>
         <div id="reader-takeaways-wrap">
           <p class="takeaways-title">重點速睇</p>
           <ul id="reader-takeaways" class="takeaways-list"></ul>
@@ -132,7 +132,7 @@
         <div id="reader-orig-box" class="orig-box">
           <h4>原文對照 (<span id="reader-orig-lang">EN</span>)</h4>
           <p><strong id="reader-orig-title"></strong></p>
-          <p id="reader-orig-summary"></p>
+          <div id="reader-orig-summary" class="orig-paragraphs"></div>
         </div>
       </div>
       <div class="drawer-footer">
@@ -213,6 +213,6 @@
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
-  <script src="./app.js?v=20261228a"></script>
+  <script src="./app.js?v=20261228b"></script>
 </body>
 </html>

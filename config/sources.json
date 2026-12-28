@@ -7,8 +7,9 @@
       "name": "Hacker News (AI)",
       "lang": "EN",
       "category": "AI 模型",
-      "type": "hn_algolia",
-      "url": "https://hn.algolia.com/api/v1/search_by_date?query=AI&tags=story&hitsPerPage=8"
+      "type": "hn_algolia_recent_top",
+      "min_points": 15,
+      "url": "https://hn.algolia.com/api/v1/search?query=AI&tags=story&hitsPerPage=8"
     },
     {
       "id": "hn-frontpage",
