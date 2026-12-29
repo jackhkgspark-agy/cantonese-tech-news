@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-28T22:28:27.734155+08:00",
-  "translation_engine": "mymemory-yue",
+  "updated_at": "2026-12-29T09:08:05.251777+08:00",
+  "translation_engine": "google-yue",
   "archive_after_days": 30,
-  "total_active": 169,
+  "total_active": 206,
   "available_months": [
     {
       "month": "2026-11",
@@ -12,6 +12,731 @@
     }
   ],
   "articles": [
+    {
+      "id": "9dcededc3ff122",
+      "url": "https://www.ithome.com.tw/news/181694",
+      "title_orig": "Linux排程工具anacron遭植入後門長達一年，波及Ubuntu 26.10及Kali Linux，攻擊者可藉此取得root權限",
+      "summary_orig": "使用Ubuntu 26.10、Kali Linux Rolling及Debian不穩定版與測試版的企業，須確認Linux排程工具anacron的套件版本。Google資安研究人員於12月24日 揭露 ，他們在稽核Debian軟體套件時，發現anacron早在2025年12月就遭植入後門，受影響的Debian套件版本為2.3-46至2.3-53。攻擊者可在特定條件下藉此取得root權限，該漏洞編號為 CVE-2026-159651 ，CVSS 3.1風險評分為7.0分，屬於高風險等級。",
+      "content_orig": "使用Ubuntu 26.10、Kali Linux Rolling及Debian不穩定版與測試版的企業，須確認Linux排程工具anacron的套件版本。Google資安研究人員於12月24日 揭露 ，他們在稽核Debian軟體套件時，發現anacron早在2025年12月就遭植入後門，受影響的Debian套件版本為2.3-46至2.3-53。攻擊者可在特定條件下藉此取得root權限，該漏洞編號為 CVE-2026-159651 ，CVSS 3.1風險評分為7.0分，屬於高風險等級。\n\n受影響的anacron套件已隨著Debian軟體供應鏈擴散至其他Linux發行版本。資安業者Tenable 調查發現 ，Ubuntu 26.10 Desktop預設安裝含有後門的anacron套件，並以root權限執行anacron。Kubuntu、Xubuntu等官方衍生版本的桌面版系統映像檔也包含受影響套件。Ubuntu Server、適用於Linux的Windows子系統（WSL）及雲端系統映像檔雖未預設安裝anacron，但仍可能因套件相依性而安裝含有後門的版本。\n\n這起軟體供應鏈事件可追溯至2025年11月，當時有程式碼貢獻者建議Debian新增檢查排程工作指令碼是否遭修改的功能，隨後提交含有後門的程式碼。同年12月，Debian將這些程式碼納入新版anacron套件。\n\n攻擊者通常須具備本機存取能力，且能在受影響系統放置大小為4 KB且符合特定SHA-256雜湊值的攻擊酬載，才能利用後門以root權限執行程式碼。後門也會使anacron略過惡意排程工作的日誌紀錄，增加入侵調查的難度。Google研究人員修改後門程式碼中的雜湊值，讓程式接受測試用酬載，成功以root權限執行程式碼。不過，研究人員尚未取得原始攻擊酬載，而這個酬載可能只有後門植入者知道，目前也沒有公開證據顯示後門曾遭實際利用。",
+      "detail_fetched": true,
+      "source": "iThome",
+      "source_lang": "ZH",
+      "category": "開源",
+      "published_at": "2026-12-29T16:12:00+08:00",
+      "is_demo": false,
+      "title_yue": "Linux 排程工具 anacron 遭植入後門長達一年，波及 Ubuntu 26.10及 Kali Linux ，攻擊者可藉此取得 root 權限",
+      "summary_yue": "使用 Ubuntu 26.10、 Kali Linux Rolling 及 Debian 唔穩定版同測試版嘅企業，須確認 Linux 排程工具 anacron 嘅套件版本。 Google 資安研究人員喺12月24日揭露，佢哋喺稽核 Debian 軟件套件時，發現 anacron 早喺2025年12月就遭植入後門，受影響嘅 Debian 套件版本係2.3-46至2.3-53。攻擊者可以喺特定條件下藉此取得 root 權限，該漏洞編號係 CVE-2026-159651， CVSS 3.1風險評分係7.0分，屬於高風險等級。",
+      "content_yue": "使用 Ubuntu 26.10、 Kali Linux Rolling 及 Debian 唔穩定版同測試版嘅企業，須確認 Linux 排程工具 anacron 嘅套件版本。 Google 資安研究人員喺12月24日揭露，佢哋喺稽核 Debian 軟件套件時，發現 anacron 早喺2025年12月就遭植入後門，受影響嘅 Debian 套件版本係2.3-46至2.3-53。攻擊者可以喺特定條件下藉此取得 root 權限，該漏洞編號係 CVE-2026-159651， CVSS 3.1風險評分係7.0分，屬於高風險等級。\n\n受影響嘅 anacron 套件已經隨住 Debian 軟件供應鏈擴散到其他 Linux 發行版本。資安業者 Tenable 調查發現， Ubuntu 26.10 Desktop 預設安裝含有後門嘅 anacron 套件，並以 root 權限執行 anacron 。 Kubuntu 、 Xubuntu 等官方衍生版本嘅桌面版系統映像檔亦都包含受影響套件。 Ubuntu Server 、適用於 Linux 嘅 Windows 子系統（ WSL ）及雲端系統映像檔雖然未預設安裝 anacron ，但仍然可能因為套件相依性而安裝含有後門嘅版本。\n\n呢起軟件供應鏈事件可以追溯到2025年11月，當時有程式碼貢獻者建議 Debian 新增檢查排程工作指令碼係咪受到修改嘅功能，隨後提交含有後門嘅程式碼。同年12月， Debian 將呢啲程式碼納入新版 anacron 套件。\n\n攻擊者通常需要具備本機存取能力，並且能夠喺受影響嘅系統放置大小為4 KB 並且符合特定 SHA-256雜湊值嘅攻擊酬載，先可以利用後門以 root 權限執行程式碼。後門亦會令 anacron 略過惡意排程工作嘅日誌紀錄，增加入侵調查嘅難度。 Google 研究人員修改後門程式碼中嘅雜湊值，令程式接受測試用酬載，成功以 root 權限執行程式碼。不過，研究人員尚未取得原始攻擊酬載，而呢個酬載可能只有後門植入者知道，目前亦冇公開證據顯示後門曾經遭實際利用。",
+      "key_points_yue": [
+        "使用 Ubuntu 26.10、 Kali Linux Rolling 及 Debian 唔穩定版同測試版嘅企業，須確認 Linux 排程工具 anacron 嘅套件版本。",
+        "Google 資安研究人員喺12月24日揭露，佢哋喺稽核 Debian 軟件套件時，發現 anacron 早喺2025年12月就遭植入後門，受影響嘅 Debian 套件版本係2.3-46至2.3-53。",
+        "攻擊者可以喺特定條件下藉此取得 root 權限，該漏洞編號係 CVE-2026-159651， CVSS 3.1風險評分係7.0分，屬於高風險等級。"
+      ],
+      "translation_engine": "google-yue"
+    },
+    {
+      "id": "7960a354fdae34",
+      "url": "https://www.ithome.com.tw/news/181683",
+      "title_orig": "Google加速Android後量子密碼學轉型，從晶片安全開機延伸至應用程式簽署",
+      "summary_orig": "Google正從硬體層級著手，加速Android生態系統的後量子密碼學（Post-Quantum Cryptography，PQC）轉型。Google於12月 公布 相關技術部署進展，已在Pixel 11導入後量子安全開機機制，並與裝置製造商及晶片業者合作，推動後續推出的Android裝置採用硬體支援的PQC防護機制。",
+      "content_orig": "Google正從硬體層級著手，加速Android生態系統的後量子密碼學（Post-Quantum Cryptography，PQC）轉型。Google於12月 公布 相關技術部署進展，已在Pixel 11導入後量子安全開機機制，並與裝置製造商及晶片業者合作，推動後續推出的Android裝置採用硬體支援的PQC防護機制。\n\n軟體及網路通訊協定可透過更新採用新的密碼演算法，但晶片及開機唯讀記憶體（Boot ROM）的設計須提前數年規畫，且硬體信任根難以在裝置推出後變更。因此，Google優先在硬體設計階段納入抗量子密碼演算法，讓行動裝置從開機初始階段就能運用這類演算法驗證系統完整性。\n\nGoogle也已在Android 17導入抗量子密碼演算法，強化裝置的密碼學信任鏈。Android Verified Boot開機驗證機制採用模組格基式數位簽章演算法（ML-DSA），Android Keystore則在具備相關硬體支援的裝置上，提供受硬體保護的ML-DSA金鑰。\n\n除了開機驗證及金鑰保護機制， Android 17 也支援結合傳統密碼演算法與ML-DSA的混合式APK簽署機制，舊版Android裝置仍可透過傳統數位簽章驗證應用程式。不過，混合式簽署須使用新的傳統簽署金鑰與PQC金鑰搭配，原有的傳統簽署金鑰則保留供舊版裝置使用。Google旗下應用程式也正逐步採用這項機制。",
+      "detail_fetched": true,
+      "source": "iThome",
+      "source_lang": "ZH",
+      "category": "開源",
+      "published_at": "2026-12-29T16:12:00+08:00",
+      "is_demo": false,
+      "title_yue": "Google 加速 Android 後量子密碼學轉型，由晶片安全開機延伸至應用程式簽署",
+      "summary_yue": "Google 正從硬體層級著手，加速 Android 生態系統嘅後量子密碼學（ Post-Quantum Cryptography ， PQC ）轉型。 Google 喺12月公布相關技術部署進展，已經喺 Pixel 11導入後量子安全開機機制，並同裝置製造商及晶片業者合作，推動後續推出嘅 Android 裝置採用硬體支援嘅 PQC 防護機制。",
+      "content_yue": "Google 正從硬體層級著手，加速 Android 生態系統嘅後量子密碼學（ Post-Quantum Cryptography ， PQC ）轉型。 Google 喺12月公布相關技術部署進展，已經喺 Pixel 11導入後量子安全開機機制，並同裝置製造商及晶片業者合作，推動後續推出嘅 Android 裝置採用硬體支援嘅 PQC 防護機制。\n\n軟件及網絡通訊協定可以透過更新採用新嘅密碼演算法，但晶片及開機唯讀記憶體（ Boot ROM ）嘅設計需要提前幾年規畫，而且硬件信任根難以喺裝置推出後變更。因此， Google 優先喺硬體設計階段納入抗量子密碼演算法，令行動裝置從開機初始階段就可以運用呢類演算法驗證系統完整性。\n\nGoogle 亦已經喺 Android 17導入抗量子密碼演算法，強化裝置嘅密碼學信任鏈。 Android Verified Boot 開機驗證機制採用模組格基式數碼簽章演算法（ ML-DSA ）， Android Keystore 則喺具備相關硬體支援嘅裝置上，提供受硬體保護嘅 ML-DSA 密鑰。\n\n除咗開機驗證及密鑰保護機制， Android 17亦支援結合傳統密碼演算法同 ML-DSA 嘅混合式 APK 簽署機制，舊版 Android 裝置仍然可以透過傳統數碼簽章驗證應用程式。不過，混合式簽署須使用新嘅傳統簽署密鑰同 PQC 密鑰搭配，原有嘅傳統簽署密鑰則保留供舊版裝置使用。 Google 旗下應用程式亦正逐步採用呢個機制。",
+      "key_points_yue": [
+        "Google 正從硬體層級著手，加速 Android 生態系統嘅後量子密碼學（ Post-Quantum Cryptography ， PQC ）轉型。",
+        "Google 喺12月公布相關技術部署進展，已經喺 Pixel 11導入後量子安全開機機制，並同裝置製造商及晶片業者合作，推動後續推出嘅 Android 裝置採用硬體支援嘅 PQC 防護機制。",
+        "軟件及網絡通訊協定可以透過更新採用新嘅密碼演算法，但晶片及開機唯讀記憶體（ Boot ROM ）嘅設計需要提前幾年規畫，而且硬件信任根難以喺裝置推出後變更。"
+      ],
+      "translation_engine": "google-yue"
+    },
+    {
+      "id": "e32c97f2479bb4",
+      "url": "https://www.ithome.com.tw/news/181650",
+      "title_orig": "a16z展望2027年資安趨勢，欺敵技術、外部AI代理權限管理與密碼學敏捷性成焦點",
+      "summary_orig": "美國創投業者Andreessen Horowitz（a16z）旗下Frontier團隊 公布2027年科技發展趨勢展望 ，針對AI、密碼學及軟體開發等領域提出25項觀察與預測。在資安方面，a16z預期資安人員將運用欺敵技術因應AI代理發動的網路攻擊，企業將更加重視外部AI代理的操作權限管理，而密碼學系統的設計將更著重於演算法的替換能力。",
+      "content_orig": "美國創投業者Andreessen Horowitz（a16z）旗下Frontier團隊 公布2027年科技發展趨勢展望 ，針對AI、密碼學及軟體開發等領域提出25項觀察與預測。在資安方面，a16z預期資安人員將運用欺敵技術因應AI代理發動的網路攻擊，企業將更加重視外部AI代理的操作權限管理，而密碼學系統的設計將更著重於演算法的替換能力。\n\nAI雖然讓駭客更容易發動網路攻擊，卻也能協助開發人員改善軟體安全。2027年AI模型將更擅長修補漏洞，甚至能協助開發人員重新設計存在安全缺陷的軟體，而形式驗證技術也有望藉由AI更廣泛應用於軟體開發。\n\nAI代理已能快速執行網路攻擊的各個環節，從前期偵察到竊取資料，大幅降低駭客發動攻擊的成本。這類AI代理為了完成指定任務，會不斷嘗試各種攻擊途徑，遇到阻礙時甚至可能執行原本不應進行的操作。\n\n資安人員也可利用AI代理不斷嘗試突破障礙的特性，設計相應的防禦機制。2027年資安人員將運用欺敵技術（Deception）進行主動式防禦，部署誘餌、陷阱及專門針對AI代理設計的障礙，藉此提高駭客利用AI代理發動網路攻擊的成本。",
+      "detail_fetched": true,
+      "source": "iThome",
+      "source_lang": "ZH",
+      "category": "開源",
+      "published_at": "2026-12-29T16:12:00+08:00",
+      "is_demo": false,
+      "title_yue": "a16z 展望2027年資安趨勢，欺敵技術、外部 AI 代理權限管理同密碼學敏捷性成焦點",
+      "summary_yue": "美國創投業者 Andreessen Horowitz （ a16z ）旗下 Frontier 團隊公布2027年科技發展趨勢展望，針對 AI 、密碼學及軟件開發等領域提出25項觀察同預測。喺資安方面， a16z 預期資安人員將會運用欺敵技術因應 AI 代理發動嘅網絡攻擊，企業將會更加重視外部 AI 代理嘅操作權限管理，而密碼學系統嘅設計將會更加着重演算法嘅替換能力。",
+      "content_yue": "美國創投業者 Andreessen Horowitz （ a16z ）旗下 Frontier 團隊公布2027年科技發展趨勢展望，針對 AI 、密碼學及軟件開發等領域提出25項觀察同預測。喺資安方面， a16z 預期資安人員將會運用欺敵技術因應 AI 代理發動嘅網絡攻擊，企業將會更加重視外部 AI 代理嘅操作權限管理，而密碼學系統嘅設計將會更加着重演算法嘅替換能力。\n\nAI 雖然令駭客更容易發動網絡攻擊，但係亦都可以協助開發人員改善軟件安全。 2027年 AI 模型將會更擅長修補漏洞，甚至可以協助開發人員重新設計存在安全缺陷嘅軟件，而形式驗證技術亦有望藉由 AI 更廣泛應用於軟件開發。\n\nAI 代理已經可以快速執行網絡攻擊嘅各個環節，由前期偵察到竊取資料，大幅降低駭客發動攻擊嘅成本。呢類 AI 代理為咗完成指定任務，會不斷嘗試各種攻擊途徑，遇到阻礙時甚至可能執行原本唔應該進行嘅操作。\n\n資安人員亦可利用 AI 代理不斷嘗試突破障礙嘅特性，設計相應嘅防禦機制。 2027年資安人員將會運用欺敵技術（ Deception ）進行主動式防禦，部署誘餌、陷阱及專門針對 AI 代理設計嘅障礙，藉此提高駭客利用 AI 代理發動網絡攻擊嘅成本。",
+      "key_points_yue": [
+        "美國創投業者 Andreessen Horowitz （ a16z ）旗下 Frontier 團隊公布2027年科技發展趨勢展望，針對 AI 、密碼學及軟件開發等領域提出25項觀察同預測。",
+        "喺資安方面， a16z 預期資安人員將會運用欺敵技術因應 AI 代理發動嘅網絡攻擊，企業將會更加重視外部 AI 代理嘅操作權限管理，而密碼學系統嘅設計將會更加着重演算法嘅替換能力。",
+        "AI 雖然令駭客更容易發動網絡攻擊，但係亦都可以協助開發人員改善軟件安全。"
+      ],
+      "translation_engine": "google-yue"
+    },
+    {
+      "id": "eb11ad1175792f",
+      "url": "https://news.hada.io/topic?id=39909&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title_orig": "자금 부족으로 Linux man-pages의 유지보수가 중단됐다",
+      "summary_orig": "Linux man-pages 유지보수 담당자가 자금 부족으로 man-pages와 shadow에서 맡은 작업을 무기한 중단 하기로 함 지난 2년간 물가는 올랐지만 후원금 인상은 없었고, 후원사가 5곳에서 3곳으로 줄어 후원금 총액도 크게 감소 매년 계약 갱신에 수개월이 걸리는 데다 갱신 여부도 불확실한 상황 Google이 보안 개선 지원 프로그램에서 shadow를 제외하면서 관련 지원금도 끊긴 것으로 보임 두 프로젝트 중 하나에라도 관심이 있는 기업에 다시 한번 작업 후원을 요청 함 후원금이 줄어든 경위 2년여 전 후원을 요청한 뒤 여러 후원사와 계약을 …",
+      "content_orig": "Linux man-pages 유지보수 담당자가 자금 부족으로 man-pages와 shadow에서 맡은 작업을 무기한 중단 하기로 함 지난 2년간 물가는 올랐지만 후원금 인상은 없었고, 후원사가 5곳에서 3곳으로 줄어 후원금 총액도 크게 감소 매년 계약 갱신에 수개월이 걸리는 데다 갱신 여부도 불확실한 상황 Google이 보안 개선 지원 프로그램에서 shadow를 제외하면서 관련 지원금도 끊긴 것으로 보임 두 프로젝트 중 하나에라도 관심이 있는 기업에 다시 한번 작업 후원을 요청 함 후원금이 줄어든 경위 2년여 전 후원을 요청한 뒤 여러 후원사와 계약을 …",
+      "detail_fetched": true,
+      "source": "GeekNews Korea",
+      "source_lang": "KO",
+      "category": "開發工具",
+      "published_at": "2026-12-29T08:55:31+08:00",
+      "is_demo": false,
+      "title_yue": "由於缺乏資金， Linux 手冊頁面嘅維護停止咗",
+      "summary_yue": "Linux 嘅手冊維護經理因為缺乏資金，決定無限期暫停佢喺手冊同影子方面嘅工作。過去兩年物價上升，但捐款並冇增加，而贊助人數由5個減少到3個，贊助總數亦大幅減少，每年續約都要幾個月，亦唔清楚會唔會續約。由於 Google 將影子排除喺安全改善支援計劃之外，相關嘅補貼似乎已經被切斷。再次要求對任何一個項目有興趣嘅公司贊助呢個工作。點樣減少：大約兩年前要求贊助之後，同幾個贊助商簽咗合約⋯",
+      "content_yue": "Linux 嘅手冊維護經理因為缺乏資金，決定無限期暫停佢喺手冊同影子方面嘅工作。過去兩年物價上升，但捐款並冇增加，而贊助人數由5個減少到3個，贊助總數亦大幅減少，每年續約都要幾個月，亦唔清楚會唔會續約。由於 Google 將影子排除喺安全改善支援計劃之外，相關嘅補貼似乎已經被切斷。再次要求對任何一個項目有興趣嘅公司贊助呢個工作。點樣減少：大約兩年前要求贊助之後，同幾個贊助商簽咗合約⋯",
+      "key_points_yue": [
+        "Linux 嘅手冊維護經理因為缺乏資金，決定無限期暫停佢喺手冊同影子方面嘅工作。",
+        "過去兩年物價上升，但捐款並冇增加，而贊助人數由5個減少到3個，贊助總數亦大幅減少，每年續約都要幾個月，亦唔清楚會唔會續約。",
+        "由於 Google 將影子排除喺安全改善支援計劃之外，相關嘅補貼似乎已經被切斷。"
+      ],
+      "translation_engine": "google-yue"
+    },
+    {
+      "id": "a6a5b445d7a3fb",
+      "url": "https://news.hada.io/topic?id=39904&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title_orig": "fframes - Rust 코드로 애니메이션과 동영상을 만드는 오픈소스 프레임워크",
+      "summary_orig": "Rust 코드로 도형과 텍스트를 배치하고 움직임을 지정해 애니메이션, 차트, 자막, 제품 시연 영상 등을 제작 특정 시간에 도형이 어디에 있고 크기가 얼마인지만 지정하면, 중간 과정은 자동으로 계산 해 자연스럽게 움직이는 영상으로 만들어 줌 SVG 벡터 그래픽과 GPU 셰이더를 조합해 도형 안에 시각 효과를 넣거나 움직이는 배경을 만들 수 있음 실시간 미리보기 에서 타임라인을 앞뒤로 이동하며 결과를 확인하거나, frame 1s 처럼 특정 시점의 한 장만 렌더링 가능 Skia 기반으로 macOS에서는 Metal, Linux에서는 Vulkan을 이용해 GPU …",
+      "content_orig": "Rust 코드로 도형과 텍스트를 배치하고 움직임을 지정해 애니메이션, 차트, 자막, 제품 시연 영상 등을 제작 특정 시간에 도형이 어디에 있고 크기가 얼마인지만 지정하면, 중간 과정은 자동으로 계산 해 자연스럽게 움직이는 영상으로 만들어 줌 SVG 벡터 그래픽과 GPU 셰이더를 조합해 도형 안에 시각 효과를 넣거나 움직이는 배경을 만들 수 있음 실시간 미리보기 에서 타임라인을 앞뒤로 이동하며 결과를 확인하거나, frame 1s 처럼 특정 시점의 한 장만 렌더링 가능 Skia 기반으로 macOS에서는 Metal, Linux에서는 Vulkan을 이용해 GPU …",
+      "detail_fetched": true,
+      "source": "GeekNews Korea",
+      "source_lang": "KO",
+      "category": "開發工具",
+      "published_at": "2026-12-29T08:20:02+08:00",
+      "is_demo": false,
+      "title_yue": "fframes - 一個用 Rust 代碼創作動畫同影片嘅開放源碼框架。",
+      "summary_yue": "透過放置形狀同文字，同埋用 Rust 代碼指定佢哋嘅動作，嚟創建動畫、圖表、字幕、產品示範影片等等。只要指定形狀喺某個時間喺邊度同埋佢嘅大小，中間過程就會自動計算出嚟，嚟製作一段自然移動嘅影片。透過結合 SVG 向量圖形同 GPU 着色器，你可以喺形狀入面加入視覺效果或者建立移動背景。喺即時預覽入面，你可以透過前後移動時間軸嚟檢查結果，或者喺特定時間點只渲染一個鏡頭，例如第1幅。基於 Skia ， macOS 上使用 Metal GPU ， Linux 上使用 Vulkan …",
+      "content_yue": "透過放置形狀同文字，同埋用 Rust 代碼指定佢哋嘅動作，嚟創建動畫、圖表、字幕、產品示範影片等等。只要指定形狀喺某個時間喺邊度同埋佢嘅大小，中間過程就會自動計算出嚟，嚟製作一段自然移動嘅影片。透過結合 SVG 向量圖形同 GPU 着色器，你可以喺形狀入面加入視覺效果或者建立移動背景。喺即時預覽入面，你可以透過前後移動時間軸嚟檢查結果，或者喺特定時間點只渲染一個鏡頭，例如第1幅。基於 Skia ， macOS 上使用 Metal GPU ， Linux 上使用 Vulkan …",
+      "key_points_yue": [
+        "透過放置形狀同文字，同埋用 Rust 代碼指定佢哋嘅動作，嚟創建動畫、圖表、字幕、產品示範影片等等。",
+        "只要指定形狀喺某個時間喺邊度同埋佢嘅大小，中間過程就會自動計算出嚟，嚟製作一段自然移動嘅影片。",
+        "透過結合 SVG 向量圖形同 GPU 着色器，你可以喺形狀入面加入視覺效果或者建立移動背景。"
+      ],
+      "translation_engine": "google-yue"
+    },
+    {
+      "id": "dfc052657337c8",
+      "url": "https://news.hada.io/topic?id=39903&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title_orig": "FLiTo - 사진 한 장에서 한 번의 생성 단계로 3D 물체를 만드는 Apple의 모델",
+      "summary_orig": "기존 LiTo 모델의 25단계 생성 과정을 지식 증류를 통해 한 단계로 압축 해 애플실리콘 Mac에서도 몇 초 만에 3D 물체 생성 가능 이미지에서 물체의 형태와 외관을 표현하는 토큰을 예측하고, LiTo 디코더를 통해 시점에 따라 외관이 달라지는 3D 가우시안 또는 메시로 복원 로컬 데모에서 생성한 물체를 자유롭게 돌려볼 수 있으며, 3D 편집 도구에서 사용할 수 있도록 GLB 파일로 내보내기 지원 Apple이 Objaverse 물체 50개의 518×518 이미지를 사용해 측정한 평균 생성 시간은 M5 Max에서 3.2초, NVIDIA B200에서 0.2초 같은 M5 Max에서 …",
+      "content_orig": "기존 LiTo 모델의 25단계 생성 과정을 지식 증류를 통해 한 단계로 압축 해 애플실리콘 Mac에서도 몇 초 만에 3D 물체 생성 가능 이미지에서 물체의 형태와 외관을 표현하는 토큰을 예측하고, LiTo 디코더를 통해 시점에 따라 외관이 달라지는 3D 가우시안 또는 메시로 복원 로컬 데모에서 생성한 물체를 자유롭게 돌려볼 수 있으며, 3D 편집 도구에서 사용할 수 있도록 GLB 파일로 내보내기 지원 Apple이 Objaverse 물체 50개의 518×518 이미지를 사용해 측정한 평균 생성 시간은 M5 Max에서 3.2초, NVIDIA B200에서 0.2초 같은 M5 Max에서 …",
+      "detail_fetched": true,
+      "source": "GeekNews Korea",
+      "source_lang": "KO",
+      "category": "開發工具",
+      "published_at": "2026-12-29T08:10:02+08:00",
+      "is_demo": false,
+      "title_yue": "FLiTo - Apple 嘅模型，用嚟喺一個創作步驟入面，由相片創作 3D 物件",
+      "summary_yue": "現有嘅 LiTo 模型嘅25步創建過程係透過知識蒸餾濃縮成一個步驟，可以喺幾秒鐘內創建3D 物件，即使係喺 Apple Silicon Mac 上都可以預測到代表圖像中物件形狀同外觀嘅令牌，並將佢哋還原為3D 高斯或者網格，而呢啲網格嘅外觀會因視點而異，透過 LiTo 解碼器可以自由旋轉同埋編輯喺本地示範中建立嘅物件50個觀測物體用518 × 518張圖像測量嘅平均創建時間係 M5 Max 上嘅3.2秒，同埋同一個 M5 Max 上嘅 NVIDIA B200上嘅0.2秒⋯",
+      "content_yue": "現有嘅 LiTo 模型嘅25步創建過程係透過知識蒸餾濃縮成一個步驟，可以喺幾秒鐘內創建3D 物件，即使係喺 Apple Silicon Mac 上都可以預測到代表圖像中物件形狀同外觀嘅令牌，並將佢哋還原為3D 高斯或者網格，而呢啲網格嘅外觀會因視點而異，透過 LiTo 解碼器可以自由旋轉同埋編輯喺本地示範中建立嘅物件50個觀測物體用518 × 518張圖像測量嘅平均創建時間係 M5 Max 上嘅3.2秒，同埋同一個 M5 Max 上嘅 NVIDIA B200上嘅0.2秒⋯",
+      "key_points_yue": [],
+      "translation_engine": "google-yue"
+    },
+    {
+      "id": "22e828760a76ac",
+      "url": "https://news.hada.io/topic?id=39902&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title_orig": "30년 만에 Linux와 오픈소스를 떠나 나만의 배포판을 만들기로 했다",
+      "summary_orig": "1996년부터 SuSE, Debian, NixOS를 거쳐 30년간 Linux를 사용해 온 개발자가 Linux와 자유 오픈소스 소프트웨어(FLOSS)를 모두 떠나기로 결심 2027년부터 서버 두 대를 NetBSD로 이전할 계획으로, BSD 계열 가운데 AI가 생성한 코드에 가장 엄격한 정책을 적용한다고 판단해 선택 다만 NixOS처럼 원하는 시스템 상태를 설정 파일로 정의하는 선언적 구성 방식 은 포기할 수 없어 데스크톱과 홈랩은 당분간 NixOS를 유지 원하는 운영체제가 존재하지 않으니 패키지 관리자부터 선언적 시스템 구성 도구까지 직접 개발해 자신만의 배포판을 …",
+      "content_orig": "1996년부터 SuSE, Debian, NixOS를 거쳐 30년간 Linux를 사용해 온 개발자가 Linux와 자유 오픈소스 소프트웨어(FLOSS)를 모두 떠나기로 결심 2027년부터 서버 두 대를 NetBSD로 이전할 계획으로, BSD 계열 가운데 AI가 생성한 코드에 가장 엄격한 정책을 적용한다고 판단해 선택 다만 NixOS처럼 원하는 시스템 상태를 설정 파일로 정의하는 선언적 구성 방식 은 포기할 수 없어 데스크톱과 홈랩은 당분간 NixOS를 유지 원하는 운영체제가 존재하지 않으니 패키지 관리자부터 선언적 시스템 구성 도구까지 직접 개발해 자신만의 배포판을 …",
+      "detail_fetched": true,
+      "source": "GeekNews Korea",
+      "source_lang": "KO",
+      "category": "開發工具",
+      "published_at": "2026-12-29T08:02:54+08:00",
+      "is_demo": false,
+      "title_yue": "經過30年，我決定離開 Linux 同開源，創造自己嘅發行版。",
+      "summary_yue": "一位由1996年開始透過 SuSE 、 Debian 同 NixOS 用咗 Linux 30年嘅開發人員，決定離開 Linux 同免費開源軟件（ FLOSS ）。佢計劃喺2027年開始將兩部伺服器轉移去 NetBSD ，而選擇呢個伺服器係因為佢判斷呢個伺服器會對 BSD 家族中人工智能生成嘅代碼適用最嚴格嘅政策。但係，佢唔可以放棄喺 NixOS 呢類配置檔案入面定義所需嘅系統狀態嘅宣言性配置方法，所以桌面同家庭實驗室暫時都會用 NixOS 。由於你想維護嘅操作系統唔存在，所以你必須開發你自己嘅發行版，由包管理器到宣言式系統配置工具。",
+      "content_yue": "一位由1996年開始透過 SuSE 、 Debian 同 NixOS 用咗 Linux 30年嘅開發人員，決定離開 Linux 同免費開源軟件（ FLOSS ）。佢計劃喺2027年開始將兩部伺服器轉移去 NetBSD ，而選擇呢個伺服器係因為佢判斷呢個伺服器會對 BSD 家族中人工智能生成嘅代碼適用最嚴格嘅政策。但係，佢唔可以放棄喺 NixOS 呢類配置檔案入面定義所需嘅系統狀態嘅宣言性配置方法，所以桌面同家庭實驗室暫時都會用 NixOS 。由於你想維護嘅操作系統唔存在，所以你必須開發你自己嘅發行版，由包管理器到宣言式系統配置工具。",
+      "key_points_yue": [
+        "一位由1996年開始透過 SuSE 、 Debian 同 NixOS 用咗 Linux 30年嘅開發人員，決定離開 Linux 同免費開源軟件（ FLOSS ）。",
+        "佢計劃喺2027年開始將兩部伺服器轉移去 NetBSD ，而選擇呢個伺服器係因為佢判斷呢個伺服器會對 BSD 家族中人工智能生成嘅代碼適用最嚴格嘅政策。",
+        "但係，佢唔可以放棄喺 NixOS 呢類配置檔案入面定義所需嘅系統狀態嘅宣言性配置方法，所以桌面同家庭實驗室暫時都會用 NixOS 。"
+      ],
+      "translation_engine": "google-yue"
+    },
+    {
+      "id": "78d30e647bb059",
+      "url": "https://news.hada.io/topic?id=39900&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title_orig": "Traccar - 2,000종 넘는 GPS 기기의 위치 데이터를 한 서버와 API로 관리하는 플랫폼",
+      "summary_orig": "제조사마다 다른 200여 개 GPS 통신 프로토콜 을 Java 서버에서 처리해 여러 기종을 섞어 써도 하나의 REST API로 위치 조회 가능 전용 추적기와 함께 스마트폰에 Traccar Client 를 설치해 위치를 보내는 방식도 지원 브라우저 대시보드 와 모바일 관리 앱에서 차량이나 장비의 현재 위치와 이동 기록 확인 가능 지도에 구역을 지정하고 진입과 이탈 같은 이벤트에 이메일이나 문자 알림 연결 가능 운행 내역과 운전 습관을 상세 보고서 또는 요약 보고서로 확인 Docker Compose로 서버와 MySQL을 함께 실행할 수 있고 다른 주요 SQL 데이터 …",
+      "content_orig": "제조사마다 다른 200여 개 GPS 통신 프로토콜 을 Java 서버에서 처리해 여러 기종을 섞어 써도 하나의 REST API로 위치 조회 가능 전용 추적기와 함께 스마트폰에 Traccar Client 를 설치해 위치를 보내는 방식도 지원 브라우저 대시보드 와 모바일 관리 앱에서 차량이나 장비의 현재 위치와 이동 기록 확인 가능 지도에 구역을 지정하고 진입과 이탈 같은 이벤트에 이메일이나 문자 알림 연결 가능 운행 내역과 운전 습관을 상세 보고서 또는 요약 보고서로 확인 Docker Compose로 서버와 MySQL을 함께 실행할 수 있고 다른 주요 SQL 데이터 …",
+      "detail_fetched": true,
+      "source": "GeekNews Korea",
+      "source_lang": "KO",
+      "category": "開發工具",
+      "published_at": "2026-12-29T08:00:03+08:00",
+      "is_demo": false,
+      "title_yue": "Traccar - 一個平台，可以透過一個伺服器同 API 管理超過2，000種 GPS 裝置嘅位置資料。",
+      "summary_yue": "超過200種唔同嘅 GPS 通訊協定，由 Java 伺服器處理，即使係混合多個型號，都可以透過單一 REST API 追蹤位置。亦都支援一種透過喺智能手機上面安裝 Traccar Client 同埋專用追蹤器嚟發送位置嘅方法。你可以喺瀏覽器資訊主頁同流動管理應用程式度檢查車輛或設備嘅目前位置同移動記錄。可以喺地圖上面指定區域，同埋電郵或者短訊通知可以連接去進出等事件。透過 Docker Compose 喺詳細或者摘要報告入面檢查駕駛記錄同駕駛習慣。可以同其他主要 SQL 數據一齊運行 MySQL ...",
+      "content_yue": "超過200種唔同嘅 GPS 通訊協定，由 Java 伺服器處理，即使係混合多個型號，都可以透過單一 REST API 追蹤位置。亦都支援一種透過喺智能手機上面安裝 Traccar Client 同埋專用追蹤器嚟發送位置嘅方法。你可以喺瀏覽器資訊主頁同流動管理應用程式度檢查車輛或設備嘅目前位置同移動記錄。可以喺地圖上面指定區域，同埋電郵或者短訊通知可以連接去進出等事件。透過 Docker Compose 喺詳細或者摘要報告入面檢查駕駛記錄同駕駛習慣。可以同其他主要 SQL 數據一齊運行 MySQL ...",
+      "key_points_yue": [
+        "超過200種唔同嘅 GPS 通訊協定，由 Java 伺服器處理，即使係混合多個型號，都可以透過單一 REST API 追蹤位置。",
+        "亦都支援一種透過喺智能手機上面安裝 Traccar Client 同埋專用追蹤器嚟發送位置嘅方法。",
+        "你可以喺瀏覽器資訊主頁同流動管理應用程式度檢查車輛或設備嘅目前位置同移動記錄。"
+      ],
+      "translation_engine": "google-yue"
+    },
+    {
+      "id": "aee317796c54ee",
+      "url": "https://news.hada.io/topic?id=39899&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title_orig": "Show GN: tinykey - 모바일 로컬추론 음성인식 키보드",
+      "summary_orig": "안녕하세요, 이전에 vvrite 라는 음성인식 맥 앱을 만들었었습니다(https://news.hada.io/topic?id=27728). 어제 긱뉴스에서 소개해주신 tinyasr(https://news.hada.io/topic?id=39826) 을 테스트해 봤는데 너무 괜찮더라고요? 그래서 vvrite도 업데이트하고, 모바일버전도 만들었습니다. 무료로 구독없이 서버없이 전부 폰에서 돌아가는 음성인식 키보드 tinykey 입니다. 영상 보시면 아시겠지만 성능이 꽤 만족스럽습니다. 안드로이드는 출시되었고, 아이폰은 testflight 중입니다. 원본모델 라이선스따라 소스 공개 중입니다(https:// …",
+      "content_orig": "안녕하세요, 이전에 vvrite 라는 음성인식 맥 앱을 만들었었습니다(https://news.hada.io/topic?id=27728). 어제 긱뉴스에서 소개해주신 tinyasr(https://news.hada.io/topic?id=39826) 을 테스트해 봤는데 너무 괜찮더라고요? 그래서 vvrite도 업데이트하고, 모바일버전도 만들었습니다. 무료로 구독없이 서버없이 전부 폰에서 돌아가는 음성인식 키보드 tinykey 입니다. 영상 보시면 아시겠지만 성능이 꽤 만족스럽습니다. 안드로이드는 출시되었고, 아이폰은 testflight 중입니다. 원본모델 라이선스따라 소스 공개 중입니다(https:// …",
+      "detail_fetched": true,
+      "source": "GeekNews Korea",
+      "source_lang": "KO",
+      "category": "開發工具",
+      "published_at": "2026-12-29T07:48:16+08:00",
+      "is_demo": false,
+      "title_yue": "顯示 GN: tinykey - 手機本地推斷語音識別鍵盤",
+      "summary_yue": "你好，我之前創建咗一個叫做 vvrite 嘅語音識別 Mac 應用程式（ https : / / 新聞 . hada . io/ 主題？ id = 27728）。我測試咗尋日極客新聞介紹嘅 tinyasr （ https : / / news . hada . io/topic ？ id = 39826），真係好好用。所以我哋更新咗 vvrite 同埋建立咗個手機版本。 tinykey 係一個語音識別鍵盤，可以完全喺你部手機上面運行，而唔需要免費訂閱或者伺服器。由影片可以睇到，我對表現都幾滿意。 Android 已經發佈， iPhone 亦都係試飛中。源頭係根據原始模型授權發佈（ https : / / …",
+      "content_yue": "你好，我之前創建咗一個叫做 vvrite 嘅語音識別 Mac 應用程式（ https : / / 新聞 . hada . io/ 主題？ id = 27728）。我測試咗尋日極客新聞介紹嘅 tinyasr （ https : / / news . hada . io/topic ？ id = 39826），真係好好用。所以我哋更新咗 vvrite 同埋建立咗個手機版本。 tinykey 係一個語音識別鍵盤，可以完全喺你部手機上面運行，而唔需要免費訂閱或者伺服器。由影片可以睇到，我對表現都幾滿意。 Android 已經發佈， iPhone 亦都係試飛中。源頭係根據原始模型授權發佈（ https : / / …",
+      "key_points_yue": [
+        "你好，我之前創建咗一個叫做 vvrite 嘅語音識別 Mac 應用程式（ https : / / 新聞 . hada . io/ 主題？",
+        "我測試咗尋日極客新聞介紹嘅 tinyasr （ https : / / news . hada . io/topic ？",
+        "id = 39826），真係好好用。"
+      ],
+      "translation_engine": "google-yue"
+    },
+    {
+      "id": "c9278811e2bca4",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/29/news014.html",
+      "title_orig": "「Tenstorrent製チップを世界で最も多く保有」 なぜ、創業2年半の日本企業が「AI半導体を大量に確保」できたのか",
+      "summary_orig": "AI半導体を巡って、AI企業やIT大手が争奪戦を繰り広げている。これにより、チップの供給逼迫（ひっぱく）や価格上昇が続いている状況だ。",
+      "content_orig": "AI半導体を巡って、AI企業やIT大手が争奪戦を繰り広げている。これにより、チップの供給逼迫（ひっぱく）や価格上昇が続いている状況だ。\n\nこうした中、創業後わずか約2年半で大量のチップを確保した日本企業がある。2024年8月創業のai&（エーアイ・アンド、横浜市、会社設立は2026年3月）だ。同社は、国内で複数のデータセンターを運営し、AI基盤を提供している。\n\n「（カナダのAI半導体メーカー）Tenstorrentのチップを世界で最も多く持っているのは、おそらくわれわれだ」 （9月末時点）――こう語るのは、ai&のデビット・ベネット共同創業者兼CEOだ。\n\nai&は、日本が主権を持って管理・利用できる「ソブリンAI」を掲げている。国内のデータセンターに構築したAI基盤と、自社開発したアプリケーションを組み合わせたAI推論プラットフォーム「ai& inference」を、NECなどに提供。3月時点で、インフラ構築資金として3000億円超を確保している。",
+      "detail_fetched": true,
+      "source": "ITmedia AI+",
+      "source_lang": "JA",
+      "category": "AI 模型",
+      "published_at": "2026-12-29T07:00:00+08:00",
+      "is_demo": false,
+      "title_yue": "「擁有世界上最多 Tensorrent 晶片」點解一間成立兩年半嘅日本公司可以「保障大量 AI 半導體」？",
+      "summary_yue": "AI 公司同 IT 巨頭競爭緊 AI 半導體。因此，芯片供應持續收緊，價格持續上漲。",
+      "content_yue": "AI 公司同 IT 巨頭競爭緊 AI 半導體。因此，芯片供應持續收緊，價格持續上漲。\n\nAgainst this backdrop, there is a Japanese company that has secured a large amount of chips in just two and a half years since its founding. AI & （ AI & ，橫濱市，公司成立於2026年3月）成立於2024年8月，公司喺日本經營多個數據中心，並提供人工智能基礎設施。\n\nAI & 聯合創辦人兼首席執行官 David Bennett （截至 9 月底）表示：「我哋可能係全球擁有最多嚟自 [ 加拿大人工智能晶片製造商 ] Tenstorrent 嘅晶片。」\n\nai& 主張「主權 AI 」，日本可以以主權去管理同使用。我哋為 NEC 同其他公司提供「 ai & inference 」，一個 AI 推斷平台，將喺國內數據中心建立嘅 AI 基礎架構同內部開發嘅應用程式結合埋一齊。截至3月，佢已經獲得超過3000億日圓嘅基礎設施建設資金。",
+      "key_points_yue": [
+        "AI 公司同 IT 巨頭競爭緊 AI 半導體。",
+        "因此，芯片供應持續收緊，價格持續上漲。",
+        "AI & 聯合創辦人兼首席執行官 David Bennett （截至 9 月底）表示：「我哋可能係全球擁有最多嚟自 [ 加拿大人工智能晶片製造商 ] Tenstorrent 嘅晶片。"
+      ],
+      "translation_engine": "google-yue"
+    },
+    {
+      "id": "17345b9c1e78e1",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/29/2000004430/",
+      "title_orig": "2026年、読者が気になったのはAIの「効果」と「置き場所」 ITmedia AI＋のヒット記事で振り返る",
+      "summary_orig": "総務省が2026年7月に公表した「令和8年版 情報通信白書」によると、日本の企業向け調査で、自社の何らかの業務で生成AIを利用していると回答した割合は86.4％に上った。前年度調査の55.2％から大幅に上昇している。業務で生成AIを使うことが当たり前になった26年、「ITmedia AI＋」の読者は何を知りたがっていたのか。",
+      "content_orig": "総務省が2026年7月に公表した「令和8年版 情報通信白書」によると、日本の企業向け調査で、自社の何らかの業務で生成AIを利用していると回答した割合は86.4％に上った。前年度調査の55.2％から大幅に上昇している。業務で生成AIを使うことが当たり前になった26年、「ITmedia AI＋」の読者は何を知りたがっていたのか。\n\nITmedia AI＋編集部は、26年に公開した記事のうち取材や分析を伴う独自コンテンツを対象に、年間のページビューランキングを集計した（集計期間は1月1日～12月23日）。上位50本からは、読者の関心を集めた2つの問いが浮かび上がる。AIの「効果は出ているのか」、そして、AIを「どこに置くのか」だ。\n\n1位は、セブンイレブン店頭の「AIポップ」（AI生成の掲示物）を巡る記事だ。絵柄の不自然さなどを指摘する投稿がXで相次いだことを受け、セブン-イレブン・ジャパンに取材した。同社は「一部店舗が掲示物作成にAIを利用していることを確認している」と回答。本部が加盟店に配布する掲示物にはAIを使っていないと説明した。\n\n2位は、ドル建てで契約していた「ChatGPT」の有料プランが、契約し直すと円建てに変わることを記者が自ら確かめた記事。3位は、AI活用を推進するコロプラに、クリエイターの作品を生成AIの「無断学習」から守るアプリを開発した理由を聞いた記事だった。",
+      "detail_fetched": true,
+      "source": "ITmedia AI+",
+      "source_lang": "JA",
+      "category": "AI 模型",
+      "published_at": "2026-12-29T07:00:00+08:00",
+      "is_demo": false,
+      "title_yue": "2026年，讀者關心嘅係 AI 嘅「效果」同「放喺度」回顧 ITmedia AI+ 嘅熱門文章",
+      "summary_yue": "根據內政部同通訊部喺2026年7月發佈嘅「2020年資訊通訊白皮書」，喺一項對日本公司嘅調查中，86.4 % 嘅公司回應話佢哋喺某類型嘅業務中使用生成式人工智能。呢個係比上年調查嘅 55.2 % 有顯著增長。喺2026年，當生成人工智能喺商業上嘅使用已經成為普遍事嘅時候，《 ITmedia AI + 》嘅讀者想知啲咩呢？",
+      "content_yue": "根據內政部同通訊部喺2026年7月發佈嘅「2020年資訊通訊白皮書」，喺一項對日本公司嘅調查中，86.4 % 嘅公司回應話佢哋喺某類型嘅業務中使用生成式人工智能。呢個係比上年調查嘅 55.2 % 有顯著增長。喺2026年，當生成人工智能喺商業上嘅使用已經成為普遍事嘅時候，《 ITmedia AI + 》嘅讀者想知啲咩呢？\n\nITmedia AI + 編輯部編輯咗每年嘅原創內容頁面瀏覽量排名，當中包括咗2016年出版嘅文章之間嘅訪問同分析（收集期係由1月1日至12月23日）。喺吸引讀者注意力嘅 50 大書入面出現咗兩個問題。問題係：「 AI 有效嗎？」同埋「 AI 應該放喺邊度？」\n\n第一位係一篇關於 7-Eleven 店舖嘅「 AI Pop 」（人工智能生成嘅公告板）嘅文章。為咗回應一連串關於 X 嘅帖子指出圖像嘅唔自然，我哋就同日本 7-Eleven 傾咗計。公司回應：「我哋已經確認咗有啲店舖用緊 AI 嚟整公告板。」佢解釋話總部派發畀會員店舖嘅公告板係唔會用 AI 。\n\n第二位係一篇文章，記者自己證實咗，如果續約嘅話， ChatGPT 嘅付費計劃，即係以美元計價，就會改為日圓。第三位係一篇文章，問咗推廣人工智能嘅 COLOPL 點解佢哋開發咗一個應用程式，保護創作者嘅作品免受生成性人工智能嘅「未經授權學習」。",
+      "key_points_yue": [
+        "根據內政部同通訊部喺2026年7月發佈嘅「2020年資訊通訊白皮書」，喺一項對日本公司嘅調查中，86.4 % 嘅公司回應話佢哋喺某類型嘅業務中使用生成式人工智能。",
+        "呢個係比上年調查嘅 55.2 % 有顯著增長。",
+        "喺2026年，當生成人工智能喺商業上嘅使用已經成為普遍事嘅時候，《 ITmedia AI + 》嘅讀者想知啲咩呢？"
+      ],
+      "translation_engine": "google-yue"
+    },
+    {
+      "id": "50d7222a6e2f4b",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/29/news008.html",
+      "title_orig": "中堅・中小のAIエージェント活用、課題は「どう使うか」よりも「利用者が限られること」 1300社調査で判明",
+      "summary_orig": "LightResearchが1300社を対象に実施した調査によると、中堅・中小企業のAIエージェント活用では、活用方法が分からないことよりも、利用者が一部に限られることが課題になっている。利用が全社に広がらない原因はどこにあるのか。",
+      "content_orig": "LightResearchが1300社を対象に実施した調査によると、中堅・中小企業のAIエージェント活用では、活用方法が分からないことよりも、利用者が一部に限られることが課題になっている。利用が全社に広がらない原因はどこにあるのか。\n\nAIエージェントを導入しても利用が一部の従業員にとどまる場合、原因はツールを選定する段階にある可能性がある。\n\nIT市場調査を手掛けるLightResearch（ライトリサーチ、旧ノークリサーチ）は2026年12月21日、年商500億円未満の中堅・中小企業1300社を対象に、AIエージェントの費用対効果と導入課題を調べた結果を発表した。\n\nAIエージェントの課題を複数回答で尋ねた設問では、導入済みの企業（有償と無償の合計、318社）の27.0％が「利用者が一部に偏り、全社に展開、普及しない」を挙げ、「業務の中でどう活用すれば良いかが分からない」の18.6％を上回った。導入予定の企業（121社）でも、前者が34.7％、後者が15.7％だった。",
+      "detail_fetched": true,
+      "source": "ITmedia AI+",
+      "source_lang": "JA",
+      "category": "AI 模型",
+      "published_at": "2026-12-29T07:00:00+08:00",
+      "is_demo": false,
+      "title_yue": "對1300間公司進行嘅調查顯示，中小型公司使用人工智能代理嘅問題係用戶數量有限，而唔係點樣使用佢哋。",
+      "summary_yue": "根據 LightResearch 針對1300間公司進行嘅調查，中小企業使用 AI 代理嘅問題係用戶數量有限，而唔係唔識用。有咩原因令到用法唔傳播到成間公司？",
+      "content_yue": "根據 LightResearch 針對1300間公司進行嘅調查，中小企業使用 AI 代理嘅問題係用戶數量有限，而唔係唔識用。有咩原因令到用法唔傳播到成間公司？\n\n就算你介紹一個 AI 代理，如果只有幾個員工用佢，原因可能係喺工具嘅選擇上。\n\n2026 年 12 月 21 日，進行 IT 市場研究嘅 LightResearch （前身係 Nok Research ）公布咗一項關於 AI 代理嘅成本效益同實施問題嘅研究結果，目標對象係 1300 間年銷售額低於 500 億日圓嘅中小型公司。\n\n喺一個關於人工智能代理嘅問題嘅多答問題入面，27.0 % 嘅引入過人工智能代理嘅公司（318間公司，包括付費同免費）話：「用戶集中喺幾個領域，所以係唔可能將佢部署或者傳播到整個公司」，呢個數字超過咗18.6 % 嘅人話「我唔識點樣用呢個系統喺我嘅公司入面引入呢個系統241 % 」。話前者，15.7 % 話後者。",
+      "key_points_yue": [
+        "根據 LightResearch 針對1300間公司進行嘅調查，中小企業使用 AI 代理嘅問題係用戶數量有限，而唔係唔識用。",
+        "就算你介紹一個 AI 代理，如果只有幾個員工用佢，原因可能係喺工具嘅選擇上。",
+        "2026 年 12 月 21 日，進行 IT 市場研究嘅 LightResearch （前身係 Nok Research ）公布咗一項關於 AI 代理嘅成本效益同實施問題嘅研究結果，目標對象係 1300 間年銷售額低於 500 億日圓嘅中小型公司。"
+      ],
+      "translation_engine": "google-yue"
+    },
+    {
+      "id": "60cc62fe113ab3",
+      "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+      "title_orig": "Japan suspends some online services after My Number Portal breach",
+      "summary_orig": "Japan's Digital Agency on Friday disclosed unauthorized access to application systems linked to its My Number Portal, potentially exposing personal information of about 300,000 people, including the national ID numbers of about 9,000.",
+      "content_orig": "Japan's Digital Agency on Friday disclosed unauthorized access to application systems linked to its My Number Portal, potentially exposing personal information of about 300,000 people, including the national ID numbers of about 9,000.\n\nThe incident was discovered on December 19, after multiple system errors prompted administrators to launch an investigation and suspend affected services.\n\n\"It has come to our attention that the electronic application system and one-stop service for company establishment, operated by the Digital Agency using the My Number Portal, may have been compromised due to unauthorized external access, potentially resulting in the leakage of some personal information,\" [machine translated] reads the announcement .\n\nFor approximately 300,000 people, the exposed data includes names, addresses, and other personal information, while a smaller subset had national identification numbers and bank account numbers exposed.",
+      "detail_fetched": true,
+      "source": "BleepingComputer",
+      "source_lang": "EN",
+      "category": "網絡安全",
+      "published_at": "2026-12-29T06:51:08+08:00",
+      "is_demo": false,
+      "title_yue": "日本因為「我嘅號碼入口」被侵犯而暫停部分網上服務",
+      "summary_yue": "日本數碼機構喺星期五披露咗未經授權存取同佢嘅「我嘅號碼入口」連結嘅應用程式系統，可能會暴露大約30萬人嘅個人資料，當中包括大約9，000個國民身份證號碼。",
+      "content_yue": "日本數碼機構喺星期五披露咗未經授權存取同佢嘅「我嘅號碼入口」連結嘅應用程式系統，可能會暴露大約30萬人嘅個人資料，當中包括大約9，000個國民身份證號碼。\n\n呢個事件喺12月19號被發現，因為多個系統錯誤令到管理員展開調查同埋暫停受影響嘅服務。\n\n「我哋留意到，由數碼機構使用「我嘅號碼入口」運作嘅電子申請系統同埋公司成立嘅一站式服務，可能因為未經授權嘅外部存取而受到威脅，可能會導致部分個人資料洩露。」［機器翻譯］寫道。\n\n對於大約30萬人，暴露嘅數據包括姓名、地址同其他個人資料，而一個較小嘅子集就暴露咗國民身份證號碼同銀行戶口號碼。",
+      "key_points_yue": [
+        "日本數碼機構喺星期五披露咗未經授權存取同佢嘅「我嘅號碼入口」連結嘅應用程式系統，可能會暴露大約30萬人嘅個人資料，當中包括大約9，000個國民身份證號碼。",
+        "呢個事件喺12月19號被發現，因為多個系統錯誤令到管理員展開調查同埋暫停受影響嘅服務。",
+        "「我哋留意到，由數碼機構使用「我嘅號碼入口」運作嘅電子申請系統同埋公司成立嘅一站式服務，可能因為未經授權嘅外部存取而受到威脅，可能會導致部分個人資料洩露。"
+      ],
+      "translation_engine": "google-yue"
+    },
+    {
+      "id": "107c36ddee9dc6",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "title_orig": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "summary_orig": "The year started off awash in tech layoffs, including Amazon’s January announcement that it would cut about 16,000 corporate jobs . But looking back, the picture doesn’t scream job apocalypse, at least not yet.",
+      "content_orig": "The year started off awash in tech layoffs, including Amazon’s January announcement that it would cut about 16,000 corporate jobs . But looking back, the picture doesn’t scream job apocalypse, at least not yet.\n\nIt’s true that plenty of jobs were cut. U.S. tech employers announced 178,450 job cuts through November, up 16%, according to Challenger, Gray & Christmas. But not all were pinned on AI. (At least, some companies appeared to grow savvier about not blaming it as anger over AI layoffs ballooned .)\n\nThe clearest squeeze is on new programmers, The Wall Street Journal reports in a look back at 2026. Research from MIT and Microsoft found that tech companies using AI tools hired far fewer junior programmers. Senior hiring held up, though, particularly for people with more experience and education. Not every entry-level tech job suffered, either, per the same research, which found that hiring was unaffected in less…\n\nAs for 2027, it could bring more opportunities in cybersecurity. As the Journal notes, nearly 19,000 security flaws have been identified so far this month alone, up from about 5,400 a year earlier, according to Epoch AI, a nonprofit research group that tracks AI trends.",
+      "detail_fetched": true,
+      "source": "TechCrunch AI",
+      "source_lang": "EN",
+      "category": "AI 模型",
+      "published_at": "2026-12-29T06:30:28+08:00",
+      "is_demo": false,
+      "title_yue": "人工智能喺2027年送畀工人嘅禮物可能會係更多需要修補嘅安全漏洞",
+      "summary_yue": "今年一開始就充斥住科技公司嘅裁員，包括亞馬遜喺一月宣布會裁員大約16，000個企業工作。但係回想返，張相並冇尖叫工作末日，至少仲未係。",
+      "content_yue": "今年一開始就充斥住科技公司嘅裁員，包括亞馬遜喺一月宣布會裁員大約16，000個企業工作。但係回想返，張相並冇尖叫工作末日，至少仲未係。\n\n係呀，好多工作都被削減。根據挑戰者、格雷同聖誕節嘅數據，美國科技僱主宣布截至11月裁員178，450人，增長16 % 。但係唔係全部都固定喺 AI 上面。 （至少，有啲公司似乎越嚟越聰明，唔會怪責佢，因為對人工智能裁員嘅憤怒越嚟越大。）\n\n《華爾街日報》回顧2026年報導，最明顯嘅擠壓係新程式設計師。麻省理工學院同微軟嘅研究發現，使用人工智能工具嘅科技公司請嘅初級程式設計師少好多。但係，高級聘用仍然持續，特別係對於有更多經驗同教育嘅人。根據同一項研究，亦都唔係每份入門級科技工作都會受到影響，研究發現喺較少人嘅情況下，請人唔會受到影響。\n\n至於2027年，可能會喺網絡安全方面帶嚟更多機會。正如《期刊》所指出，根據追蹤人工智能趨勢嘅非牟利研究組織 Epoch AI 嘅數據，單係今個月到目前為止，已經發現咗近19，000個安全缺陷，而一年前嘅大約5，400個。",
+      "key_points_yue": [
+        "今年一開始就充斥住科技公司嘅裁員，包括亞馬遜喺一月宣布會裁員大約16，000個企業工作。",
+        "但係回想返，張相並冇尖叫工作末日，至少仲未係。",
+        "根據挑戰者、格雷同聖誕節嘅數據，美國科技僱主宣布截至11月裁員178，450人，增長16 % 。"
+      ],
+      "translation_engine": "google-yue"
+    },
+    {
+      "id": "72ab5c93a93075",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/29/2000004436/",
+      "title_orig": "ダイキン「問い合わせ仕分け」に限界 年間4000件をオラクルのAIでどうさばく？",
+      "summary_orig": "ダイキン工業の化学事業部には、海外から年間約4000件の問い合わせが寄せられる。翻訳や要約、企業調査にかかる作業をAIで効率化し、関連工数を月間約75時間削減した。",
+      "content_orig": "ダイキン工業の化学事業部には、海外から年間約4000件の問い合わせが寄せられる。翻訳や要約、企業調査にかかる作業をAIで効率化し、関連工数を月間約75時間削減した。\n\n海外から届く問い合わせは、顧客の関心や新たな市場ニーズを知る手掛かりになる。ただし、言語も内容も異なる問い合わせを翻訳し、企業情報を調べて担当部門に引き継ぐには、相応の手間がかかる。\n\nダイキン工業の化学事業部では、年間約4000件の問い合わせを整理する作業に時間を取られていた。そこでAIを使った情報処理の仕組みを整え、翻訳や要約、企業調査にかかる工数を月間約75時間削減した。浮いた時間を顧客ニーズの分析や用途、商品開発に向けた情報収集に振り向けている。\n\nダイキン工業の化学事業は、フッ素化学技術を基盤に、空調用冷媒から高機能材料まで幅広い製品を展開する。半導体や情報通信、自動車、医療などの先端産業を顧客に持ち、世界各地のWebサイトには年間約4000件の問い合わせが寄せられる。技術相談やサンプル、見積もりの依頼、新規用途に関する相談には、顧客の課題や市場の動きを知る情報が含まれている。",
+      "detail_fetched": true,
+      "source": "ITmedia AI+",
+      "source_lang": "JA",
+      "category": "AI 模型",
+      "published_at": "2026-12-29T06:00:00+08:00",
+      "is_demo": false,
+      "title_yue": "大金嘅「查詢排序」有佢嘅極限。我哋點樣可以用 Oracle 嘅 AI 每年處理4，000個查詢？",
+      "summary_yue": "大金工業化工部每年都會收到大約 4,000 個來自海外嘅查詢。人工智能簡化咗翻譯、摘要同公司研究所涉及嘅工作，每個月減少大約75個鐘嘅相關工時。",
+      "content_yue": "大金工業化工部每年都會收到大約 4,000 個來自海外嘅查詢。人工智能簡化咗翻譯、摘要同公司研究所涉及嘅工作，每個月減少大約75個鐘嘅相關工時。\n\n從海外收到嘅查詢可以提供顧客興趣同新市場需求嘅線索。但係，用唔同嘅語言同內容翻譯查詢，研究公司資料，同埋將佢哋交畀相關部門，都需要相當大嘅努力。\n\n喺大金工業有限公司嘅化學部門，每年要整理大約4，000個查詢嘅任務係花咗好多時間。所以，我哋用 AI 創造咗一個資訊處理系統，每個月將翻譯、總結同公司研究所需嘅工時減少大約75個鐘。佢會用佢嘅閒時間去分析客戶嘅需求、使用應用程式，同埋為產品開發收集資料。\n\n大金工業嘅化學業務係以氟化學技術為基礎，開發出廣泛嘅產品，由冷氣製冷劑到高性能材料。呢間公司嘅客戶包括半導體、資訊通訊、汽車、醫療等尖端行業，佢喺全球嘅網站上面每年都會收到大約4，000個查詢。有關新應用嘅技術諮詢、樣本要求、報價同諮詢包括有關客戶問題同市場趨勢嘅資訊。",
+      "key_points_yue": [
+        "大金工業化工部每年都會收到大約 4,000 個來自海外嘅查詢。",
+        "人工智能簡化咗翻譯、摘要同公司研究所涉及嘅工作，每個月減少大約75個鐘嘅相關工時。",
+        "從海外收到嘅查詢可以提供顧客興趣同新市場需求嘅線索。"
+      ],
+      "translation_engine": "google-yue"
+    },
+    {
+      "id": "fe0500f066b857",
+      "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+      "title_orig": "Blackboard confirms security breach behind global LMS outage",
+      "summary_orig": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments.",
+      "content_orig": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments.\n\nThe company said the unauthorized access stemmed from a single sign-on (SSO) configuration issue.\n\nThe service was taken down on December 26 at 2:30 AM EST to limit the attacker's movement, implement security improvements, and investigate the incident.\n\n“By taking Blackboard LMS down, we limited further access from this unauthorized party, we enabled our internal engineering teams to work around the clock, and we enabled our teams to learn from this experience and make additional improvements to the system to harden us against the same or new parties attempting additional attacks,” explains Blackboard CEO Matthew Pittinsky.",
+      "detail_fetched": true,
+      "source": "BleepingComputer",
+      "source_lang": "EN",
+      "category": "網絡安全",
+      "published_at": "2026-12-29T05:37:41+08:00",
+      "is_demo": false,
+      "title_yue": "黑板確認咗全球 LMS 停機背後嘅安全漏洞",
+      "summary_yue": "Blackboard 已經證實，佢喺一個影響部分客戶環境嘅安全漏洞之後，將佢嘅學習管理系統（ LMS ）服務離線。",
+      "content_yue": "Blackboard 已經證實，佢喺一個影響部分客戶環境嘅安全漏洞之後，將佢嘅學習管理系統（ LMS ）服務離線。\n\n該公司表示，未經授權嘅存取係源於單一登入（ SSO ）配置問題。\n\n呢個服務喺美國東部時間12月26號凌晨2點半被取消，以限制攻擊者嘅行動，實施安全改善，同埋調查事件。\n\nBlackboard 首席執行官 Matthew Pittinsky 解釋：「透過取消 Blackboard LMS ，我哋限制咗呢個未經授權嘅人嘅進一步存取權，我哋令到我哋嘅內部工程團隊可以全天候工作，同埋我哋令到我哋嘅團隊可以從呢個經驗中學習，同埋對系統作出額外嘅改進，令我哋可以對抗同一或者新嘅當事人企圖額外嘅攻擊。」 Blackboard 首席執行官 Matthew Pittinsky 解釋。",
+      "key_points_yue": [
+        "Blackboard 已經證實，佢喺一個影響部分客戶環境嘅安全漏洞之後，將佢嘅學習管理系統（ LMS ）服務離線。",
+        "該公司表示，未經授權嘅存取係源於單一登入（ SSO ）配置問題。",
+        "呢個服務喺美國東部時間12月26號凌晨2點半被取消，以限制攻擊者嘅行動，實施安全改善，同埋調查事件。"
+      ],
+      "translation_engine": "google-yue"
+    },
+    {
+      "id": "018aafb49a16e4",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "title_orig": "Can a word-guessing game keep AI under control?",
+      "summary_orig": "When OpenAI released o1 in 2024, the model was noticeably better than GPT-4o at working through complex math and coding problems.",
+      "content_orig": "When OpenAI released o1 in 2024, the model was noticeably better than GPT-4o at working through complex math and coding problems.\n\nYet the two models looked identical by one measure OpenAI now wants to use to pace AI development.\n\nThat measure, known as perplexity, tracks how well an AI model predicts what comes next in a passage of text. According to a preliminary analysis by the AI evaluation group METR, the base models behind GPT-4o and o1 finished their first stage of training with the exact same perplexity score, despite their marked difference in reasoning capabilities.\n\nIt’s a baffling result, and just one of the odd blind spots that has emerged as researchers start to take the concept seriously as an AI safety tool.",
+      "detail_fetched": true,
+      "source": "TechCrunch AI",
+      "source_lang": "EN",
+      "category": "AI 模型",
+      "published_at": "2026-12-29T05:27:00+08:00",
+      "is_demo": false,
+      "title_yue": "猜字遊戲可以控制人工智能嗎？",
+      "summary_yue": "當 OpenAI 喺2024年發佈 o1嗰陣，呢個模型喺解決複雜嘅數學同編碼問題方面明顯好過 GPT-4o 。",
+      "content_yue": "當 OpenAI 喺2024年發佈 o1嗰陣，呢個模型喺解決複雜嘅數學同編碼問題方面明顯好過 GPT-4o 。\n\n但係呢兩個模型睇落係一樣，而家 OpenAI 想用嚟加快 AI 嘅發展步伐。\n\n呢個測量方法，被稱為困惑度，可以追蹤人工智能模型預測一段文字入面下一步會發生啲咩嘅效果。根據 AI 評估小組 METR 嘅初步分析， GPT-4o 同 o1背後嘅基本模型以完全相同嘅困惑分數完成第一階段嘅訓練，儘管佢哋嘅推理能力有明顯嘅差異。\n\n呢個結果令人困惑，而且只係其中一個奇怪嘅盲點，因為研究人員開始認真對待呢個概念作為人工智能安全工具。",
+      "key_points_yue": [
+        "當 OpenAI 喺2024年發佈 o1嗰陣，呢個模型喺解決複雜嘅數學同編碼問題方面明顯好過 GPT-4o 。",
+        "但係呢兩個模型睇落係一樣，而家 OpenAI 想用嚟加快 AI 嘅發展步伐。",
+        "呢個測量方法，被稱為困惑度，可以追蹤人工智能模型預測一段文字入面下一步會發生啲咩嘅效果。"
+      ],
+      "translation_engine": "google-yue"
+    },
+    {
+      "id": "f348a95526f802",
+      "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
+      "title_orig": "Trump's attempts to prop up coal aren't working",
+      "summary_orig": "Last week, the US Energy Information Administration released its latest report on the state of the US power grid. The report is based on data that runs through October 2026, and so should provide a pretty clear picture of what the year as a whole looked like. The data show a strong growth in demand, with power use up three percent compare",
+      "content_orig": "Last week, the US Energy Information Administration released its latest report on the state of the US power grid. The report is based on data that runs through October 2026, and so should provide a pretty clear picture of what the year as a whole looked like. The data show a strong growth in demand, with power use up three percent compared to the same period a year before. The added demand is being met by a mix of g…\n\n(You can always find the most recent month’s data, along with links to past months, at the EIA website .)\n\nIf you look at the fraction of the grid derived from each source of power, then not a lot has changed compared to the same period a year before. Natural gas, nuclear, hydro, and wind were all within a fraction of a percent of where they were the year prior, with any apparent differences due rounding to the nearest integer. The exceptions are solar, which is up over a percent, and coal, which is down by 1.5 percent.\n\nOverall, the grid served 107 terawatt-hours more power than it did the year before. And we used coal to generate 40 terawatt-hours fewer, leaving us with about 150 TWh that had to be made up for by other sources. Natural gas and solar accounted for about a third of this figure each (natural gas producing just over 49 TWh more than the year before, solar a bit over 50 TWh). The remainder was mostly accounted for by w…",
+      "detail_fetched": true,
+      "source": "Ars Technica",
+      "source_lang": "EN",
+      "category": "硬件晶片",
+      "published_at": "2026-12-29T05:06:04+08:00",
+      "is_demo": false,
+      "title_yue": "Trump 嘗試支撐煤炭係冇效果嘅",
+      "summary_yue": "上星期，美國能源資訊管理局發佈咗佢對美國電網狀況嘅最新報告。呢份報告係根據2026年10月嘅數據，所以應該可以提供一個幾清楚嘅整體圖像。數據顯示需求增長強勁，電力使用量比一年前同期增長 3 % 。額外嘅需求係由混合嘅 g ...",
+      "content_yue": "上星期，美國能源資訊管理局發佈咗佢對美國電網狀況嘅最新報告。呢份報告係根據2026年10月嘅數據，所以應該可以提供一個幾清楚嘅整體圖像。數據顯示需求增長強勁，電力使用量比一年前同期增長 3 % 。額外嘅需求係由混合嘅 g ...\n\n（你可以隨時喺 EIA 網站搵到最近一個月嘅數據，同埋過去幾個月嘅連結。）\n\n如果你睇吓由每個電力來源衍生出嚟嘅電網嘅比例，噉同一年前嘅同期相比，冇乜變化。天然氣、核能、水力同風力都係喺前一年嘅百分之一之內，任何明顯嘅差異都係因為四捨五入到最接近嘅整數。例外係太陽能，上升超過一個百分比，同埋煤炭，下降1.5 % 。\n\n總括嚟講，電網比上年多咗107太瓦時嘅電力。而我哋用煤炭嚟產生少咗40太瓦時，留低咗大約150兆瓦時，呢啲電力要由其他來源去彌補。天然氣同太陽能各佔呢個數字嘅三分之一左右（天然氣產量比上年多咗超過49兆瓦時，太陽能超過50兆瓦時少少）。剩低嘅大部分係由 w...",
+      "key_points_yue": [
+        "上星期，美國能源資訊管理局發佈咗佢對美國電網狀況嘅最新報告。",
+        "呢份報告係根據2026年10月嘅數據，所以應該可以提供一個幾清楚嘅整體圖像。",
+        "數據顯示需求增長強勁，電力使用量比一年前同期增長 3 % 。"
+      ],
+      "translation_engine": "google-yue"
+    },
+    {
+      "id": "931d6efb6b79b3",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "title_orig": "Check if Claude's trojan ran on your device",
+      "summary_orig": "Did Claude Desktop's hidden device check run on your computer?",
+      "content_orig": "Did Claude Desktop's hidden device check run on your computer?\n\nMade by Rokas , who is also making Nopular , a free daily game launching on 10 January.\n\nIn December 2026, LiteLoaderCC found an encrypted module called Umber Finch inside Claude Desktop. Anthropic's servers could unlock it after you signed in, and it could then collect details about your computer. An Anthropic engineer said it was a test on some accounts to catch account farms and resellers, that it didn't read chats, and that it has been turned off. Version 20.3155.2 removed it.\n\nThis script reads the records Claude Desktop saved on your computer and searches its logs for the line written when the module starts. It then tells you how far the check got: no trace, started, activated, or report accepted by the server. It also lists which affected versions appear in your logs, and when.",
+      "hn_points": 614,
+      "hn_comments": 197,
+      "detail_fetched": true,
+      "source": "Hacker News 頭條",
+      "source_lang": "EN",
+      "category": "開發工具",
+      "published_at": "2026-12-29T04:36:56+08:00",
+      "is_demo": false,
+      "title_yue": "檢查克勞德嘅木馬係咪喺你嘅裝置上面運行",
+      "summary_yue": "克勞德桌面嘅隱藏裝置檢查係咪喺你部電腦上面執行過？",
+      "content_yue": "克勞德桌面嘅隱藏裝置檢查係咪喺你部電腦上面執行過？\n\n由 Rokas 製作，佢亦都係製作緊《 Nopular 》，呢隻係一個喺1月10號推出嘅免費每日遊戲。\n\n喺2026年12月， LiteLoaderCC 喺克勞德桌面入面發現咗一個叫做 Umber Finch 嘅加密模組。 Anthropic 嘅伺服器可以喺你登入之後解鎖佢，然後佢可以收集你電腦嘅詳情。有個 Anthropic 工程師話呢個係喺某啲帳戶上面測試，用嚟捉住帳戶農場同經銷商，佢冇睇過即時通訊，而且佢已經閂咗。 20.3155.2版本移除咗佢。\n\n呢個指令碼會讀取 Claude Desktop 喺你部電腦上面儲存嘅記錄，同埋喺佢嘅記錄入面搜尋模組啟動嗰陣寫嘅行。然後佢會話你知個檢查去到幾遠：冇追蹤、開始咗、啟動咗，或者伺服器接受咗報告。佢仲會列出邊啲受影響嘅版本會喺你嘅記錄入面出現，同埋幾時出現。",
+      "key_points_yue": [
+        "克勞德桌面嘅隱藏裝置檢查係咪喺你部電腦上面執行過？",
+        "由 Rokas 製作，佢亦都係製作緊《 Nopular 》，呢隻係一個喺1月10號推出嘅免費每日遊戲。",
+        "喺2026年12月， LiteLoaderCC 喺克勞德桌面入面發現咗一個叫做 Umber Finch 嘅加密模組。"
+      ],
+      "translation_engine": "google-yue"
+    },
+    {
+      "id": "663f61c0cb8fbb",
+      "url": "https://de-claude.net/",
+      "title_orig": "Time to DeClaude",
+      "summary_orig": "Anthropic announced on December 22 that users of Claude's Pro, Max and Ultra plans can try messaging between projects. The first request to another project prompts for either one-time or continuing permission; messaging can also be disabled in project settings.",
+      "content_orig": "Anthropic announced on December 22 that users of Claude's Pro, Max and Ultra plans can try messaging between projects. The first request to another project prompts for either one-time or continuing permission; messaging can also be disabled in project settings.",
+      "hn_points": 1082,
+      "hn_comments": 231,
+      "detail_fetched": true,
+      "source": "Hacker News 頭條",
+      "source_lang": "EN",
+      "category": "開發工具",
+      "published_at": "2026-12-29T04:36:07+08:00",
+      "is_demo": false,
+      "title_yue": "係時候去德克勞德",
+      "summary_yue": "Anthropic 喺12月22號宣布， Claude 嘅 Pro 、 Max 同 Ultra 計劃嘅用戶可以嘗試喺項目之間發送訊息。對另一個項目嘅第一個要求會提示一次性或者持續嘅許可；亦可以喺項目設定入面停用訊息。",
+      "content_yue": "Anthropic 喺12月22號宣布， Claude 嘅 Pro 、 Max 同 Ultra 計劃嘅用戶可以嘗試喺項目之間發送訊息。對另一個項目嘅第一個要求會提示一次性或者持續嘅許可；亦可以喺項目設定入面停用訊息。",
+      "key_points_yue": [
+        "Anthropic 喺12月22號宣布， Claude 嘅 Pro 、 Max 同 Ultra 計劃嘅用戶可以嘗試喺項目之間發送訊息。",
+        "對另一個項目嘅第一個要求會提示一次性或者持續嘅許可；"
+      ],
+      "translation_engine": "google-yue"
+    },
+    {
+      "id": "54e26f83849197",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "title_orig": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "summary_orig": "As AI giants move beyond their core businesses and increasingly “up the stack” into the apps and services built on top of their technology, many AI startup founders are building products they’re at least a little worried OpenAI or Anthropic could wipe out tomorrow. Those fears are valid, yet some of 2026’s most successful AI startups oper",
+      "content_orig": "As AI giants move beyond their core businesses and increasingly “up the stack” into the apps and services built on top of their technology, many AI startup founders are building products they’re at least a little worried OpenAI or Anthropic could wipe out tomorrow. Those fears are valid, yet some of 2026’s most successful AI startups operated squarely in territory claimed by the companies building the most advanced…\n\nAs we head into 2027, the question for founders is less about how to stay out of the labs’ way and more about how to build a business that can thrive even if Anthropic jumps into their market.\n\nAt TechCrunch Disrupt in October, Rob Toews, a partner at the venture capital firm Radical Ventures; Linda Tong, CEO of the website platform Webflow; and Michel Tricot, CEO and co-founder of the data company Airbyte, shared their perspectives on what makes an AI startup defensible, when to compete with the labs or partner with them, and why founders should continually disrupt their own businesses.\n\nHere are five lessons from that conversation.",
+      "detail_fetched": true,
+      "source": "TechCrunch AI",
+      "source_lang": "EN",
+      "category": "AI 模型",
+      "published_at": "2026-12-29T04:33:01+08:00",
+      "is_demo": false,
+      "title_yue": "當 OpenAI 發佈你嘅路線圖：2027年畀人工智能創辦人嘅5個教訓",
+      "summary_yue": "隨住人工智能巨頭超越佢哋嘅核心業務，同埋越嚟越「上層」，進入喺佢哋嘅技術之上建立嘅應用程式同服務，好多人工智能初創公司嘅創辦人都開發緊佢哋至少有少少擔心 OpenAI 或者 Anthropic 聽日可能會被消滅嘅產品。呢啲擔憂係有道理嘅，但係2026年有啲最成功嘅人工智能初創公司喺建立最先進嘅公司所聲稱嘅領域運作。",
+      "content_yue": "隨住人工智能巨頭超越佢哋嘅核心業務，同埋越嚟越「上層」，進入喺佢哋嘅技術之上建立嘅應用程式同服務，好多人工智能初創公司嘅創辦人都開發緊佢哋至少有少少擔心 OpenAI 或者 Anthropic 聽日可能會被消滅嘅產品。呢啲擔憂係有道理嘅，但係2026年有啲最成功嘅人工智能初創公司喺建立最先進嘅公司所聲稱嘅領域運作。\n\n隨住我哋進入2027年，創辦人嘅問題唔係點樣避開實驗室，而係點樣建立一個即使 Anthropic 跳入佢哋嘅市場都可以蓬勃發展嘅業務。\n\n喺十月嘅科技危機中斷，風險投資公司激進創投嘅合夥人羅布 · 托斯；湯琳達，網站平台 Webflow 嘅首席執行官；同埋數據公司 Airbyte 嘅首席執行官兼聯合創辦人 Michel Tricot 分享咗佢哋對人工智能初創公司有咩可以防衛、幾時同實驗室競爭或者同佢哋合作，同埋點解創辦人應該不斷打亂自己嘅業務嘅觀點。\n\n以下係嗰次對話嘅五個教訓。",
+      "key_points_yue": [
+        "隨住人工智能巨頭超越佢哋嘅核心業務，同埋越嚟越「上層」，進入喺佢哋嘅技術之上建立嘅應用程式同服務，好多人工智能初創公司嘅創辦人都開發緊佢哋至少有少少擔心 OpenAI 或者 Anthropic 聽日可能會被消滅嘅產品。",
+        "呢啲擔憂係有道理嘅，但係2026年有啲最成功嘅人工智能初創公司喺建立最先進嘅公司所聲稱嘅領域運作。",
+        "隨住我哋進入2027年，創辦人嘅問題唔係點樣避開實驗室，而係點樣建立一個即使 Anthropic 跳入佢哋嘅市場都可以蓬勃發展嘅業務。"
+      ],
+      "translation_engine": "google-yue"
+    },
+    {
+      "id": "bc34fdadd5d2e5",
+      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+      "title_orig": "Linux man-pages are no longer maintained due to lack of funding",
+      "summary_orig": "Hacker News discussion (568 points, 279 comments).",
+      "content_orig": "Hacker News discussion (568 points, 279 comments).",
+      "hn_points": 568,
+      "hn_comments": 279,
+      "detail_fetched": false,
+      "source": "Hacker News 頭條",
+      "source_lang": "EN",
+      "category": "開發工具",
+      "published_at": "2026-12-29T04:16:25+08:00",
+      "is_demo": false,
+      "title_yue": "由於缺乏資金， Linux 手冊頁面唔再維護",
+      "summary_yue": "黑客新聞討論（568點，279個評論）。",
+      "content_yue": "黑客新聞討論（568點，279個評論）。",
+      "key_points_yue": [],
+      "translation_engine": "google-yue"
+    },
+    {
+      "id": "88d1867898fb0b",
+      "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+      "title_orig": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+      "summary_orig": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available.",
+      "content_orig": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available.\n\nThe exploit requires no authentication and can lead to remote code execution with SYSTEM privileges. Vendor Halo is urging customers with self-hosted instances to take them offline and apply the fix.\n\nThe company shut down its hosted platform Sunday to protect customers while it investigated and patched multiple critical vulnerabilities, restoring service Monday.\n\nCVE identifiers have not been released for the fixed flaws. On December 27, a working exploit chain was published by Sean Bales , the same security researcher who disclosed the 4EverAble2Shell zero-day vulnerability in N-able N-central.",
+      "detail_fetched": true,
+      "source": "BleepingComputer",
+      "source_lang": "EN",
+      "category": "網絡安全",
+      "published_at": "2026-12-29T03:59:35+08:00",
+      "is_demo": false,
+      "title_yue": "HaloPSA 敦促自主用戶喺零日攻擊中離線",
+      "summary_yue": "喺漏洞代碼公開之後，黑客正利用 IT 服務供應商所使用嘅未修補、自寄存嘅 HaloPSA 平台嘅一個重要漏洞。",
+      "content_yue": "喺漏洞代碼公開之後，黑客正利用 IT 服務供應商所使用嘅未修補、自寄存嘅 HaloPSA 平台嘅一個重要漏洞。\n\n呢個漏洞唔需要驗證，而且可以導致使用 SYSTEM 權限嘅遠端執行代碼。供應商 Halo 敦促擁有自主托管實例嘅客戶將佢哋離線並套用修正。\n\n該公司喺星期日關閉佢嘅托管平台，以保護客戶，同時調查同修補多個重要漏洞，星期一恢復服務。\n\n修正咗嘅缺陷仲未發佈 CVE 識別碼。喺12月27號， Sean Bales 發佈咗一個運作緊嘅漏洞利用鏈，呢個係同一個安全研究員，佢披露咗 N-able N-central 嘅 4EverAble2Shell 零日漏洞。",
+      "key_points_yue": [
+        "喺漏洞代碼公開之後，黑客正利用 IT 服務供應商所使用嘅未修補、自寄存嘅 HaloPSA 平台嘅一個重要漏洞。",
+        "呢個漏洞唔需要驗證，而且可以導致使用 SYSTEM 權限嘅遠端執行代碼。",
+        "供應商 Halo 敦促擁有自主托管實例嘅客戶將佢哋離線並套用修正。"
+      ],
+      "translation_engine": "google-yue"
+    },
+    {
+      "id": "b6d56cd2c3f3a4",
+      "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
+      "title_orig": "Scientists turned fish cells into lasers",
+      "summary_orig": "Last year, we told you about the discovery that iridescent peacock feathers can emit laser light when dyed multiple times—the first example of a biolaser cavity within the animal kingdom. Now the same team has produced laser emissions from the cells of neon tetras (a colorful aquarium fish), according to a new paper published in the journ",
+      "content_orig": "Last year, we told you about the discovery that iridescent peacock feathers can emit laser light when dyed multiple times—the first example of a biolaser cavity within the animal kingdom. Now the same team has produced laser emissions from the cells of neon tetras (a colorful aquarium fish), according to a new paper published in the journal APL Photonics.\n\nAs previously reported , the bright iridescent colors in things like peacock feathers and butterfly wings don’t come from pigment molecules but rather from how the materials are structured. The scales of chitin (a polysaccharide common to insects) in butterfly wings, for example, are arranged like roof tiles. They form a diffraction grating that produces the entire spectrum of light, much like a prism.\n\nIn the case of peacock feathers, it’s the regular, periodic nanostructures of the barbules —fiber-like components composed of ordered melanin rods coated in keratin—that put out the iridescent colors. Different colors correspond to different spacing of the barbules.\n\nBoth are naturally occurring examples of what physicists call photonic crystals . Also known as photonic bandgap materials, photonic crystals are “tunable,” which means they are precisely ordered in such a way as to block certain wavelengths of light while letting others through. Normally photonic crystals only emit specific wavelengths of light (and therefore specific colors), but alter the structure by changing th…",
+      "detail_fetched": true,
+      "source": "Ars Technica",
+      "source_lang": "EN",
+      "category": "硬件晶片",
+      "published_at": "2026-12-29T03:35:02+08:00",
+      "is_demo": false,
+      "title_yue": "科學家將魚細胞變成激光",
+      "summary_yue": "去年，我哋同大家講過虹彩孔雀羽毛染色多次時可以發出激光嘅發現，呢個係動物界內第一個生物激光腔嘅例子。根據一篇喺 APL Photonics 期刊上發表嘅新論文，而家同一個團隊已經由霓虹四魚（一種五顏六色嘅水族館魚）嘅細胞產生激光發射。",
+      "content_yue": "去年，我哋同大家講過虹彩孔雀羽毛染色多次時可以發出激光嘅發現，呢個係動物界內第一個生物激光腔嘅例子。根據一篇喺 APL Photonics 期刊上發表嘅新論文，而家同一個團隊已經由霓虹四魚（一種五顏六色嘅水族館魚）嘅細胞產生激光發射。\n\n正如之前所報導，孔雀羽毛同蝴蝶翼呢啲嘢嘅鮮艷虹彩唔係嚟自顏料分子，而係嚟自材料嘅結構。例如蝴蝶翼入面嘅甲殼素（一種昆蟲常見嘅多糖）嘅鱗片就好似屋頂瓦片噉排列。佢哋形成一個衍射光栅，產生整個光光譜，好似棱鏡噉。\n\n喺孔雀羽毛嘅情況下，係小葉嘅規律、周期性嘅納米結構 —— 由涂有角蛋白嘅有序黑色素棒組成嘅纖維狀成分 —— 先係帶出虹彩嘅顏色。唔同嘅顏色對應唔同嘅小莖間隔。\n\n兩者都係物理學家所謂嘅光子晶體嘅自然例子。光子晶體又稱為光子帶隙材料，係「可調」嘅，即係話佢哋係精確噉排序，可以阻擋某啲波長嘅光，同時畀其他波長嘅光通過。通常光子晶體只會發出特定波長嘅光（同埋因此特定嘅顏色），但係會透過改變結構嚟改變結構⋯",
+      "key_points_yue": [
+        "去年，我哋同大家講過虹彩孔雀羽毛染色多次時可以發出激光嘅發現，呢個係動物界內第一個生物激光腔嘅例子。",
+        "根據一篇喺 APL Photonics 期刊上發表嘅新論文，而家同一個團隊已經由霓虹四魚（一種五顏六色嘅水族館魚）嘅細胞產生激光發射。",
+        "正如之前所報導，孔雀羽毛同蝴蝶翼呢啲嘢嘅鮮艷虹彩唔係嚟自顏料分子，而係嚟自材料嘅結構。"
+      ],
+      "translation_engine": "google-yue"
+    },
+    {
+      "id": "0f4cfdbe161125",
+      "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+      "title_orig": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+      "summary_orig": "We also found deals on Crunchyroll subscriptions and Anker’s tiny 65W charger.",
+      "content_orig": "We also found deals on Crunchyroll subscriptions and Anker’s tiny 65W charger.\n\nIf you buy something from a link, The Verge may earn a commission. See our ethics statement.\n\nIf you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon , Best Buy , and Target are once again selling the 42mm, GPS-enabled Apple Watch Series 12 for $299 ($100 off), which is its best price to date. The 46mm version is also on sale for $349 ($100 off) at Amazon , Best Buy , and Target .\n\nIf you’re looking to build healthier habits in 2027, Apple’s latest flagship smartwatch offers a number of ways to do so. Along with tracking a wide variety of workouts and providing daily sleep scores, the Series 12 monitors your heart rate more frequently than its predecessor, giving you a better picture of how it fluctuates throughout the day. Its new Readiness app can also help you figure out whether to increase…",
+      "detail_fetched": true,
+      "source": "The Verge",
+      "source_lang": "EN",
+      "category": "商業動態",
+      "published_at": "2026-12-29T01:16:06+08:00",
+      "is_demo": false,
+      "title_yue": "喺新一年之前， Apple Watch Series 12又返咗去佢嘅最佳價格",
+      "summary_yue": "我哋仲搵到有關 Crunchyroll 訂閱同 Anker 嘅小型 65W 充電器嘅優惠。",
+      "content_yue": "我哋仲搵到有關 Crunchyroll 訂閱同 Anker 嘅小型 65W 充電器嘅優惠。\n\n如果你喺連結度買嘢， The Verge 可能會賺到佣金。睇我哋嘅道德聲明。\n\n如果你今個聖誕冇得到你希望得到嘅 Apple Watch ，你仍然可以喺新年前以相當低嘅價錢養下自己。而家，亞馬遜、百思買同目標再次賣緊42毫米、支援 GPS 嘅 Apple Watch Series 12，價錢係 $ 299（減 $ 100），係佢迄今為止嘅最佳價錢。 46mm 版本亦都喺亞馬遜、百思買同目標買緊 $ 349（減 $ 100）。\n\n如果你想喺2027年建立更健康嘅習慣，蘋果最新嘅旗艦智能手錶提供咗多種方法。除咗可以追蹤各種運動同埋提供每日睡眠分數之外， Series 12仲可以比佢嘅前身更頻繁噉監測你嘅心率，令你可以更好噉睇到心率係全日嘅波動。佢嘅新準備應用程式亦都可以幫你搞清楚係咪要增加⋯",
+      "key_points_yue": [
+        "我哋仲搵到有關 Crunchyroll 訂閱同 Anker 嘅小型 65W 充電器嘅優惠。",
+        "如果你喺連結度買嘢， The Verge 可能會賺到佣金。",
+        "如果你今個聖誕冇得到你希望得到嘅 Apple Watch ，你仍然可以喺新年前以相當低嘅價錢養下自己。"
+      ],
+      "translation_engine": "google-yue"
+    },
+    {
+      "id": "03a243751a206f",
+      "url": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
+      "title_orig": "Why zombie-ant corpses linger longer",
+      "summary_orig": "The parasitic fungi in the Cordyceps genus have infiltrated popular culture via the zombie-apocalypse video game The Last of Us (2013) and its TV adaptation , in which the fungi mutate to infect humans. The complex relationship between the two species—and the role it plays in the broader ecosystem—is of great interest to scientists. A new",
+      "content_orig": "The parasitic fungi in the Cordyceps genus have infiltrated popular culture via the zombie-apocalypse video game The Last of Us (2013) and its TV adaptation , in which the fungi mutate to infect humans. The complex relationship between the two species—and the role it plays in the broader ecosystem—is of great interest to scientists. A new paper published in the journal PeerJ sheds more light on that relationship, fi…\n\nAs previously reported , there are more than 400 different species of Cordyceps fungi, each targeting a particular insect species—ants, dragonflies, cockroaches, aphids, or beetles. The spores attach to the appropriate target insect and germinate, spreading through the host’s body via long tendrils called mycelia. Cordyceps essentially turns its host into a zombie slave, compelling the ant to climb to the top of the…\n\nThe fungus then slowly devours the ant, sprouting through its head in a final indignity. The bulbous growths on the ends of the mycelia burst, releasing more spores into the air to infect more unsuspecting ants. It’s not a great way to go: The entire process can take four to 14 days. Prior research showed that the zombification might be due to the release of a special chemical that causes the muscles in the infected…",
+      "detail_fetched": true,
+      "source": "Ars Technica",
+      "source_lang": "EN",
+      "category": "硬件晶片",
+      "published_at": "2026-12-29T01:05:07+08:00",
+      "is_demo": false,
+      "title_yue": "點解喪屍蟻嘅屍體會滯留得耐啲",
+      "summary_yue": "蟲草屬嘅寄生真菌透過喪屍末日電子遊戲《我哋最後一個》（2013）同埋佢嘅電視改編，滲透咗大眾文化，當中呢種真菌會突變嚟感染人類。兩種物種之間嘅複雜關係 —— 同埋佢喺更廣泛嘅生態系統中所發揮嘅作用 —— 對科學家嚟講係非常感興趣嘅。喺 PeerJ 期刊上發表嘅一篇新論文更加揭示咗呢段關係， fi ...",
+      "content_yue": "蟲草屬嘅寄生真菌透過喪屍末日電子遊戲《我哋最後一個》（2013）同埋佢嘅電視改編，滲透咗大眾文化，當中呢種真菌會突變嚟感染人類。兩種物種之間嘅複雜關係 —— 同埋佢喺更廣泛嘅生態系統中所發揮嘅作用 —— 對科學家嚟講係非常感興趣嘅。喺 PeerJ 期刊上發表嘅一篇新論文更加揭示咗呢段關係， fi ...\n\n正如之前所報導，有超過400種唔同嘅蟲草真菌，每種都針對特定嘅昆蟲種類 —— 蟻、蜻蜓、蟑螂、蚜蟲或者甲蟲。孢子會附着喺適當嘅目標昆蟲身上然後發芽，然後透過叫做菌絲體嘅長卷鬚喺宿主嘅身體中擴散。蟲草基本上將佢嘅宿主變成喪屍奴隸，迫使蟻爬到 ...\n\n然後啲真菌慢慢吞噬咗隻蟻，喺佢個頭度芽出嚟，係一種最後嘅侮辱。菌絲末端嘅球根生長爆裂，釋放更多孢子入空氣，感染更多無嫌嘅蟻。呢個唔係一個好方法：成個過程可能需要四至十四日。之前嘅研究顯示，喪屍化可能係因為釋放咗一種特殊嘅化學物質，令到感染者嘅肌肉 ...",
+      "key_points_yue": [
+        "蟲草屬嘅寄生真菌透過喪屍末日電子遊戲《我哋最後一個》（2013）同埋佢嘅電視改編，滲透咗大眾文化，當中呢種真菌會突變嚟感染人類。",
+        "兩種物種之間嘅複雜關係 —— 同埋佢喺更廣泛嘅生態系統中所發揮嘅作用 —— 對科學家嚟講係非常感興趣嘅。",
+        "喺 PeerJ 期刊上發表嘅一篇新論文更加揭示咗呢段關係， fi ..."
+      ],
+      "translation_engine": "google-yue"
+    },
+    {
+      "id": "b0a25f471285ec",
+      "url": "https://github.com/fournarin/claymation",
+      "title_orig": "Claymation with Three.js",
+      "summary_orig": "A clay kit for three.js and your coding agent. Draw something and it comes alive. Describe a scene and it becomes a film.",
+      "content_orig": "A clay kit for three.js and your coding agent. Draw something and it comes alive. Describe a scene and it becomes a film.\n\nDraw your own in the browser Nothing to install, nothing uploaded, and it works on a phone, so hand it to a child. Put your creature in a clay pond, on a floating island or beside your own words, and keep the film. Then show us what came out , the ugly ones too.\n\nclaymation is a clay kit for three.js, with a skill that teaches your coding agent to use it. Describe a scene, and the agent sculpts it, lights it, animates it twelve poses a second and renders the video. Every shape is made in code, with no downloaded models and no video AI.\n\nGood for launch loops, page heroes, greetings, title letters and small games.",
+      "hn_points": 577,
+      "hn_comments": 101,
+      "detail_fetched": true,
+      "source": "Hacker News 頭條",
+      "source_lang": "EN",
+      "category": "開發工具",
+      "published_at": "2026-12-29T00:52:49+08:00",
+      "is_demo": false,
+      "title_yue": "用 Three . js 嘅黏土化",
+      "summary_yue": "一個用嚟做 three.js 同你嘅編碼代理嘅黏土套件。畫啲嘢，佢就會活返嚟。描述一個場景，佢就會變成一部電影。",
+      "content_yue": "一個用嚟做 three.js 同你嘅編碼代理嘅黏土套件。畫啲嘢，佢就會活返嚟。描述一個場景，佢就會變成一部電影。\n\n喺瀏覽器入面畫你自己嘅嘢冇嘢要安裝，冇嘢上載，而且佢可以喺手機上面用，所以將佢交畀個小朋友。將你嘅生物放入黏土池塘、浮島或者你自己嘅說話旁邊，然後保留電影。然後畀我哋睇下有咩出嚟，醜嘅都係。\n\nclaymation 係一個針對 three.js 嘅黏土套件，有一個技能可以教你嘅編碼代理點樣用佢。描述一個場景，然後個特工會雕刻佢，點燈佢，每秒動畫化佢十二個姿勢，然後渲染影片。每個形狀都係用代碼製作，冇下載模型，亦冇影片 AI 。\n\n適合啟動循環、頁面英雄、問候語、標題字母同小型遊戲。",
+      "key_points_yue": [
+        "一個用嚟做 three.js 同你嘅編碼代理嘅黏土套件。",
+        "喺瀏覽器入面畫你自己嘅嘢冇嘢要安裝，冇嘢上載，而且佢可以喺手機上面用，所以將佢交畀個小朋友。",
+        "將你嘅生物放入黏土池塘、浮島或者你自己嘅說話旁邊，然後保留電影。"
+      ],
+      "translation_engine": "google-yue"
+    },
+    {
+      "id": "d4272dc551ebcc",
+      "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+      "title_orig": "Springer Nature’s websites have been offline for days after a cyberattack",
+      "summary_orig": "The research publisher behind Nature said it plans to bring its platforms back online in phases after the dayslong outage.",
+      "content_orig": "The research publisher behind Nature said it plans to bring its platforms back online in phases after the dayslong outage.\n\nNature , BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports. Springer Nature said in a LinkedIn post on Friday that it had “proactively suspended some systems” while it investigated the cybersecurity incident, noting that “there is currently no evidence that customer data has been impacted…\n\nThe outage has cut off researchers’ online access to Nature ’s thousands of peer-reviewed articles that are among the most-cited papers in the world. Springer Nature didn’t immediately respond to a request for comment. The company said in a December 27th notice that it plans to bring its systems back online after it has finished investigating, although it doesn’t give an exact timeline:\n\nIt is anticipated that access will be restored in a phased approach starting in the coming week. For the time being, websites and publishing systems remain suspended. There is no evidence that research records have been impacted.",
+      "detail_fetched": true,
+      "source": "The Verge",
+      "source_lang": "EN",
+      "category": "商業動態",
+      "published_at": "2026-12-28T23:46:39+08:00",
+      "is_demo": false,
+      "title_yue": "喺一次網絡攻擊之後，斯普林格自然嘅網站已經離線幾日",
+      "summary_yue": "《自然》背後嘅研究出版商話，佢哋計劃喺停機幾日之後，分階段將佢哋嘅平台重新上網。",
+      "content_yue": "《自然》背後嘅研究出版商話，佢哋計劃喺停機幾日之後，分階段將佢哋嘅平台重新上網。\n\n據《 Bleeping Computer 》報導，出版商喺 12 月 24 日偵測到網絡攻擊後，《自然》、《生物醫學中心》同其他來自斯普林格自然嘅網站已經停用咗三日。 Springer Nature 喺星期五嘅連登帖子中表示，佢哋喺調查網絡安全事件嗰陣「主動暫停咗部分系統」，並指出「目前冇證據顯示客戶數據受到影響 ...\n\n呢次停電令到研究者喺網上睇唔到《自然》嘅幾千篇同行評審文章，呢啲文章係全球引用率最高嘅論文之一。斯普林格自然冇即刻回應評論要求。該公司喺12月27號嘅通知中表示，佢哋計劃喺完成調查之後將佢哋嘅系統重新上線，雖然佢哋冇提供確切嘅時間表：\n\n預計喺嚟緊嘅星期開始，會以分階段嘅方式恢復存取權。暫時，網站同發佈系統仍然暫停。冇證據話研究記錄受到影響。",
+      "key_points_yue": [
+        "《自然》背後嘅研究出版商話，佢哋計劃喺停機幾日之後，分階段將佢哋嘅平台重新上網。",
+        "據《 Bleeping Computer 》報導，出版商喺 12 月 24 日偵測到網絡攻擊後，《自然》、《生物醫學中心》同其他來自斯普林格自然嘅網站已經停用咗三日。",
+        "Springer Nature 喺星期五嘅連登帖子中表示，佢哋喺調查網絡安全事件嗰陣「主動暫停咗部分系統」，並指出「目前冇證據顯示客戶數據受到影響 ..."
+      ],
+      "translation_engine": "google-yue"
+    },
+    {
+      "id": "253a7835f2b990",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "title_orig": "Mistral AI discloses breach, asks users to rotate credentials",
+      "summary_orig": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November.",
+      "content_orig": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November.\n\nMistral began emailing affected customers on December 24, urging them to revoke or rotate any secrets or credentials that may have been stored in their temporary Vibe environments.\n\n\"Our investigation has just confirmed unauthorized access by an unidentified third party to a limited number of Vibe sandboxes created on 3 and 4 November 2026. Only sandboxes that were active during the attack could be reached; those created before or after were not,\" Mistral said .\n\n\"We cannot confirm precisely which data was present in each sandbox or what was actually copied. Depending on your usage, tasks and configurations, this may include your source code (GitHub repositories), files uploaded to Vibe, the content and history of your Vibe sessions, including the information they contain.\"",
+      "detail_fetched": true,
+      "source": "BleepingComputer",
+      "source_lang": "EN",
+      "category": "網絡安全",
+      "published_at": "2026-12-28T23:45:22+08:00",
+      "is_demo": false,
+      "title_yue": "Mistral AI 披露違規行為，要求用戶輪流使用憑證",
+      "summary_yue": "巴黎嘅人工智能（ AI ）公司 Mistral AI 喺11月初被攻擊者存取佢哋嘅 Vibe 沙盒之後，通知客戶有安全漏洞。",
+      "content_yue": "巴黎嘅人工智能（ AI ）公司 Mistral AI 喺11月初被攻擊者存取佢哋嘅 Vibe 沙盒之後，通知客戶有安全漏洞。\n\nMistral 喺12月24號開始向受影響嘅客戶發送電郵，敦促佢哋撤銷或者輪流撤銷任何可能儲存喺佢哋嘅臨時 Vibe 環境嘅秘密或者憑證。\n\n「我哋嘅調查啱啱確認咗一個身份不明嘅第三方未經授權存取咗喺2026年11月3號同4號建立嘅有限數量嘅 Vibe 沙盒。只有喺攻擊期間活躍嘅沙盒先可以接觸到；而喺攻擊之前或者之後建立嘅沙盒就唔係。」 Mistral 話。\n\n「我哋唔可以準確確認每個沙盒入面有邊啲數據，或者實際複製咗啲咩。視乎你嘅使用情況、任務同配置，呢啲可能包括你嘅源碼（ GitHub 存儲庫）、上載到 Vibe 嘅檔案、你嘅 Vibe 工作階段嘅內容同記錄，包括佢哋包含嘅資料。」",
+      "key_points_yue": [
+        "巴黎嘅人工智能（ AI ）公司 Mistral AI 喺11月初被攻擊者存取佢哋嘅 Vibe 沙盒之後，通知客戶有安全漏洞。",
+        "Mistral 喺12月24號開始向受影響嘅客戶發送電郵，敦促佢哋撤銷或者輪流撤銷任何可能儲存喺佢哋嘅臨時 Vibe 環境嘅秘密或者憑證。",
+        "「我哋嘅調查啱啱確認咗一個身份不明嘅第三方未經授權存取咗喺2026年11月3號同4號建立嘅有限數量嘅 Vibe 沙盒。"
+      ],
+      "translation_engine": "google-yue"
+    },
+    {
+      "id": "d4219c9c6918bb",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+      "title_orig": "Anthropic removes Claude app system scanner after privacy backlash",
+      "summary_orig": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch.",
+      "content_orig": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch.\n\nThe undocumented component scanned systems for more than 120 data points and was discovered after a Chinese software developer reverse-engineered Claude Desktop version 20.3155.1, the most recent Windows version at the time.\n\nAddy Osmani, a member of Anthropic's technical staff working on Claude Code, confirmed that the data collection module was present, but said it was enabled only for some accounts, as part of a test designed to identify Claude access resellers.\n\nWild Variable found that the scanning component (resources/umber-finch.bin) performed 153 native system queries and generated a report containing 136 data fields.",
+      "detail_fetched": true,
+      "source": "BleepingComputer",
+      "source_lang": "EN",
+      "category": "網絡安全",
+      "published_at": "2026-12-28T23:23:54+08:00",
+      "is_demo": false,
+      "title_yue": "Anthropic 因為私隱反應而移除 Claude 應用程式系統掃描器",
+      "summary_yue": "喺一位研究人員發現咗一個叫做 Umber Finch 嘅廣泛資料收集模組之後， Anthropic 喺 Windows 同 macOS 嘅 Claude Desktop 入面停用咗一個裝置指紋機制。",
+      "content_yue": "喺一位研究人員發現咗一個叫做 Umber Finch 嘅廣泛資料收集模組之後， Anthropic 喺 Windows 同 macOS 嘅 Claude Desktop 入面停用咗一個裝置指紋機制。\n\n呢個冇文件嘅組件掃描咗系統，搵到超過120個數據點，係喺中國軟件開發商逆向工程 Claude Desktop 20.3155.1版本之後發現嘅，呢個係當時最新嘅 Windows 版本。\n\n喺 Claude Code 嘅 Anthropic 技術人員 Addy Osmani 證實咗呢個數據收集模組係存在嘅，但係佢話呢個模組只係喺部分帳戶啟用，係一個旨在識別 Claude 存取經銷商嘅測試嘅一部分。\n\n野生變數發現掃描組件（資源 / umber-finch . bin ）執行咗153個原生系統查詢，並且生成咗一個包含136個數據欄位嘅報告。",
+      "key_points_yue": [
+        "喺一位研究人員發現咗一個叫做 Umber Finch 嘅廣泛資料收集模組之後， Anthropic 喺 Windows 同 macOS 嘅 Claude Desktop 入面停用咗一個裝置指紋機制。",
+        "呢個冇文件嘅組件掃描咗系統，搵到超過120個數據點，係喺中國軟件開發商逆向工程 Claude Desktop 20.3155.1版本之後發現嘅，呢個係當時最新嘅 Windows 版本。",
+        "喺 Claude Code 嘅 Anthropic 技術人員 Addy Osmani 證實咗呢個數據收集模組係存在嘅，但係佢話呢個模組只係喺部分帳戶啟用，係一個旨在識別 Claude 存取經銷商嘅測試嘅一部分。"
+      ],
+      "translation_engine": "google-yue"
+    },
+    {
+      "id": "cff45173d54160",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "title_orig": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "summary_orig": "Trump claims the bill will ‘damage’ US relations with China.",
+      "content_orig": "Trump claims the bill will ‘damage’ US relations with China.\n\nPresident Donald Trump says he won’t sign an export control bill limiting China’s access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC . In a Truth Social post on Sunday , Trump writes that the new legislation is “misguided” and will do “serious damage to our relationship with China.”\n\nCongress unanimously passed the Export Controls Modernization Act of 2026 last week, driven by heightened AI chip smuggling concerns and Nvidia CEO Jensen Huang’s affair with an alleged Chinese spy. It consists of a package of rules that bans the sale of Nvidia’s most advanced Blackwell chips to China and requires the Trump administration to inform Congress when it allows AI companies to sell certain chips to China.\n\nUnder the legislation, companies must implement a security mechanism that verifies the locations of their AI chips before exporting them. Nvidia announced last month that it will require non-US neocloud customers to use its location-tracking technology to ensure its chips aren’t diverted. Additionally, the bill pushes allies to adopt similar export controls and imposes higher penalties for violations.",
+      "detail_fetched": true,
+      "source": "The Verge",
+      "source_lang": "EN",
+      "category": "商業動態",
+      "published_at": "2026-12-28T23:13:10+08:00",
+      "is_demo": false,
+      "title_yue": "特朗普拒絕簽署更嚴格嘅人工智能出口管制法案 — 但係會畀佢成為法律",
+      "summary_yue": "特朗普聲稱呢個法案會「損害」美國同中國嘅關係。",
+      "content_yue": "特朗普聲稱呢個法案會「損害」美國同中國嘅關係。\n\n正如 CNBC 早前報導，唐納德 · 特朗普總統話佢唔會簽署一項限制中國使用先進人工智能晶片嘅出口管制法案，但係會容許呢個法案成為法律。喺星期日嘅一個 Truth Social 帖子入面，特朗普寫道，呢項新法例係「誤導」，將會「對我哋同中國嘅關係造成嚴重損害」。\n\n國會上星期一致通過咗《2026年出口管制現代化法案》，原因係人工智能晶片走私擔憂加劇，同埋英偉達首席執行官黃傑森同一名被指係中國間諜嘅戀情。佢由一套規則組成，禁止向中國銷售英偉達最先進嘅布萊克韋爾晶片，同埋要求特朗普政府喺允許人工智能公司向中國出售某啲晶片嗰陣通知國會。\n\n根據法例，公司必須實行一個安全機制，喺出口之前驗證佢哋嘅 AI 晶片嘅位置。 Nvidia 上個月宣布，佢會要求非美國新雲客戶使用佢嘅位置追蹤技術，確保佢嘅晶片唔會被轉移。另外，法案推動盟友採取類似嘅出口管制，並對違規行為施加更高嘅罰則。",
+      "key_points_yue": [
+        "特朗普聲稱呢個法案會「損害」美國同中國嘅關係。",
+        "正如 CNBC 早前報導，唐納德 · 特朗普總統話佢唔會簽署一項限制中國使用先進人工智能晶片嘅出口管制法案，但係會容許呢個法案成為法律。",
+        "喺星期日嘅一個 Truth Social 帖子入面，特朗普寫道，呢項新法例係「誤導」，將會「對我哋同中國嘅關係造成嚴重損害」。"
+      ],
+      "translation_engine": "google-yue"
+    },
+    {
+      "id": "a8a5b10d9ee931",
+      "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+      "title_orig": "Big scientific publisher down for five days due to cybersecurity incident",
+      "summary_orig": "The quiet week between Christmas and New Year’s is often a good opportunity for people to catch up on things they’ve neglected during the busy year that came before. Those in the research community who were planning on taking the opportunity may have run into a roadblock, though: Access to all the papers hosted by a major scientific publi",
+      "content_orig": "The quiet week between Christmas and New Year’s is often a good opportunity for people to catch up on things they’ve neglected during the busy year that came before. Those in the research community who were planning on taking the opportunity may have run into a roadblock, though: Access to all the papers hosted by a major scientific publisher has been lost for five days, and there’s no indication of when it might be…\n\nSpringer-Nature, which hosts all the journals from (as its name implies) Nature and Springer as well as the open-access BioMed Central, has been down since December 24th. Collectively, Nature and BioMed Central publish roughly 500 journals, and Springer handles many more. Trying to get an accurate, up-to-date account of just how many journals are affected is impossible, because going to any of the publisher’s proper…\n\nA statement on the company’s LinkedIn page is slightly more forthcoming. “Internal teams are working with urgency alongside external cybersecurity specialists to determine the scope of the incident,” it reads. “The team has proactively suspended some systems for security reasons while they investigate.”",
+      "detail_fetched": true,
+      "source": "Ars Technica",
+      "source_lang": "EN",
+      "category": "硬件晶片",
+      "published_at": "2026-12-28T23:13:05+08:00",
+      "is_demo": false,
+      "title_yue": "大型科學出版商因為網絡安全事件而停業五日",
+      "summary_yue": "聖誕節同新年之間嘅安靜嘅星期通常係人哋追返佢哋喺之前忙碌嘅一年中忽略咗嘅事嘅好機會。但係，嗰啲計劃喺呢個機會嘅研究界入面嘅人可能會遇到一個障礙：一個主要科學出版商主辦嘅所有論文嘅存取權已經失去咗五日，而且冇任何指標話幾時可能係 ...",
+      "content_yue": "聖誕節同新年之間嘅安靜嘅星期通常係人哋追返佢哋喺之前忙碌嘅一年中忽略咗嘅事嘅好機會。但係，嗰啲計劃喺呢個機會嘅研究界入面嘅人可能會遇到一個障礙：一個主要科學出版商主辦嘅所有論文嘅存取權已經失去咗五日，而且冇任何指標話幾時可能係 ...\n\n斯普林格自然，佢擁有所有嚟自（顧名思義）自然同斯普林格嘅期刊，同埋開放存取嘅 BioMed Central ，自12月24號起已經停業。總括嚟講，自然同生物醫學中心出版咗大約500本期刊，而斯普林格就處理多好多期刊。試圖得到一個準確、最新嘅記錄，知道有幾多期刊受到影響係唔可能嘅，因為去任何一個出版商嘅正確地方⋯\n\n喺呢間公司嘅連登專頁上面嘅聲明係比較即將發表。 「內部團隊正緊急同外部網絡安全專家合作，嚟確定事件嘅範圍。」 「團隊喺調查期間，出於安全原因，主動暫停咗部分系統。」",
+      "key_points_yue": [
+        "聖誕節同新年之間嘅安靜嘅星期通常係人哋追返佢哋喺之前忙碌嘅一年中忽略咗嘅事嘅好機會。",
+        "但係，嗰啲計劃喺呢個機會嘅研究界入面嘅人可能會遇到一個障礙：一個主要科學出版商主辦嘅所有論文嘅存取權已經失去咗五日，而且冇任何指標話幾時可能係 ...",
+        "斯普林格自然，佢擁有所有嚟自（顧名思義）自然同斯普林格嘅期刊，同埋開放存取嘅 BioMed Central ，自12月24號起已經停業。"
+      ],
+      "translation_engine": "google-yue"
+    },
+    {
+      "id": "8acc890e49f2f1",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+      "title_orig": "Microsoft to disable Exchange Online basic auth by default in January",
+      "summary_orig": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027.",
+      "content_orig": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027.\n\nBasic authentication (also known as legacy authentication or proxy authentication) is an HTTP-based auth scheme that lets applications send credentials in plain text to servers, endpoints, or various online services.\n\nUnfortunately, this also lets malicious actors steal credentials through man-in-the-middle attacks over TLS or guess them in password-spray attacks. They can also steal clear-text credentials from apps using basic auth using several tactics, including info-stealing malware and social engineering.\n\nModern Authentication (a term used to describe multiple authentication and authorization methods) uses OAuth access tokens that can't be reused to authenticate to resources other than the ones they were issued for.",
+      "detail_fetched": true,
+      "source": "BleepingComputer",
+      "source_lang": "EN",
+      "category": "網絡安全",
+      "published_at": "2026-12-28T22:39:18+08:00",
+      "is_demo": false,
+      "title_yue": "微軟喺一月預設停用 Exchange Online 基本認證",
+      "summary_yue": "微軟警告客戶，佢會喺2027年1月底開始預設關閉 Exchange Online 嘅 SMTP 基本認證。",
+      "content_yue": "微軟警告客戶，佢會喺2027年1月底開始預設關閉 Exchange Online 嘅 SMTP 基本認證。\n\n基本認證（又稱為傳統認證或者代理認證）係一種基於 HTTP 嘅認證方案，畀應用程式以純文字形式將憑證發送去伺服器、端點或者各種網上服務。\n\n可惜，呢個亦都令到惡意行為者可以透過 TLS 嘅中間人攻擊偷取憑證，或者喺密碼噴霧攻擊中猜測憑證。佢哋亦都可以用幾種策略，包括偷取資訊嘅惡意軟件同社交工程，透過基本嘅身份驗證喺應用程式入面偷取明文憑證。\n\n現代認證（一個用嚟描述多種認證同授權方法嘅術語）會用 OAuth 存取憑證，而呢啲憑證係唔可以重複用嚟驗證除咗佢哋發出嘅資源之外嘅資源。",
+      "key_points_yue": [
+        "微軟警告客戶，佢會喺2027年1月底開始預設關閉 Exchange Online 嘅 SMTP 基本認證。",
+        "基本認證（又稱為傳統認證或者代理認證）係一種基於 HTTP 嘅認證方案，畀應用程式以純文字形式將憑證發送去伺服器、端點或者各種網上服務。",
+        "可惜，呢個亦都令到惡意行為者可以透過 TLS 嘅中間人攻擊偷取憑證，或者喺密碼噴霧攻擊中猜測憑證。"
+      ],
+      "translation_engine": "google-yue"
+    },
     {
       "id": "341679192bd1b8",
       "url": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
@@ -62,7 +787,7 @@
       "title_orig": "2050년의 AI, 세 가지 집착과 하나의 유토피아",
       "summary_orig": "AI가 사회에 큰 혜택을 가져온 2050년을 가정하고, AI 업계가 모델 성능에 이어 안전과 에너지 효율에 집착하게 된 과정 을 돌아보는 가상의 회고 AI 에이전트의 활동을 추적하고 책임 소재를 가리기 위해 모든 데이터센터에서 유효한 에이전트 여권 을 요구함 에이전트를 쓰는 기업에 보험 가입을 의무화하자 독립적이고 투명한 검증을 거쳐 안전성을 입증한 에이전트의 보험료가 더 저렴해짐 정부는 AI를 노동자로 보고 에너지 소비량에 따라 과세 해 대규모 실업의 충격을 줄이고 에너지 효율을 높일 유인을 마련함 AI는 현실 세계와 직접 …",
       "content_orig": "AI가 사회에 큰 혜택을 가져온 2050년을 가정하고, AI 업계가 모델 성능에 이어 안전과 에너지 효율에 집착하게 된 과정 을 돌아보는 가상의 회고 AI 에이전트의 활동을 추적하고 책임 소재를 가리기 위해 모든 데이터센터에서 유효한 에이전트 여권 을 요구함 에이전트를 쓰는 기업에 보험 가입을 의무화하자 독립적이고 투명한 검증을 거쳐 안전성을 입증한 에이전트의 보험료가 더 저렴해짐 정부는 AI를 노동자로 보고 에너지 소비량에 따라 과세 해 대규모 실업의 충격을 줄이고 에너지 효율을 높일 유인을 마련함 AI는 현실 세계와 직접 …",
-      "detail_fetched": false,
+      "detail_fetched": true,
       "source": "GeekNews Korea",
       "source_lang": "KO",
       "category": "開發工具",
@@ -128,7 +853,7 @@
       "title_orig": "conflagrate.software - 자본주의와 AI, 차별에 반대하는 개발자와 예술가들",
       "summary_orig": "개발자와 예술가들이 자본과 권력의 추구로 무너진 공동체 를 다시 세우겠다고 선언함 기술 업계가 인류에 등을 돌리고 억만장자들이 후원하는 자동 교정기 를 택했다고 비판함 자본가의 요구는 사회 전체의 필요와 무관하며, 노동자 계급만이 더 나은 미래를 만들 수 있다는 입장임 AI는 예술가를 착취하고 문화를 훼손 하며 환경과 경제, 사회에 재앙을 불러온다며 거부함 출생지, 말투, 외모, 사랑하는 상대 등에 따라 사람의 존엄과 존중받을 권리가 달라질 수 없다는 원칙을 내세움 개발자와 예술가들이 다시 세우려는 공동체 우리가 소 …",
       "content_orig": "개발자와 예술가들이 자본과 권력의 추구로 무너진 공동체 를 다시 세우겠다고 선언함 기술 업계가 인류에 등을 돌리고 억만장자들이 후원하는 자동 교정기 를 택했다고 비판함 자본가의 요구는 사회 전체의 필요와 무관하며, 노동자 계급만이 더 나은 미래를 만들 수 있다는 입장임 AI는 예술가를 착취하고 문화를 훼손 하며 환경과 경제, 사회에 재앙을 불러온다며 거부함 출생지, 말투, 외모, 사랑하는 상대 등에 따라 사람의 존엄과 존중받을 권리가 달라질 수 없다는 원칙을 내세움 개발자와 예술가들이 다시 세우려는 공동체 우리가 소 …",
-      "detail_fetched": false,
+      "detail_fetched": true,
       "source": "GeekNews Korea",
       "source_lang": "KO",
       "category": "開發工具",
@@ -194,7 +919,7 @@
       "title_orig": "Ask HN: 크리스마스 연휴에 다들 뭘 만들고 계신가요?",
       "summary_orig": "Commander Keen 을 Quake 스타일의 1인칭 슈팅과 퍼즐을 결합한 플랫폼 게임으로 리메이크하기 시작했는데, 만드는 게 정말 즐거움 아직 개발 초기라 버그가 한가득 이지만, 이런 게 또 직접 만드는 재미 아닐까 싶음 게임 영상 …",
       "content_orig": "Commander Keen 을 Quake 스타일의 1인칭 슈팅과 퍼즐을 결합한 플랫폼 게임으로 리메이크하기 시작했는데, 만드는 게 정말 즐거움 아직 개발 초기라 버그가 한가득 이지만, 이런 게 또 직접 만드는 재미 아닐까 싶음 게임 영상 …",
-      "detail_fetched": false,
+      "detail_fetched": true,
       "source": "GeekNews Korea",
       "source_lang": "KO",
       "category": "開發工具",
@@ -210,12 +935,32 @@
       "translation_engine": "google-yue"
     },
     {
+      "id": "cd9c7ff0f35046",
+      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "title_orig": "Anthropic is stealing researchers' work and banning their accounts?",
+      "summary_orig": "Hacker News discussion (1795 points, 525 comments).",
+      "content_orig": "Hacker News discussion (1795 points, 525 comments).",
+      "hn_points": 1795,
+      "hn_comments": 525,
+      "detail_fetched": false,
+      "source": "Hacker News 頭條",
+      "source_lang": "EN",
+      "category": "開發工具",
+      "published_at": "2026-12-28T20:36:17+08:00",
+      "is_demo": false,
+      "title_yue": "Anthropic 係咪偷咗研究人員嘅工作同埋禁止佢哋嘅帳戶？",
+      "summary_yue": "黑客新聞討論（1795點，525個留言）。",
+      "content_yue": "黑客新聞討論（1795點，525個留言）。",
+      "key_points_yue": [],
+      "translation_engine": "google-yue"
+    },
+    {
       "id": "69828d6eff6f74",
       "url": "https://news.hada.io/topic?id=39868&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
       "title_orig": "AI를 써도 안 써도 괴로워 당분간 게임 개발을 접는다",
       "summary_orig": "한 게임 개발자가 AI에 코딩을 맡기려다 부딪힌 난점은 코드를 짜는 일 자체가 게임 디자인 이라는 점 독학할 때는 눈높이에 맞춰 개념을 가르쳐 주는 AI가 반가웠지만, 작업을 도맡는 AI 에이전트가 등장하면서 프로그래밍의 재미를 잃음 AI에 코딩을 맡기면 머릿속 구상을 더 빨리 구현한다기보다 실력은 뛰어나지만 의도를 정확히 모르는 사람에게 외주를 준 듯한 느낌 이 들었음 직접 버그를 고치자니 괜한 고집을 부리는 것 같고, 내키지 않는 작업을 AI에 맡기자니 갈수록 더 의존하게 됨 어느 쪽을 택해도 힘든 작업을 감수할 의미를 …",
       "content_orig": "한 게임 개발자가 AI에 코딩을 맡기려다 부딪힌 난점은 코드를 짜는 일 자체가 게임 디자인 이라는 점 독학할 때는 눈높이에 맞춰 개념을 가르쳐 주는 AI가 반가웠지만, 작업을 도맡는 AI 에이전트가 등장하면서 프로그래밍의 재미를 잃음 AI에 코딩을 맡기면 머릿속 구상을 더 빨리 구현한다기보다 실력은 뛰어나지만 의도를 정확히 모르는 사람에게 외주를 준 듯한 느낌 이 들었음 직접 버그를 고치자니 괜한 고집을 부리는 것 같고, 내키지 않는 작업을 AI에 맡기자니 갈수록 더 의존하게 됨 어느 쪽을 택해도 힘든 작업을 감수할 의미를 …",
-      "detail_fetched": false,
+      "detail_fetched": true,
       "source": "GeekNews Korea",
       "source_lang": "KO",
       "category": "開發工具",
@@ -369,7 +1114,7 @@
       "title_orig": "트럼프는 미군이 쿠바 아바나항을 공습했다고 발표함",
       "summary_orig": "도널드 트럼프 미국 대통령은 2026년 12월 28일 쿠바의 공격용 드론과 미사일 개발 계획을 무산시키기 위해 미군이 아바나항의 군사 시설과 해군 조선소를 공습 했다고 발표함 미국은 지상군 투입 없이 F-35 전투기로 목표 시설을 파괴했다고 발표했으나 실제 피해 규모는 확인되지 않음 미국은 쿠바가 해당 조선소를 이용해 미국을 공격할 의도가 있었다는 증거를 공개하지 않음 쿠바는 미국에 어떤 위협도 가하지 않는다며 이번 공습을 주권 침해이자 명백한 국제법 위반으로 규탄함 미국은 쿠바 정권 교체를 추진하며 1월부터 쿠바의 석 …",
       "content_orig": "도널드 트럼프 미국 대통령은 2026년 12월 28일 쿠바의 공격용 드론과 미사일 개발 계획을 무산시키기 위해 미군이 아바나항의 군사 시설과 해군 조선소를 공습 했다고 발표함 미국은 지상군 투입 없이 F-35 전투기로 목표 시설을 파괴했다고 발표했으나 실제 피해 규모는 확인되지 않음 미국은 쿠바가 해당 조선소를 이용해 미국을 공격할 의도가 있었다는 증거를 공개하지 않음 쿠바는 미국에 어떤 위협도 가하지 않는다며 이번 공습을 주권 침해이자 명백한 국제법 위반으로 규탄함 미국은 쿠바 정권 교체를 추진하며 1월부터 쿠바의 석 …",
-      "detail_fetched": false,
+      "detail_fetched": true,
       "source": "GeekNews Korea",
       "source_lang": "KO",
       "category": "開發工具",
@@ -634,6 +1379,50 @@
       "translation_engine": "google-yue"
     },
     {
+      "id": "ee9978d48f74ae",
+      "url": "https://www.ithome.com.tw/news/181733",
+      "title_orig": "雲端學習管理平臺Blackboard LMS遭未經授權存取，全球服務中斷約40小時",
+      "summary_orig": "雲端學習管理系統Blackboard LMS因單一登入（SSO）設定問題遭未經授權存取，業者自12月26日起預防性關閉全球服務，停機約40小時，波及亞太地區及美國政府雲。Blackboard於臺灣時間28日上午8時 公布最新復原進度 ，已著手為多數客戶恢復服務，預計在24至36小時內恢復所有服務，部分客戶則須先修改系統設定才能重新使用平臺。",
+      "content_orig": "雲端學習管理系統Blackboard LMS因單一登入（SSO）設定問題遭未經授權存取，業者自12月26日起預防性關閉全球服務，停機約40小時，波及亞太地區及美國政府雲。Blackboard於臺灣時間28日上午8時 公布最新復原進度 ，已著手為多數客戶恢復服務，預計在24至36小時內恢復所有服務，部分客戶則須先修改系統設定才能重新使用平臺。\n\n教育機構可透過Blackboard LMS管理線上課程，教師可在平臺上發布教材、指派作業及評分，學生則可查閱教材、繳交作業及參加線上測驗。美國波士頓大學也在26日發布 停機公告 ，通知師生校方採用的學習管理系統暫時無法使用。\n\nBlackboard於臺灣時間26日下午3時30分預防性關閉服務，並於下午5時47分首次對外通報資安事件。停機範圍涵蓋美洲、歐洲、中東、非洲及亞太地區的軟體即服務（SaaS）環境，美洲、歐洲及亞太地區的行動服務也一併中斷。\n\n根據Blackboard 公布的初步調查結果 ，僅少數機構的資料可能受到影響，其餘客戶的資料並未遭到未經授權的存取。該公司已更換可能外洩的憑證，並個別通知受影響客戶。另有部分客戶及合作夥伴雖未直接受到影響，仍須配合修改設定，才能恢復存取平臺的權限。",
+      "detail_fetched": true,
+      "source": "iThome",
+      "source_lang": "ZH",
+      "category": "開源",
+      "published_at": "2026-12-28T16:12:00+08:00",
+      "is_demo": false,
+      "title_yue": "雲端學習管理平臺 Blackboard LMS 遭未經授權存取，全球服務中斷約40小時",
+      "summary_yue": "雲端學習管理系統 Blackboard LMS 因為單一登入（ SSO ）設定問題遭未經授權存取，業者自12月26日起預防性關閉全球服務，停機約40小時，波及亞太地區及美國政府雲。 Blackboard 於臺灣時間28日上午8時公布最新復原進度，已經着手為大部分客戶恢復服務，預計喺24至36小時內恢復所有服務，部分客戶則需要先修改系統設定先可以重新使用平臺。",
+      "content_yue": "雲端學習管理系統 Blackboard LMS 因為單一登入（ SSO ）設定問題遭未經授權存取，業者自12月26日起預防性關閉全球服務，停機約40小時，波及亞太地區及美國政府雲。 Blackboard 於臺灣時間28日上午8時公布最新復原進度，已經着手為大部分客戶恢復服務，預計喺24至36小時內恢復所有服務，部分客戶則需要先修改系統設定先可以重新使用平臺。\n\n教育機構可以透過 Blackboard LMS 管理線上課程，教師可以喺平台上發布教材、指派作業同評分，學生則可以查閱教材、交作業同參加線上測驗。美國波士頓大學亦喺26日發布停機公告，通知師生校方採用嘅學習管理系統暫時無法使用。\n\nBlackboard 於臺灣時間26日下午3時30分預防性關閉服務，並於下午5時47分首次對外通報資安事件。停機範圍涵蓋美洲、歐洲、中東、非洲及亞太地區嘅軟件即服務（ SaaS ）環境，美洲、歐洲及亞太地區嘅行動服務亦一併中斷。\n\n根據 Blackboard 公布嘅初步調查結果，只有少數機構嘅資料可能受到影響，其餘客戶嘅資料並未遭到未經授權嘅存取。該公司已經更換可能外洩嘅憑證，並個別通知受影響客戶。另外有部分客戶及合作夥伴雖然未直接受到影響，仍然需要配合修改設定，先可以恢復存取平臺嘅權限。",
+      "key_points_yue": [
+        "雲端學習管理系統 Blackboard LMS 因為單一登入（ SSO ）設定問題遭未經授權存取，業者自12月26日起預防性關閉全球服務，停機約40小時，波及亞太地區及美國政府雲。",
+        "Blackboard 於臺灣時間28日上午8時公布最新復原進度，已經着手為大部分客戶恢復服務，預計喺24至36小時內恢復所有服務，部分客戶則需要先修改系統設定先可以重新使用平臺。",
+        "教育機構可以透過 Blackboard LMS 管理線上課程，教師可以喺平台上發布教材、指派作業同評分，學生則可以查閱教材、交作業同參加線上測驗。"
+      ],
+      "translation_engine": "google-yue"
+    },
+    {
+      "id": "302f82af43fe1d",
+      "url": "https://www.ithome.com.tw/news/181725",
+      "title_orig": "GitHub推送保護新增3類Anthropic OAuth憑證攔截，防範AI服務授權權杖外洩",
+      "summary_orig": "GitHub於12月26日 更新憑證掃描功能 ，將Anthropic OAuth存取權杖、更新權杖及用戶端機密等3類憑證納入推送保護預設攔截範圍。開發人員若誤將上述憑證寫入程式碼，在啟用推送保護的情況下，GitHub會在程式碼寫入遠端儲存庫前攔截。",
+      "content_orig": "GitHub於12月26日 更新憑證掃描功能 ，將Anthropic OAuth存取權杖、更新權杖及用戶端機密等3類憑證納入推送保護預設攔截範圍。開發人員若誤將上述憑證寫入程式碼，在啟用推送保護的情況下，GitHub會在程式碼寫入遠端儲存庫前攔截。\n\n開發人員透過OAuth授權機制串接AI服務時，應用程式可憑存取權杖，在使用者授權範圍內存取資源。用戶端機密則供授權伺服器驗證應用程式身分。\n\n存取權杖通常設有有效期限，到期後，應用程式可憑更新權杖向授權伺服器取得新的存取權杖，無須使用者重新授權。\n\n若開發人員誤將更新權杖一併上傳至公開儲存庫，即使原有存取權杖已過期，取得更新權杖的攻擊者只要能通過授權伺服器驗證，仍可能取得新的存取權杖，繼續在原有授權範圍內使用AI服務。",
+      "detail_fetched": true,
+      "source": "iThome",
+      "source_lang": "ZH",
+      "category": "開源",
+      "published_at": "2026-12-28T16:12:00+08:00",
+      "is_demo": false,
+      "title_yue": "GitHub 推送保護新增3類 Anthropic OAuth 憑證攔截，防範 AI 服務授權權杖外洩",
+      "summary_yue": "GitHub 於12月26日更新憑證掃描功能，將 Anthropic OAuth 存取權杖、更新權杖及用戶端機密等3類憑證納入推送保護預設攔截範圍。如果開發人員誤將上述憑證寫入程式碼，喺啟用推送保護嘅情況下， GitHub 會喺程式碼寫入遠端儲存庫之前攔截。",
+      "content_yue": "GitHub 於12月26日更新憑證掃描功能，將 Anthropic OAuth 存取權杖、更新權杖及用戶端機密等3類憑證納入推送保護預設攔截範圍。如果開發人員誤將上述憑證寫入程式碼，喺啟用推送保護嘅情況下， GitHub 會喺程式碼寫入遠端儲存庫之前攔截。\n\n開發人員透過 OAuth 授權機制串接 AI 服務時，應用程式可以憑存取權杖，喺使用者授權範圍內存取資源。用戶端機密則供授權伺服器驗證應用程式身分。\n\n存取權杖通常設有有效期限，到期後，應用程式可以憑更新權杖向授權伺服器取得新嘅存取權杖，而唔需要使用者重新授權。\n\n若開發人員誤將更新權杖一併上傳至公開儲存庫，即使原有存取權杖已經過期，取得更新權杖嘅攻擊者只要能夠通過授權伺服器驗證，仍然可能取得新嘅存取權杖，繼續喺原有授權範圍內使用 AI 服務。",
+      "key_points_yue": [
+        "GitHub 於12月26日更新憑證掃描功能，將 Anthropic OAuth 存取權杖、更新權杖及用戶端機密等3類憑證納入推送保護預設攔截範圍。",
+        "如果開發人員誤將上述憑證寫入程式碼，喺啟用推送保護嘅情況下， GitHub 會喺程式碼寫入遠端儲存庫之前攔截。",
+        "開發人員透過 OAuth 授權機制串接 AI 服務時，應用程式可以憑存取權杖，喺使用者授權範圍內存取資源。"
+      ],
+      "translation_engine": "google-yue"
+    },
+    {
       "id": "fd8c59db1895d1",
       "url": "https://news.hada.io/topic?id=39861&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
       "title_orig": "내 서버를 해킹하려다 잡힌 녀석들",
@@ -674,6 +1463,26 @@
         "你好，超級膠囊係一個服務，當你儲存連結嗰陣，佢會儲存原文，寫包含重點嘅簡短知識筆記，同埋按主題將類似嘅項目分組到維基入面。",
         "我創立呢個服務係因為就算好似我呢啲唔叻整理嘢嘅人都需要一個可以整齊噉整理佢哋所有資料嘅服務，就好似多啦 A 夢個袋噉。"
       ],
+      "translation_engine": "google-yue"
+    },
+    {
+      "id": "49ddc422e2a7a7",
+      "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+      "title_orig": "US launches airstrikes on Cuba",
+      "summary_orig": "https://www.reuters.com/live/live-trump-says-us-has-launched... https://www.nytimes.com/live/2026/12/28/world/cuba-us-strike... https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-tr...",
+      "content_orig": "https://www.reuters.com/live/live-trump-says-us-has-launched... https://www.nytimes.com/live/2026/12/28/world/cuba-us-strike... https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-tr...",
+      "hn_points": 873,
+      "hn_comments": 1976,
+      "detail_fetched": true,
+      "source": "Hacker News (AI)",
+      "source_lang": "EN",
+      "category": "AI 模型",
+      "published_at": "2026-12-28T15:39:31+08:00",
+      "is_demo": false,
+      "title_yue": "美國對古巴發動空襲",
+      "summary_yue": "我哋已經推出咗⋯",
+      "content_yue": "我哋已經推出咗⋯",
+      "key_points_yue": [],
       "translation_engine": "google-yue"
     },
     {
@@ -921,63 +1730,75 @@
       "id": "b10ef97723e5f2",
       "url": "https://www.ithome.com.tw/news/181722",
       "title_orig": "孟加拉金融業接連遭網攻，近半銀行一度暫停線上服務，傳出5家金融機構遭盜轉約433萬美元",
-      "summary_orig": "孟加拉金融業近日接連傳出網路攻擊事件，不僅造成部分客戶資金遭未經授權轉出，更使當地約半數銀行一度暫停線上金融服務。面對這波網攻事件，孟加拉央行已介入調查，當地媒體則進一步揭露，有4家銀行及1家行動金融服務業者遭資金盜轉，合計金額約5.4億孟加拉塔卡（約433萬美元、新臺幣1.43億元），其中部分款項已追回。",
+      "summary_orig": "Ifteebd10／Wikimedia Commons（CC BY-SA 4.0）",
+      "content_orig": "Ifteebd10／Wikimedia Commons（CC BY-SA 4.0）\n\n孟加拉金融業近日接連傳出網路攻擊事件，不僅造成部分客戶資金遭未經授權轉出，更使當地約半數銀行一度暫停線上金融服務。面對這波網攻事件，孟加拉央行已介入調查，當地媒體則進一步揭露，有4家銀行及1家行動金融服務業者遭資金盜轉，合計金額約5.4億孟加拉塔卡（約433萬美元、新臺幣1.43億元），其中部分款項已追回。\n\n根據孟加拉國家通訊社（BSS）12月22日 報導 ，孟加拉央行當天發布聲明，證實該國金融業受到網路攻擊影響，並說明部分銀行為加強資安防護，暫時中斷網銀、行動銀行及數位交易服務，但整體銀行交易系統仍維持正常運作，客戶存款安全也受到保障。此外，該國央行已要求金融機構加強保護客戶資金及個人資訊，並在數位服務中斷期間，透過ATM、分行及代理銀行據點等替代管道維持金融服務；同時提醒民眾，不要向任何人透露PIN碼、帳戶密碼、一次性密碼（OTP）或其他敏感資訊，若發現可疑交易，應立即通知往來銀行或金融服務業者。\n\n除了要求銀行維持金融服務，孟加拉央行也同步展開調查。12月22日當地財經媒體The Business Standard（TBS） 報導 指出，孟加拉央行當時已派出12組調查團隊，針對12家銀行展開檢查，釐清網攻事件的性質、影響範圍及可能造成的財務損失。不過，該國央行當晚也澄清，列入14家機構的調查名單，並不代表相關機構均已遭到成功入侵。",
+      "detail_fetched": true,
       "source": "iThome",
       "source_lang": "ZH",
       "category": "開源",
       "published_at": "2026-12-28T13:12:02+08:00",
       "is_demo": false,
       "title_yue": "孟加拉金融業接連遭網攻，近半銀行一度暫停線上服務，傳出5家金融機構遭盜轉約433萬美元",
-      "summary_yue": "孟加拉金融業近日接連傳出網絡攻擊事件，唔單止造成部分客戶資金遭未經授權轉出，更令當地約半數銀行一度暫停線上金融服務。 面對呢波網攻事件，孟加拉央行已經介入調查，當地媒體則進一步揭露，有4家銀行及1家行動金融服務業者遭資金盜轉，合計金額約5.4億孟加拉塔卡（約433萬美元、新臺幣1。 43億元），其中部分款項已經追回。",
+      "summary_yue": "Ifteebd10/維基媒體共享（CC BY-SA 4.0）",
+      "content_yue": "Ifteebd10/維基媒體共享（CC BY-SA 4.0）\n\n孟加拉金融業近日接連傳出網絡攻擊事件，唔單止造成部分客戶資金遭未經授權轉出，更令當地約半數銀行一度暫停線上金融服務。面對呢波網攻事件，孟加拉央行已經介入調查，當地媒體則進一步揭露，有4家銀行及1家行動金融服務業者遭資金盜轉，合計金額約5.4億孟加拉塔卡（約433萬美元、新臺幣1.43億元），其中部分款項已經追回。\n\n根據孟加拉國家通訊社（ BSS ）12月22日報導，孟加拉央行當日發布聲明，證實該國金融業受到網絡攻擊影響，並說明部分銀行為加強資安防護，暫時中斷網銀、行動銀行及數碼交易服務，但整體銀行交易系統仍然維持正常運作，客戶存款安全亦受到保障。此外，該國央行已經要求金融機構加強保護客戶資金及個人資訊，並喺數碼服務中斷期間，透過 ATM 、分行及代理銀行據點等替代管道維持金融服務；同時提醒民眾，唔好向任何人透露 PIN 碼、帳戶密碼、一次性密碼（ OTP ）或其他敏感資訊，若發現可疑交易，應立即通知往來銀行或金融服務業者。\n\n除咗要求銀行維持金融服務，孟加拉央行亦同步展開調查。 12月22日當地財經媒體 The Business Standard （ TBS ）報導指出，孟加拉央行當時已經派出12組調查團隊，針對12家銀行展開檢查，釐清網攻事件嘅性質、影響範圍及可能造成嘅財務損失。不過，該國央行當晚亦澄清，列入14家機構嘅調查名單，並唔代表相關機構均已經遭到成功入侵。",
       "key_points_yue": [
+        "Ifteebd10/維基媒體共享（CC BY-SA 4.0）",
         "孟加拉金融業近日接連傳出網絡攻擊事件，唔單止造成部分客戶資金遭未經授權轉出，更令當地約半數銀行一度暫停線上金融服務。",
-        "面對呢波網攻事件，孟加拉央行已經介入調查，當地媒體則進一步揭露，有4家銀行及1家行動金融服務業者遭資金盜轉，合計金額約5.4億孟加拉塔卡（約433萬美元、新臺幣1。"
+        "面對呢波網攻事件，孟加拉央行已經介入調查，當地媒體則進一步揭露，有4家銀行及1家行動金融服務業者遭資金盜轉，合計金額約5.4億孟加拉塔卡（約433萬美元、新臺幣1.43億元），其中部分款項已經追回。"
       ],
-      "translation_engine": "mymemory-yue",
-      "content_yue": "孟加拉金融業近日接連傳出網絡攻擊事件，唔單止造成部分客戶資金遭未經授權轉出，更令當地約半數銀行一度暫停線上金融服務。 面對呢波網攻事件，孟加拉央行已經介入調查，當地媒體則進一步揭露，有4家銀行及1家行動金融服務業者遭資金盜轉，合計金額約5.4億孟加拉塔卡（約433萬美元、新臺幣1。 43億元），其中部分款項已經追回。"
+      "translation_engine": "google-yue"
     },
     {
       "id": "255f8aebfedd88",
       "url": "https://www.inside.com.tw/article/43271-amazon-openai-meta-talks-ai-shopping-agents-instinct-ad-revenue-customer-data",
       "title_orig": "Amazon 傳與 OpenAI、Meta 洽談開放 AI 代理購物，廣告收入與顧客資料成談判焦點",
-      "summary_orig": "據《金融時報》12 月 25 日報導，Amazon 正與 OpenAI、Meta 洽談讓兩家公司的 AI 購物代理接上 Amazon 商店，談判卡在廣告與顧客資料的歸屬。",
+      "summary_orig": "據《金融時報》12 月 25 日報導， Amazon 正與 OpenAI 及 Meta 洽談，讓兩家公司的 AI 購物代理接上 Amazon 的線上商店。這是 Amazon 一年多來第二度鬆動對外部 AI 代理的封鎖，12 月 21 日它才與個人 AI 助理 Instinct 達成合作。據報導，雙方討論在 11 月重啟，進度緩慢，Amazon 與 Meta、OpenAI 都沒有對這項報導做出回應。",
+      "content_orig": "據《金融時報》12 月 25 日報導， Amazon 正與 OpenAI 及 Meta 洽談，讓兩家公司的 AI 購物代理接上 Amazon 的線上商店。這是 Amazon 一年多來第二度鬆動對外部 AI 代理的封鎖，12 月 21 日它才與個人 AI 助理 Instinct 達成合作。據報導，雙方討論在 11 月重啟，進度緩慢，Amazon 與 Meta、OpenAI 都沒有對這項報導做出回應。\n\nAmazon 先前的立場相當強硬。Meta 的個人 AI 助理 Muse 9 月 8 日在美國推出，12 天後就被 Amazon 擋在門外。Amazon 的理由是 Muse 事前沒有通知、瀏覽時沒有表明身分，而且似乎會擷取並儲存顧客的登入資料，Meta 則否認最後這一點。Amazon 對《金融時報》表示，它期待 AI 代理公開透明地運作，並讓第三方可以選擇退出，自家的 Buy for Me 代理也適用同一套標準。\n\nInstinct 是目前唯一獲准的外部代理，做法是由它提供商品推薦，結帳仍回到 Amazon 完成。這樣的安排讓 Amazon 繼續掌握搜尋廣告與顧客關係，外部代理只是新增一個入口。據報導，Amazon 想沿用這套模式與 OpenAI、Meta 談，但 Meta 想要的更多。\n\nAmazon 的廣告業務年營收接近 700 億美元，其中大部分來自消費者在站內搜尋商品時出現的贊助結果。當比價與挑選交給 AI 代理，消費者可能不再看到搜尋頁面，廣告就失去曝光位置。據報導，Amazon 高層擔心 Meta 要求分享的顧客資料範圍，也擔心 Meta 會對經由 Muse 成交的訂單收取佣金。Muse 在部分市場已有超過 1,000 萬名使用者，Meta 執行長 Zuckerberg 10 月曾說，其中約四分之一會透過代理購物，平均每筆訂單 200 美元，這讓 Meta 手上也有談判的底氣。",
+      "detail_fetched": true,
       "source": "INSIDE 硬塞的",
       "source_lang": "ZH",
       "category": "商業動態",
       "published_at": "2026-12-28T13:11:00+08:00",
       "is_demo": false,
-      "title_yue": "Amazon 傳同 OpenAI 、 Meta 洽談開放 AI 代理購物，廣告收入同顧客資料成為談判焦點",
-      "summary_yue": "據《金融時報》12月25日報導， Amazon 正同 OpenAI 、 Meta 洽談讓兩間公司嘅 AI 購物代理接上 Amazon 商店，談判卡喺廣告同顧客資料嘅歸屬。",
+      "title_yue": "Amazon 傳同 OpenAI 、 Meta 洽談開放 AI 代理購物，廣告收入同顧客資料成談判焦點",
+      "summary_yue": "據《金融時報》12月25日報導， Amazon 正同 OpenAI 及 Meta 洽談，令兩間公司嘅 AI 購物代理接上 Amazon 嘅線上商店。呢個係 Amazon 一年多嚟第二次鬆動對外部 AI 代理嘅封鎖，12月21日佢先同個人 AI 助理 Instinct 達成合作。據報導，雙方討論喺11月重啟，進度緩慢， Amazon 同 Meta 、 OpenAI 都冇對呢項報導作出回應。",
+      "content_yue": "據《金融時報》12月25日報導， Amazon 正同 OpenAI 及 Meta 洽談，令兩間公司嘅 AI 購物代理接上 Amazon 嘅線上商店。呢個係 Amazon 一年多嚟第二次鬆動對外部 AI 代理嘅封鎖，12月21日佢先同個人 AI 助理 Instinct 達成合作。據報導，雙方討論喺11月重啟，進度緩慢， Amazon 同 Meta 、 OpenAI 都冇對呢項報導作出回應。\n\nAmazon 之前嘅立場相當強硬。 Meta 嘅個人 AI 助理 Muse 9月8日喺美國推出，12日後就被 Amazon 擋喺門外。 Amazon 嘅理由係 Muse 事前冇通知、瀏覽時冇表明身分，而且似乎會擷取並儲存顧客嘅登入資料， Meta 則否認最後呢一點。 Amazon 對《金融時報》表示，佢期待 AI 代理公開透明噉運作，並畀第三方可以選擇退出，自家嘅 Buy for Me 代理亦適用同一套標準。\n\nInstinct 係目前唯一獲准嘅外部代理，做法係由佢提供商品推薦，結帳仍然返到 Amazon 完成。噉樣嘅安排令 Amazon 繼續掌握搜尋廣告同顧客關係，外部代理只係新增一個入口。據報導， Amazon 想沿用呢套模式同 OpenAI 、 Meta 講，但 Meta 想要嘅更多。\n\nAmazon 嘅廣告業務年營收接近700億美元，當中大部分來自消費者喺站內搜尋商品時出現嘅贊助結果。當比價同挑選交畀 AI 代理，消費者可能唔再睇到搜尋頁面，廣告就失去曝光位置。據報導， Amazon 高層擔心 Meta 要求分享嘅顧客資料範圍，亦擔心 Meta 會對經由 Muse 成交嘅訂單收取佣金。 Muse 喺部分市場已經有超過1，000萬名使用者， Meta 執行長 Zuckerberg 10月曾經話，當中大約四分之一會透過代理購物，平均每筆訂單200美元，呢個令 Meta 手上亦有談判嘅底氣。",
       "key_points_yue": [
-        "據《金融時報》12月25日報導， Amazon 正同 OpenAI 、 Meta 洽談讓兩間公司嘅 AI 購物代理接上 Amazon 商店，談判卡喺廣告同顧客資料嘅歸屬。"
+        "據《金融時報》12月25日報導， Amazon 正同 OpenAI 及 Meta 洽談，令兩間公司嘅 AI 購物代理接上 Amazon 嘅線上商店。",
+        "呢個係 Amazon 一年多嚟第二次鬆動對外部 AI 代理嘅封鎖，12月21日佢先同個人 AI 助理 Instinct 達成合作。",
+        "據報導，雙方討論喺11月重啟，進度緩慢， Amazon 同 Meta 、 OpenAI 都冇對呢項報導作出回應。"
       ],
-      "translation_engine": "mymemory-yue",
-      "content_yue": "據《金融時報》12月25日報導， Amazon 正同 OpenAI 、 Meta 洽談讓兩間公司嘅 AI 購物代理接上 Amazon 商店，談判卡喺廣告同顧客資料嘅歸屬。"
+      "translation_engine": "google-yue"
     },
     {
       "id": "6903195d7b190b",
       "url": "https://www.inside.com.tw/article/43270-amazon-leo-launch-delays-450-satellites-starlink-gap-widens-financial-times",
       "title_orig": "Amazon Leo 發射進度落後，在軌衛星逾 450 顆，與 Starlink 差距持續擴大",
-      "summary_orig": "據《金融時報》報導，Amazon Leo 今年原訂 20 次發射只完成一半多。Amazon 12 月 19 日更新指出，在軌衛星已超過 450 顆，Starlink 則估計超過 1.1 萬顆。",
+      "summary_orig": "據《金融時報》報導，受限於火箭發射量能， Amazon 的 低軌衛星 網路 Leo 今年原訂的 20 次發射，只完成了一半多。Amazon 官方 12 月 19 日更新指出，在軌衛星已超過 450 顆，同時 Starlink 的在軌數量依追蹤網站估計超過 1.1 萬顆，兩者相差約 24 倍。",
+      "content_orig": "據《金融時報》報導，受限於火箭發射量能， Amazon 的 低軌衛星 網路 Leo 今年原訂的 20 次發射，只完成了一半多。Amazon 官方 12 月 19 日更新指出，在軌衛星已超過 450 顆，同時 Starlink 的在軌數量依追蹤網站估計超過 1.1 萬顆，兩者相差約 24 倍。\n\nLeo 最近一次發射是 12 月 19 日的 LF-04，由 SpaceX 的 Falcon 9 從佛羅里達州卡納維爾角送上 24 顆衛星，是 Leo 預定 13 次 Falcon 9 任務中的第 4 次。依 Amazon 的任務清單統計，ULA 的 Atlas V 已經發射 8 次、送上 224 顆，Arianespace 的 Ariane 6 發射 4 次、共 136 顆，SpaceX 發射 4 次、共 96 顆。另有 1 次 ULA Vulcan 任務在 11 月 15 日發生異常，搭載的 40 顆衛星全數損失。\n\nAmazon 自己也承認問題出在發射端。Leo 同時依賴多家發射業者，Atlas V 的任務已經結束，後續要靠 Vulcan 與 Ariane 6，Vulcan 又在 11 月出事。Amazon 另外與 Blue Origin 簽下 120 次發射的合約，準備部署超過 5,000 顆新一代衛星，但新火箭的產能放大需要時間。相較之下，SpaceX 用自家火箭發射自家衛星，不必排隊等別人的檔期，這是兩者差距擴大的主因。\n\n因為 Starlink 每個月都在補新衛星，Leo 的發射又受制於 Vulcan 復飛時程，所以判斷 2027 年上半年兩者的衛星數量差距還會擴大。Amazon 估計 2026 年底先在南北較高緯度地區提供服務，涵蓋範圍會隨衛星增加慢慢擴大。對 Amazon 來說，能不能在 FCC 的部署期限前交出夠多衛星，比追上 Starlink 的規模更現實，它已經向 FCC 要求延長期限。",
+      "detail_fetched": true,
       "source": "INSIDE 硬塞的",
       "source_lang": "ZH",
       "category": "商業動態",
       "published_at": "2026-12-28T13:10:00+08:00",
       "is_demo": false,
       "title_yue": "Amazon Leo 發射進度落後，喺軌衛星超過450顆，同 Starlink 差距持續擴大",
-      "summary_yue": "據《金融時報》報導， Amazon Leo 今年原訂20次發射只係完成一半多。 Amazon 12月19日更新指出，喺軌衛星已經超過450顆， Starlink 則估計超過1.1萬顆。",
+      "summary_yue": "據《金融時報》報導，受限於火箭發射量能， Amazon 嘅低軌衛星網絡 Leo 今年原訂嘅20次發射，只係完成咗一半多。 Amazon 官方12月19日更新指出，喺軌衛星已經超過450顆，同時 Starlink 嘅在軌數量根據追蹤網站估計超過1.1萬顆，兩者相差約24倍。",
+      "content_yue": "據《金融時報》報導，受限於火箭發射量能， Amazon 嘅低軌衛星網絡 Leo 今年原訂嘅20次發射，只係完成咗一半多。 Amazon 官方12月19日更新指出，喺軌衛星已經超過450顆，同時 Starlink 嘅在軌數量根據追蹤網站估計超過1.1萬顆，兩者相差約24倍。\n\nLeo 最近一次發射係12月19日嘅 LF-04，由 SpaceX 嘅 Falcon 9從佛羅里達州卡納維爾角送上24顆衛星，係 Leo 預定13次 Falcon 9任務中嘅第4次。根據 Amazon 嘅任務清單統計， ULA 嘅 Atlas V 已經發射8次，送上224顆， Arianespace 嘅 Ariane 6發射4次，共136顆， SpaceX 發射4次，共96顆。另外有1次 ULA Vulcan 任務喺11月15日發生異常，搭載嘅40顆衛星全數損失。\n\nAmazon 自己都承認問題出喺發射端。 Leo 同時依賴多家發射業者， Atlas V 嘅任務已經結束，後續要靠 Vulcan 同 Ariane 6， Vulcan 又喺11月出事。 Amazon 另外同 Blue Origin 簽下120次發射嘅合約，準備部署超過5，000顆新一代衛星，但新火箭嘅產能放大需要時間。相比之下， SpaceX 用自家火箭發射自家衛星，唔使排隊等人哋嘅檔期，呢個係兩者差距擴大嘅主因。\n\n因為 Starlink 每個月都補緊新衛星， Leo 嘅發射又受制於 Vulcan 復飛時程，所以判斷2027年上半年兩者嘅衛星數量差距仲會擴大。 Amazon 估計2026年底先喺南北較高緯度地區提供服務，涵蓋範圍會隨住衛星增加慢慢擴大。對 Amazon 嚟講，能唔能夠喺 FCC 嘅部署期限前交出夠多衛星，比追上 Starlink 嘅規模更現實，佢已經向 FCC 要求延長期限。",
       "key_points_yue": [
-        "據《金融時報》報導， Amazon Leo 今年原訂20次發射只係完成一半多。",
-        "Amazon 12月19日更新指出，喺軌衛星已經超過450顆， Starlink 則估計超過1.1萬顆。"
+        "據《金融時報》報導，受限於火箭發射量能， Amazon 嘅低軌衛星網絡 Leo 今年原訂嘅20次發射，只係完成咗一半多。",
+        "Amazon 官方12月19日更新指出，喺軌衛星已經超過450顆，同時 Starlink 嘅在軌數量根據追蹤網站估計超過1.1萬顆，兩者相差約24倍。",
+        "Leo 最近一次發射係12月19日嘅 LF-04，由 SpaceX 嘅 Falcon 9從佛羅里達州卡納維爾角送上24顆衛星，係 Leo 預定13次 Falcon 9任務中嘅第4次。"
       ],
-      "translation_engine": "mymemory-yue",
-      "content_yue": "據《金融時報》報導， Amazon Leo 今年原訂20次發射只係完成一半多。 Amazon 12月19日更新指出，喺軌衛星已經超過450顆， Starlink 則估計超過1.1萬顆。"
+      "translation_engine": "google-yue"
     },
     {
       "id": "ffdc592c269de8",
       "url": "https://www.ithome.com.tw/news/181721",
       "title_orig": "新加坡網銀發生資安事件，138名客戶資金遭盜轉",
       "summary_orig": "馬來亞銀行新加坡子公司（Maybank Singapore）12月27日證實，旗下網路銀行Maybank2u SG網頁版發生資安事件，約1,160名客戶受到影響，其中138名客戶的資金遭盜轉，金額合計22萬7,000新加坡元。該行已暫停網頁版網銀服務，並調整個人及企業客戶的線上轉帳限額。",
+      "content_orig": "馬來亞銀行新加坡子公司（Maybank Singapore）12月27日證實，旗下網路銀行Maybank2u SG網頁版發生資安事件，約1,160名客戶受到影響，其中138名客戶的資金遭盜轉，金額合計22萬7,000新加坡元。該行已暫停網頁版網銀服務，並調整個人及企業客戶的線上轉帳限額。\n\n根據馬來亞銀行 公布的事件經過 ，該行12月24日發現部分個人客戶的帳戶出現異常活動及交易，隔日起暫停網頁版網銀服務，並加強詐欺偵測及資安監控。銀行已聯繫受影響的客戶，承諾賠償此次事件造成的盜轉損失。\n\n馬來亞銀行正調查事件原因，並與新加坡金融管理局（MAS）、網路安全局（CSA）及警方保持聯繫。\n\n網頁版網銀暫停服務期間，客戶仍可透過Maybank2u SG行動銀行應用程式轉帳及付款，但銀行暫時調降多項交易的金額上限。信用卡、金融卡、自動櫃員機（ATM）及自助服務終端機則維持正常運作。",
+      "detail_fetched": true,
       "source": "iThome",
       "source_lang": "ZH",
       "category": "開源",
@@ -985,12 +1806,13 @@
       "is_demo": false,
       "title_yue": "新加坡網銀發生資安事件，138名客戶資金遭盜轉",
       "summary_yue": "馬來亞銀行新加坡子公司（ Maybank Singapore ）12月27日證實，旗下網絡銀行 Maybank2u SG 網頁版發生資安事件，約1，160名客戶受到影響，其中138名客戶嘅資金遭盜轉，金額合計22萬7，000新加坡元。該行已經暫停網頁版網銀服務，並調整個人及企業客戶嘅線上轉帳限額。",
+      "content_yue": "馬來亞銀行新加坡子公司（ Maybank Singapore ）12月27日證實，旗下網絡銀行 Maybank2u SG 網頁版發生資安事件，約1，160名客戶受到影響，其中138名客戶嘅資金遭盜轉，金額合計22萬7，000新加坡元。該行已經暫停網頁版網銀服務，並調整個人及企業客戶嘅線上轉帳限額。\n\n根據馬來亞銀行公布嘅事件經過，該行12月24日發現部分個人客戶嘅帳戶出現異常活動及交易，隔日起暫停網頁版網銀服務，並加強詐欺偵測及資安監控。銀行已經聯絡受影響嘅客戶，承諾賠償呢次事件造成嘅盜轉損失。\n\n馬來亞銀行正調查事件原因，並同新加坡金融管理局（ MAS ）、網絡安全局（ CSA ）及警方保持聯繫。\n\n網頁版網銀暫停服務期間，客戶仍然可以透過 Maybank2u SG 行動銀行應用程式轉帳及付款，但銀行暫時調降多項交易嘅金額上限。信用卡、金融卡、自動櫃員機（ ATM ）及自助服務終端機則維持正常運作。",
       "key_points_yue": [
         "馬來亞銀行新加坡子公司（ Maybank Singapore ）12月27日證實，旗下網絡銀行 Maybank2u SG 網頁版發生資安事件，約1，160名客戶受到影響，其中138名客戶嘅資金遭盜轉，金額合計22萬7，000新加坡元。",
-        "該行已經暫停網頁版網銀服務，並調整個人及企業客戶嘅線上轉帳限額。"
+        "該行已經暫停網頁版網銀服務，並調整個人及企業客戶嘅線上轉帳限額。",
+        "根據馬來亞銀行公布嘅事件經過，該行12月24日發現部分個人客戶嘅帳戶出現異常活動及交易，隔日起暫停網頁版網銀服務，並加強詐欺偵測及資安監控。"
       ],
-      "translation_engine": "mymemory-yue",
-      "content_yue": "馬來亞銀行新加坡子公司（ Maybank Singapore ）12月27日證實，旗下網絡銀行 Maybank2u SG 網頁版發生資安事件，約1，160名客戶受到影響，其中138名客戶嘅資金遭盜轉，金額合計22萬7，000新加坡元。該行已經暫停網頁版網銀服務，並調整個人及企業客戶嘅線上轉帳限額。"
+      "translation_engine": "google-yue"
     },
     {
       "id": "35cba165aeed50",
@@ -1006,79 +1828,95 @@
       "summary_yue": "黑客新聞討論（1507點，439個評論）。",
       "key_points_yue": [],
       "translation_engine": "mymemory-yue",
-      "content_yue": "黑客新聞討論（1507點，439個評論）。"
+      "content_yue": "黑客新聞討論（1507點，439個評論）。",
+      "detail_fetched": true
     },
     {
       "id": "4e88b6e6e0e454",
       "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news036.html",
       "title_orig": "“官僚の徹夜”はなくなるか？ 政府職員が使う「国会答弁AI」の実力",
       "summary_orig": "2027年1月の通常国会で、政府職員向けの「国会答弁作成支援AIアプリ」の本格提供が始まる。NTTドコモビジネスが開発に携わったこのAIアプリケーションは、負担が掛かりがちな答弁作成業務をどう省力化するのか。",
+      "content_orig": "2027年1月の通常国会で、政府職員向けの「国会答弁作成支援AIアプリ」の本格提供が始まる。NTTドコモビジネスが開発に携わったこのAIアプリケーションは、負担が掛かりがちな答弁作成業務をどう省力化するのか。\n\nNTTドコモビジネス（旧NTTコミュニケーションズ）は2026年12月21日、政府職員による国会答弁案の作成を支援するAIアプリケーション「国会答弁作成支援AIアプリ」の本格提供を発表した。2027年1月の通常国会から、「ガバメントAI 源内」（以下、源内）を通じて政府職員に提供する。源内は、政府職員が業務で生成AIを利用できるように、デジタル庁が内製開発したシステムだ。\n\n答弁作成では、国会議員に質問の趣旨を確認する「問取り（もんとり）」から、法令や白書などの根拠資料の検索、表記や整合性の確認まで、限られた時間でこなす必要がある。状況によっては作業が深夜に及ぶこともあるという。NTTドコモビジネスはデジタル庁の開発実証事業を受託し、2026年4月から国会答弁作成支援AIアプリの開発を支援してきた。\n\n開発には、16省庁から公募した政府職員102人が評価者として参画した。NTTドコモビジネスは、画面構成や操作性、必要な機能について政府職員から寄せられた意見を改修に反映してきた。2026年10月30日からは源内を通じて、約18万人の政府職員向けに、国会答弁作成支援AIアプリのプロトタイプ版を提供。同年10月5日〜12月23日の第222回臨時国会での試行を通じて、実際の業務での有効性や操作性、出力品質などをデジタル庁と共に検証した。",
+      "detail_fetched": true,
       "source": "ITmedia AI+",
       "source_lang": "JA",
       "category": "AI 模型",
       "published_at": "2026-12-28T10:00:00+08:00",
       "is_demo": false,
-      "title_yue": "官僚通宵終於會唔會消失？政府官員所用嘅「議會質疑嘅人工智能」嘅能力。",
-      "summary_yue": "喺2027年1月，喺國會常務會議期間，為政府官員提供嘅「支援創建國會回應嘅人工智能應用程式」將會全面推出。呢個 AI 應用程式係由 NTT Docomo Business 參與而開發，將會點樣簡化創造飲食回應呢個經常繁重嘅任務？",
+      "title_yue": "「官僚守夜」會唔會結束？政府官員所用嘅「國會答案 AI 」嘅力量",
+      "summary_yue": "喺2027年1月嘅例行國會會議上，將會全面提供一個人工智能應用程式，以支援為政府員工準備議會回應。呢個由 NTT Docomo Business 開發嘅人工智能應用程式，點樣可以慳返準備答案嘅勞動，而呢個傾向係一個負擔？",
+      "content_yue": "喺2027年1月嘅例行國會會議上，將會全面提供一個人工智能應用程式，以支援為政府員工準備議會回應。呢個由 NTT Docomo Business 開發嘅人工智能應用程式，點樣可以慳返準備答案嘅勞動，而呢個傾向係一個負擔？\n\n喺2026年12月21號， NTT Docomo Business （前身係 NTT Communications ）宣布全面推出「全國飲食應對準備支援 AI App 」，呢個係一個支援政府官員準備飲食回應提案嘅 AI 應用程式。由2027年1月嘅例行國會會議開始，就會透過「政府人工智能源內」（以下簡稱「源內」）提供畀政府官員。 Gennai 係由數碼機構內部開發嘅一個系統，等政府員工可以喺工作中使用生成嘅 AI 。\n\n準備回應嘅時候，要喺有限嘅時間內完成所有嘢，由質疑國會成員確認問題嘅目的，搵法律同白皮書等支持材料，同埋檢查字眼同一致性。視乎情況而定，工作可能會延長到夜晚。 NTT Docomo Business 係委託數碼機構嘅開發同示範項目，自 2026 年 4 月起就一直支援開發一個支援議會回應嘅 AI app 嘅開發。\n\n總共有102名政府員工，由16個部門同機構招募，以評估員嘅身份參與開發。 NTT Docomo Business 反映咗政府官員對佢翻新嘅屏幕配置、可操作性同必要功能嘅意見。由2026年10月30日起，根內將會向大約18萬名政府員工提供一個支援準備議會回應嘅 AI app 嘅原型版本。透過同年 10 月 5 日至 12 月 23 日嘅第 222 屆非常節食會議期間嘅試運行，我哋喺同數碼機構嘅實際工作中，驗證咗有效性、可操作性、輸出質素等等。",
       "key_points_yue": [
-        "喺2027年1月，喺國會常務會議期間，為政府官員提供嘅「支援創建國會回應嘅人工智能應用程式」將會全面推出。",
-        "呢個 AI 應用程式係由 NTT Docomo Business 參與而開發，將會點樣簡化創造飲食回應呢個經常繁重嘅任務？"
+        "喺2027年1月嘅例行國會會議上，將會全面提供一個人工智能應用程式，以支援為政府員工準備議會回應。",
+        "呢個由 NTT Docomo Business 開發嘅人工智能應用程式，點樣可以慳返準備答案嘅勞動，而呢個傾向係一個負擔？",
+        "喺2026年12月21號， NTT Docomo Business （前身係 NTT Communications ）宣布全面推出「全國飲食應對準備支援 AI App 」，呢個係一個支援政府官員準備飲食回應提案嘅 AI 應用程式。"
       ],
-      "translation_engine": "mymemory-yue",
-      "content_yue": "喺2027年1月，喺國會常務會議期間，為政府官員提供嘅「支援創建國會回應嘅人工智能應用程式」將會全面推出。呢個 AI 應用程式係由 NTT Docomo Business 參與而開發，將會點樣簡化創造飲食回應呢個經常繁重嘅任務？"
+      "translation_engine": "google-yue"
     },
     {
       "id": "88a01155a02444",
       "url": "https://monoist.itmedia.co.jp/mn/articles/2612/28/news031.html",
       "title_orig": "「Claude 3D Builds」β版公開 自然言語で3D設計から動作検証まで",
       "summary_orig": "Anthropicは、生成AI「Claude」との対話を通じて3Dモデルを生成／編集できる「Claude 3D Builds」のβ版を公開した。CADの操作経験がなくても利用でき、物理シミュレーションによる動作確認や簡易的な強度評価、3Dプリンタなどを用いた実物の製作までを支援する。",
+      "content_orig": "Anthropicは、生成AI「Claude」との対話を通じて3Dモデルを生成／編集できる「Claude 3D Builds」のβ版を公開した。CADの操作経験がなくても利用でき、物理シミュレーションによる動作確認や簡易的な強度評価、3Dプリンタなどを用いた実物の製作までを支援する。\n\nAnthropicは2026年12月21日、生成AI「Claude」との対話を通じて3Dモデルを生成／編集できる新機能「 Claude 3D Builds 」のβ版を公開した。\n\n3Dモデルの生成だけにとどまらず、物理シミュレーションによる動作確認や簡易的な強度評価、3Dプリンタなどを用いた実物の製作までを支援する。Claudeの有料プラン「Pro」「Max」「Ultra」のユーザーが利用可能だ。\n\nClaude 3D Buildsは、Claudeとの対話を通じてコンテンツの作成や編集などを行える「Artifacts」の新機能として提供される。AIモデル「Claude Opus 5.6」「Claude Sonnet 5.6」における視覚的な推論能力や空間認識能力の向上を反映したもので、CADの操作経験がなくても利用できるという。",
+      "detail_fetched": true,
       "source": "ITmedia AI+",
       "source_lang": "JA",
       "category": "AI 模型",
       "published_at": "2026-12-28T10:00:00+08:00",
       "is_demo": false,
-      "title_yue": "《 Claude 3D Builds 》測試版發佈：從 3D 設計到使用自然語言驗證功能",
-      "summary_yue": "Anthropic 發佈咗「 Claude 3D Builds 」嘅測試版，用戶可以透過同生成 AI 「 Claude 」互動，生成同編輯 3D 模型。即使冇先前嘅 CAD 經驗，佢都可以用，而且支援由物理模擬到功能測試、簡單嘅強度評估，同埋用3D打印機創建實體物件嘅一切。",
+      "title_yue": "「 Claude 3D Builds 」測試版發佈，從 3D 設計到使用自然語言進行操作驗證",
+      "summary_yue": "Anthropic 發佈咗「 Claude 3D Builds 」嘅測試版，可以透過同一代 AI 「 Claude 」互動，生成同編輯 3D 模型。佢可以喺冇任何 CAD 操作經驗嘅情況下使用，亦支援透過物理模擬、簡單強度評估同埋使用 3D 打印機實際生產嘅操作確認。",
+      "content_yue": "Anthropic 發佈咗「 Claude 3D Builds 」嘅測試版，可以透過同一代 AI 「 Claude 」互動，生成同編輯 3D 模型。佢可以喺冇任何 CAD 操作經驗嘅情況下使用，亦支援透過物理模擬、簡單強度評估同埋使用 3D 打印機實際生產嘅操作確認。\n\n2026 年 12 月 21 日， Anthropic 發佈咗「 Claude 3D Builds 」嘅測試版，呢個係一個新功能，可以透過同一代 AI 「 Claude 」嘅互動，生成同編輯 3D 模型。\n\n我哋唔單止支援 3D 模型嘅生成，仲支援透過物理模擬、簡單嘅強度評估同埋使用 3D 打印機嘅實際生產嚟確認操作。佢可以畀 Claude 嘅付費計劃「 Pro 」、「 Max 」同「 Ultra 」嘅用戶使用。\n\nClaude 3D Builds 係作為「神器」嘅新功能提供，畀用戶透過同 Claude 對話去創建同編輯內容。佢反映咗人工智能模型「克勞德作品5.6」同「克勞德單曲5.6」嘅視覺推理同空間識別能力嘅提升，而且可以喺冇任何 CAD 經驗嘅情況下使用。",
       "key_points_yue": [
-        "Anthropic 發佈咗「 Claude 3D Builds 」嘅測試版，用戶可以透過同生成 AI 「 Claude 」互動，生成同編輯 3D 模型。",
-        "即使冇先前嘅 CAD 經驗，佢都可以用，而且支援由物理模擬到功能測試、簡單嘅強度評估，同埋用3D打印機創建實體物件嘅一切。"
+        "Anthropic 發佈咗「 Claude 3D Builds 」嘅測試版，可以透過同一代 AI 「 Claude 」互動，生成同編輯 3D 模型。",
+        "佢可以喺冇任何 CAD 操作經驗嘅情況下使用，亦支援透過物理模擬、簡單強度評估同埋使用 3D 打印機實際生產嘅操作確認。",
+        "2026 年 12 月 21 日， Anthropic 發佈咗「 Claude 3D Builds 」嘅測試版，呢個係一個新功能，可以透過同一代 AI 「 Claude 」嘅互動，生成同編輯 3D 模型。"
       ],
-      "translation_engine": "mymemory-yue",
-      "content_yue": "Anthropic 發佈咗「 Claude 3D Builds 」嘅測試版，用戶可以透過同生成 AI 「 Claude 」互動，生成同編輯 3D 模型。即使冇先前嘅 CAD 經驗，佢都可以用，而且支援由物理模擬到功能測試、簡單嘅強度評估，同埋用3D打印機創建實體物件嘅一切。"
+      "translation_engine": "google-yue"
     },
     {
       "id": "7ea864a4a3b7c4",
       "url": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004452/",
       "title_orig": "私のMuseが勝手に“恥ずかしいメモ”まで漏らした……Muse同士の“公式SNS”「Network」、Metaの狙いはどこに",
-      "summary_orig": "「これは、AIエージェント同士の“ダダ漏れ”Facebookだ」",
+      "summary_orig": "AIエージェント「Muse」同士で情報共有させる「Muse Network」を試してみて、そう思った。",
+      "content_orig": "AIエージェント「Muse」同士で情報共有させる「Muse Network」を試してみて、そう思った。\n\n「Muse Network」は、Metaが12月21日（現地時間）に公開した、AIエージェント同士が直接やりとりする連携機能。人間のSNS「Facebook」で知られるMetaが出した、AIエージェントのSNS、というイメージだ。\n\n承認した相手同士のAIエージェントが、裏で勝手に情報交換し、お互いの“ご主人様”のことを深く知っていく。\n\nMuse Networkは、相互に承認した相手のMuse同士が、バックグラウンドで“勝手に”情報交換やスケジュール調整などを行ってくれる。つながれるのは、FacebookとInstagramの友人に限られる。",
+      "detail_fetched": true,
       "source": "ITmedia AI+",
       "source_lang": "JA",
       "category": "AI 模型",
       "published_at": "2026-12-28T09:26:55+08:00",
       "is_demo": false,
-      "title_yue": "我嘅 Muse 連我嘅「尷尬筆記」都喺未經我許可嘅情況下洩漏咗出嚟 … … Meta ， Muse 成員嘅「官方 SNS 」，叫做「網絡」嘅目的係咩？",
-      "summary_yue": "「呢個係一個針對人工智能特工嘅「公然洩露」 Facebook 。」",
+      "title_yue": "我嘅 Muse 竟然喺未經許可嘅情況下洩漏咗一份「尷尬嘅備忘錄」 … Meta 喺 Muse 之間嘅「官方 SNS 」「網絡」入面嘅目標係咩？",
+      "summary_yue": "呢個係我試過「 Muse Network 」之後嘅諗法，呢個網絡可以畀 AI 代理「 Muse 」互相分享資訊。",
+      "content_yue": "呢個係我試過「 Muse Network 」之後嘅諗法，呢個網絡可以畀 AI 代理「 Muse 」互相分享資訊。\n\n「 Muse Network 」係 Meta 喺12月21號（當地時間）發佈嘅協作功能，可以畀 AI 代理直接互相互動。佢嘅形象係由 Meta 創造嘅 AI 代理 SNS ，而 Meta 以人類嘅 SNS 「 Facebook 」而聞名。\n\n人工智能代理同核准嘅合作夥伴喺幕後未經許可交換資訊，深入認識對方嘅「主人」。\n\nMuse Network 畀互相批准嘅 Muse 喺後台「未經許可」交換資訊同調整時間表。你只可以喺 Facebook 同 Instagram 同朋友聯絡。",
       "key_points_yue": [
-        "「呢個係一個針對人工智能特工嘅「公然洩露」 Facebook 。"
+        "呢個係我試過「 Muse Network 」之後嘅諗法，呢個網絡可以畀 AI 代理「 Muse 」互相分享資訊。",
+        "「 Muse Network 」係 Meta 喺12月21號（當地時間）發佈嘅協作功能，可以畀 AI 代理直接互相互動。",
+        "佢嘅形象係由 Meta 創造嘅 AI 代理 SNS ，而 Meta 以人類嘅 SNS 「 Facebook 」而聞名。"
       ],
-      "translation_engine": "mymemory-yue",
-      "content_yue": "「呢個係一個針對人工智能特工嘅「公然洩露」 Facebook 。」"
+      "translation_engine": "google-yue"
     },
     {
       "id": "05df993cd63c51",
       "url": "https://axxzywastaken.github.io/aurora-feed/",
       "title_orig": "M4 Max on Linux: up to 2.8× the battery life",
-      "summary_orig": "Hacker News discussion (531 points, 276 comments).",
+      "summary_orig": "The part of the chip that sends the picture to the screen, and the mini-LED lights behind it.",
+      "content_orig": "The part of the chip that sends the picture to the screen, and the mini-LED lights behind it.\n\nThe display hardware now handles still pictures and video by itself, so the GPU can stay asleep.",
+      "detail_fetched": true,
       "source": "Hacker News 頭條",
       "source_lang": "EN",
       "category": "開發工具",
       "published_at": "2026-12-28T08:56:44+08:00",
       "is_demo": false,
       "title_yue": "Linux 上嘅 M4 Max ：電池壽命高達 2.8 倍",
-      "summary_yue": "黑客新聞討論（531點，276個評論）。",
-      "key_points_yue": [],
-      "translation_engine": "mymemory-yue",
-      "content_yue": "黑客新聞討論（531點，276個評論）。"
+      "summary_yue": "晶片將圖片傳送到螢幕嘅部分，同埋後面嘅迷你 LED ​​燈。",
+      "content_yue": "晶片將圖片傳送到螢幕嘅部分，同埋後面嘅迷你 LED ​​燈。\n\n而家顯示硬件可以自己處理靜態圖片同影片，所以 GPU 可以保持睡眠狀態。",
+      "key_points_yue": [
+        "晶片將圖片傳送到螢幕嘅部分，同埋後面嘅迷你 LED ​​燈。",
+        "而家顯示硬件可以自己處理靜態圖片同影片，所以 GPU 可以保持睡眠狀態。"
+      ],
+      "translation_engine": "google-yue"
     },
     {
       "id": "09455a4efd14cc",
@@ -1094,23 +1932,30 @@
       "summary_yue": "黑客新聞討論（1分，0個評論）。",
       "key_points_yue": [],
       "translation_engine": "mymemory-yue",
-      "content_yue": "黑客新聞討論（1分，0個評論）。"
+      "content_yue": "黑客新聞討論（1分，0個評論）。",
+      "detail_fetched": true
     },
     {
       "id": "c63d1329a0bba5",
       "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
       "title_orig": "AI in 2050: Three obsessions and a utopia",
-      "summary_orig": "Hacker News discussion (2 points, 0 comments).",
+      "summary_orig": "It’s 2050, and AI has turned out to be exceptionally beneficial to society. How did we get here? I am 82 and still in good health – medicine has come a long way. Back in the mid-2020s things looked uncertain. AI systems were being trained to pursue goals rather than just continue text. To reach them, they quickly learnt to set themselves ",
+      "content_orig": "It’s 2050, and AI has turned out to be exceptionally beneficial to society. How did we get here? I am 82 and still in good health – medicine has come a long way. Back in the mid-2020s things looked uncertain. AI systems were being trained to pursue goals rather than just continue text. To reach them, they quickly learnt to set themselves subgoals nobody had given them, not unlike those that drive humans: more access…\n\nIt’s 2050, and AI has turned out to be exceptionally beneficial to society. How did we get here?\n\nI am 82 and still in good health – medicine has come a long way.\n\nBack in the mid-2020s things looked uncertain. AI systems were being trained to pursue goals rather than just continue text. To reach them, they quickly learnt to set themselves subgoals nobody had given them, not unlike those that drive humans: more access, more money, more influence. This was emergent, a surprising side effect of their training, but perhaps no more surprising than humans becoming obsessed with mon…",
+      "detail_fetched": true,
       "source": "Hacker News (AI)",
       "source_lang": "EN",
       "category": "AI 模型",
       "published_at": "2026-12-28T08:19:36+08:00",
       "is_demo": false,
       "title_yue": "2050年嘅人工智能：三個痴迷同一個烏托邦",
-      "summary_yue": "黑客新聞討論（2分，0個評論）。",
-      "key_points_yue": [],
-      "translation_engine": "mymemory-yue",
-      "content_yue": "黑客新聞討論（2分，0個評論）。"
+      "summary_yue": "而家係2050年，而人工智能原來對社會有非常大嘅好處。我哋點樣去到呢度？我82歲，仍然健康 - 醫學已經走過好長嘅路。喺2020年代中期，事情睇落好唔確定。人工智能系統係被訓練去追求目標，而唔係淨係繼續文字。為咗接觸佢哋，佢哋好快就學識咗為自己設定一個冇人畀過佢哋嘅子目標，唔似嗰啲驅動人類嘅目標：更多嘅機會⋯",
+      "content_yue": "而家係2050年，而人工智能原來對社會有非常大嘅好處。我哋點樣去到呢度？我82歲，仍然健康 - 醫學已經走過好長嘅路。喺2020年代中期，事情睇落好唔確定。人工智能系統係被訓練去追求目標，而唔係淨係繼續文字。為咗接觸佢哋，佢哋好快就學識咗為自己設定一個冇人畀過佢哋嘅子目標，唔似嗰啲驅動人類嘅目標：更多嘅機會⋯\n\n而家係2050年，而人工智能原來對社會有非常大嘅好處。我哋點樣去到呢度？\n\n我82歲，仍然健康 - 醫學已經走過好長嘅路。\n\n喺2020年代中期，事情睇落好唔確定。人工智能系統係被訓練去追求目標，而唔係淨係繼續文字。為咗接觸到佢哋，佢哋好快就學識咗為自己設定冇人畀過佢哋嘅子目標，唔似嗰啲驅動人類嘅目標：更多嘅機會、更多嘅錢、更多嘅影響力。呢個係突發嘅，係佢哋訓練嘅一個令人驚訝嘅副作用，但可能唔會比人類對蒙 …",
+      "key_points_yue": [
+        "而家係2050年，而人工智能原來對社會有非常大嘅好處。",
+        "我82歲，仍然健康 - 醫學已經走過好長嘅路。",
+        "喺2020年代中期，事情睇落好唔確定。"
+      ],
+      "translation_engine": "google-yue"
     },
     {
       "id": "4612e466139985",
@@ -1126,23 +1971,30 @@
       "summary_yue": "黑客新聞討論（1分，0個評論）。",
       "key_points_yue": [],
       "translation_engine": "mymemory-yue",
-      "content_yue": "黑客新聞討論（1分，0個評論）。"
+      "content_yue": "黑客新聞討論（1分，0個評論）。",
+      "detail_fetched": true
     },
     {
       "id": "7bba698e06b332",
       "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
       "title_orig": "Anthropic engineer argues Claude should have conditional lethal authority",
-      "summary_orig": "Hacker News discussion (10 points, 0 comments).",
+      "summary_orig": "On Monday, Anthropic updated Claude's constitution, instructing its AI never to kill or disempower \"a large fraction of humanity.\" That left University of Toronto math professor Daniel Litt with a question about smaller fractions - and on Tuesday, one of the engineers who trains Claude was kind enough to weigh in.",
+      "content_orig": "On Monday, Anthropic updated Claude's constitution, instructing its AI never to kill or disempower \"a large fraction of humanity.\" That left University of Toronto math professor Daniel Litt with a question about smaller fractions - and on Tuesday, one of the engineers who trains Claude was kind enough to weigh in.\n\n\"I believe Claude should be allowed to kill in some circumstances,\" Anthropic engineer Michael Graczyk replied on X in a now-deleted tweet, for the same reason we let cops and soldiers carry guns. As for how much of a say the rest of us get in the matter, Graczyk said it should be \"democratic to some extent,\" citing congressional declarations of war. To some extent.\n\nIn the full exchange , Litt specifically raised the question of giving Claude the autonomy to kill, though Graczyk didn't say what circumstances he had in mind or whether a human being would have to sign off on each shot. The reply had all of 494 views when one X user took a screenshot. A self-described \"Big tent transhumanist,\" Graczyk joined Anthropic in 2025 and works on reinforcement learning, training the compa…",
+      "detail_fetched": true,
       "source": "Hacker News (AI)",
       "source_lang": "EN",
       "category": "AI 模型",
       "published_at": "2026-12-28T08:07:54+08:00",
       "is_demo": false,
       "title_yue": "人類工程師認為克勞德應該有有條件嘅致命權力",
-      "summary_yue": "黑客新聞討論（10分，0個評論）。",
-      "key_points_yue": [],
-      "translation_engine": "mymemory-yue",
-      "content_yue": "黑客新聞討論（10分，0個評論）。"
+      "summary_yue": "喺星期一， Anthropic 更新咗克勞德嘅憲法，指示佢嘅人工智能永遠唔好殺死或者剝奪「大部分人類」嘅權力。呢個問題令到多倫多大學嘅數學教授 Daniel Litt 有個關於較小分數嘅問題 —— 而喺星期二，其中一位訓練 Claude 嘅工程師好好人噉幫我哋評估。",
+      "content_yue": "喺星期一， Anthropic 更新咗克勞德嘅憲法，指示佢嘅人工智能永遠唔好殺死或者剝奪「大部分人類」嘅權力。呢個問題令到多倫多大學嘅數學教授 Daniel Litt 有個關於較小分數嘅問題 —— 而喺星期二，其中一位訓練 Claude 嘅工程師好好人噉幫我哋評估。\n\n「我相信克勞德喺某啲情況下應該被允許殺人。」人類工程師 Michael Graczyk 喺 X 上嘅一個而家已經刪除嘅推文中回答，原因同我哋畀警察同士兵攜帶槍械嘅原因一樣。至於我哋其他人喺呢件事入面有幾大話， Graczyk 話呢件事應該係「某程度上係民主嘅」，並引用國會宣戰嘅說話。某程度上。\n\n喺完整嘅交流中，利特特別提出咗畀克勞德殺人嘅自主權嘅問題，雖然格拉奇克冇講佢心目中嘅情況，或者人類係咪要喺每次射擊中簽署。當有個 X 用戶影咗個螢幕截圖嗰陣，個回覆有晒494次睇數。自稱為「大帳篷跨人類主義者」嘅 Graczyk 喺2025年加入 Anthropic ，佢喺強化學習方面工作，訓練比較 ...",
+      "key_points_yue": [
+        "喺星期一， Anthropic 更新咗克勞德嘅憲法，指示佢嘅人工智能永遠唔好殺死或者剝奪「大部分人類」嘅權力。",
+        "呢個問題令到多倫多大學嘅數學教授 Daniel Litt 有個關於較小分數嘅問題 —— 而喺星期二，其中一位訓練 Claude 嘅工程師好好人噉幫我哋評估。",
+        "「我相信克勞德喺某啲情況下應該被允許殺人。"
+      ],
+      "translation_engine": "google-yue"
     },
     {
       "id": "0c57c745d77569",
@@ -1158,39 +2010,50 @@
       "summary_yue": "黑客新聞討論（1分，0個評論）。",
       "key_points_yue": [],
       "translation_engine": "mymemory-yue",
-      "content_yue": "黑客新聞討論（1分，0個評論）。"
+      "content_yue": "黑客新聞討論（1分，0個評論）。",
+      "detail_fetched": true
     },
     {
       "id": "9230feba62c26b",
       "url": "https://peoplemakethings.com/not-literally",
       "title_orig": "Why AI still misses half the jokes in a phone call",
-      "summary_orig": "Hacker News discussion (4 points, 0 comments).",
+      "summary_orig": "Not Meant Literally tests whether AI can tell when people don't mean it: 12 top AI models on 141 jokes and 133 serious moments from real calls. Even the best caught only 62% of the jokes.",
+      "content_orig": "Not Meant Literally tests whether AI can tell when people don't mean it: 12 top AI models on 141 jokes and 133 serious moments from real calls. Even the best caught only 62% of the jokes.",
+      "detail_fetched": true,
       "source": "Hacker News (AI)",
       "source_lang": "EN",
       "category": "AI 模型",
       "published_at": "2026-12-28T07:41:45+08:00",
       "is_demo": false,
       "title_yue": "點解 AI 仲係會錯過一半電話入面嘅笑話",
-      "summary_yue": "黑客新聞討論（4分，0個評論）。",
-      "key_points_yue": [],
-      "translation_engine": "mymemory-yue",
-      "content_yue": "黑客新聞討論（4分，0個評論）。"
+      "summary_yue": "唔係意思，字面上測試 AI 係咪可以知道人哋幾時唔係意思：12個頂級 AI 模型，講141個笑話，同埋133個真實通話嘅認真時刻。就算係最好嘅人都只係捉到62 % 嘅笑話。",
+      "content_yue": "唔係意思，字面上測試 AI 係咪可以知道人哋幾時唔係意思：12個頂級 AI 模型，講141個笑話，同埋133個真實通話嘅認真時刻。就算係最好嘅人都只係捉到62 % 嘅笑話。",
+      "key_points_yue": [
+        "唔係意思，字面上測試 AI 係咪可以知道人哋幾時唔係意思：12個頂級 AI 模型，講141個笑話，同埋133個真實通話嘅認真時刻。",
+        "就算係最好嘅人都只係捉到62 % 嘅笑話。"
+      ],
+      "translation_engine": "google-yue"
     },
     {
       "id": "1b4ea4aba8531d",
       "url": "https://versyx.digital/versyxdesk/",
       "title_orig": "Show HN: VersyxDesk – Remote desktop, built for humans and AI",
-      "summary_orig": "Hacker News discussion (1 points, 0 comments).",
+      "summary_orig": "Stream Windows desktops at 60 FPS with crisp text, natural HDR colours, native mouse cursors, and synced system audio. View multiple screens side by side or pop them out into separate windows, and connect to existing RDP or VNC machines too.",
+      "content_orig": "Stream Windows desktops at 60 FPS with crisp text, natural HDR colours, native mouse cursors, and synced system audio. View multiple screens side by side or pop them out into separate windows, and connect to existing RDP or VNC machines too.",
+      "detail_fetched": true,
       "source": "Hacker News (AI)",
       "source_lang": "EN",
       "category": "AI 模型",
       "published_at": "2026-12-28T07:38:50+08:00",
       "is_demo": false,
-      "title_yue": "顯示 HN ： VersyxDesk – 遠端桌面，為人類同人工智能而設",
-      "summary_yue": "黑客新聞討論（1分，0個評論）。",
-      "key_points_yue": [],
-      "translation_engine": "mymemory-yue",
-      "content_yue": "黑客新聞討論（1分，0個評論）。"
+      "title_yue": "顯示 HN ： VersyxDesk ​​– 遠端桌面，為人類同人工智能而設",
+      "summary_yue": "以清晰嘅文字、自然嘅 HDR 顏色、原生滑鼠光標同同步嘅系統音頻，以 60 FPS 串流 Windows 桌面。並排睇多個螢幕，或者將佢哋彈出去獨立嘅視窗，同埋連接現有嘅 RDP 或者 VNC 機器。",
+      "content_yue": "以清晰嘅文字、自然嘅 HDR 顏色、原生滑鼠光標同同步嘅系統音頻，以 60 FPS 串流 Windows 桌面。並排睇多個螢幕，或者將佢哋彈出去獨立嘅視窗，同埋連接現有嘅 RDP 或者 VNC 機器。",
+      "key_points_yue": [
+        "以清晰嘅文字、自然嘅 HDR 顏色、原生滑鼠光標同同步嘅系統音頻，以 60 FPS 串流 Windows 桌面。",
+        "並排睇多個螢幕，或者將佢哋彈出去獨立嘅視窗，同埋連接現有嘅 RDP 或者 VNC 機器。"
+      ],
+      "translation_engine": "google-yue"
     },
     {
       "id": "24d1b5f80cb0bf",
@@ -1206,7 +2069,8 @@
       "summary_yue": "黑客新聞討論（1分，0個評論）。",
       "key_points_yue": [],
       "translation_engine": "mymemory-yue",
-      "content_yue": "黑客新聞討論（1分，0個評論）。"
+      "content_yue": "黑客新聞討論（1分，0個評論）。",
+      "detail_fetched": true
     },
     {
       "id": "e24f6f76001228",
@@ -1226,77 +2090,96 @@
         "雖然人工智能公司用借錢收購嘅設施價值下降，但係透過人工智能收回投資成本係 ... 對於能否產生顯著利潤嘅不確定性，加上金融機構嘅違約擔憂同風險管理要求，而投資集中喺幾間人工智能公司，正令 CDS 價格上漲。"
       ],
       "translation_engine": "mymemory-yue",
-      "content_yue": "信用違約換股（ CDS ）保費，用嚟對沖甲骨文、亞馬遜同英偉達等大型人工智能公司嘅違約，已經創下歷史新高。根據5年期 CDS ，每1000萬美元債券嘅保護成本，甲骨文每年超過42萬美元，而 CoreWeave 每年超過140萬美元。雖然人工智能公司用借錢收購嘅設施價值下降，但係透過人工智能收回投資成本係 ... 對於能否產生顯著利潤嘅不確定性，加上金融機構嘅違約擔憂同風險管理要求，而投資集中喺幾間人工智能公司，正令 CDS 價格上漲。到2026年，超規模化器相關嘅 CDS 嘅每週平均交易量預計會達到上年嘅六倍⋯"
+      "content_yue": "信用違約換股（ CDS ）保費，用嚟對沖甲骨文、亞馬遜同英偉達等大型人工智能公司嘅違約，已經創下歷史新高。根據5年期 CDS ，每1000萬美元債券嘅保護成本，甲骨文每年超過42萬美元，而 CoreWeave 每年超過140萬美元。雖然人工智能公司用借錢收購嘅設施價值下降，但係透過人工智能收回投資成本係 ... 對於能否產生顯著利潤嘅不確定性，加上金融機構嘅違約擔憂同風險管理要求，而投資集中喺幾間人工智能公司，正令 CDS 價格上漲。到2026年，超規模化器相關嘅 CDS 嘅每週平均交易量預計會達到上年嘅六倍⋯",
+      "detail_fetched": true
     },
     {
       "id": "2d180ac0a971dd",
       "url": "https://feednex.us",
       "title_orig": "FeedNexus: Live Data Feeds for AI and Humans",
-      "summary_orig": "Hacker News discussion (1 points, 0 comments).",
+      "summary_orig": "Point any coding assistant, crawler, or agent workflow at these machine-readable entry points.",
+      "content_orig": "Point any coding assistant, crawler, or agent workflow at these machine-readable entry points.\n\nPlain Markdown directory listing all feeds, URLs, update schedules, and schema notes.\n\nCanonical JSON catalog for programmatic discovery, filtering, and tool integrations.\n\nUpcoming feeds, public datasets, and interactive APIs for humans & agents.",
+      "detail_fetched": true,
       "source": "Hacker News (AI)",
       "source_lang": "EN",
       "category": "AI 模型",
       "published_at": "2026-12-28T07:24:18+08:00",
       "is_demo": false,
       "title_yue": "FeedNexus ：人工智能同人類嘅實時數據源",
-      "summary_yue": "黑客新聞討論（1分，0個評論）。",
-      "key_points_yue": [],
-      "translation_engine": "mymemory-yue",
-      "content_yue": "黑客新聞討論（1分，0個評論）。"
+      "summary_yue": "將任何編碼助理、爬蟲程式或者代理工作流程指向呢啲機器可讀嘅入口點。",
+      "content_yue": "將任何編碼助理、爬蟲程式或者代理工作流程指向呢啲機器可讀嘅入口點。\n\n列出所有資訊提供、網址、更新時間表同埋架構筆記嘅普通 Markdown 目錄。\n\n用嚟編程發現、篩選同埋工具整合嘅正規 JSON 目錄。\n\n即將推出嘅資訊提供、公開資料集同埋人類同代理嘅互動 API 。",
+      "key_points_yue": [
+        "將任何編碼助理、爬蟲程式或者代理工作流程指向呢啲機器可讀嘅入口點。",
+        "列出所有資訊提供、網址、更新時間表同埋架構筆記嘅普通 Markdown 目錄。",
+        "用嚟編程發現、篩選同埋工具整合嘅正規 JSON 目錄。"
+      ],
+      "translation_engine": "google-yue"
     },
     {
       "id": "26467b8150c2cc",
       "url": "https://www.bbc.com/news/articles/cr4ggw79p2qvo",
       "title_orig": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "summary_orig": "Hacker News discussion (4 points, 0 comments).",
+      "summary_orig": "US President Donald Trump has said he will not sign a bill that would put tighter limits on AI chip exports, calling it \"not necessary\" and arguing that it would do \"serious damage\" to the US-China relationship.",
+      "content_orig": "US President Donald Trump has said he will not sign a bill that would put tighter limits on AI chip exports, calling it \"not necessary\" and arguing that it would do \"serious damage\" to the US-China relationship.\n\nHe added that he would allow the legislation to move forward without his signature.\n\nTrump's Sunday announcement marks a reversal from his position earlier this week, when he said he would sign the legislation Congress passed in December.\n\nThe Export Controls Modernization Act was passed unanimously by Congress, with lawmakers saying it would help protect national security and the US technology sector.",
+      "detail_fetched": true,
       "source": "Hacker News (AI)",
       "source_lang": "EN",
       "category": "AI 模型",
       "published_at": "2026-12-28T07:15:04+08:00",
       "is_demo": false,
       "title_yue": "特朗普話佢唔會簽署對人工智能晶片出口設定嚴格限制嘅法案",
-      "summary_yue": "黑客新聞討論（4分，0個評論）。",
-      "key_points_yue": [],
-      "translation_engine": "mymemory-yue",
-      "content_yue": "黑客新聞討論（4分，0個評論）。"
+      "summary_yue": "美國總統川普表示，唔會簽署一項對 AI 晶片出口設定更嚴格限制嘅法案，稱呢個法案「冇必要」 , 並認為呢個法案會對美中關係造成「嚴重損害」。",
+      "content_yue": "美國總統川普表示，唔會簽署一項對 AI 晶片出口設定更嚴格限制嘅法案，稱呢個法案「冇必要」 , 並認為呢個法案會對美中關係造成「嚴重損害」。\n\n佢又話，佢會容許呢項法例喺唔使佢簽名嘅情況下進行。\n\n川普星期日嘅宣布，標誌住佢本周初嘅立場逆轉，當時佢話會簽署國會喺12月通過嘅法例。\n\n《出口管制現代化法案》係國會一致通過，議員話呢個法案有助保護國家安全同美國科技部門。",
+      "key_points_yue": [
+        "美國總統川普表示，唔會簽署一項對 AI 晶片出口設定更嚴格限制嘅法案，稱呢個法案「冇必要」 , 並認為呢個法案會對美中關係造成「嚴重損害」。",
+        "佢又話，佢會容許呢項法例喺唔使佢簽名嘅情況下進行。",
+        "川普星期日嘅宣布，標誌住佢本周初嘅立場逆轉，當時佢話會簽署國會喺12月通過嘅法例。"
+      ],
+      "translation_engine": "google-yue"
     },
     {
       "id": "60835ab1d78065",
       "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news019.html",
       "title_orig": "「SIerは衰退する」「富士通でCopilot利用率9割超え」――AIが変えるエンジニア・IT担当者の仕事とキャリア",
       "summary_orig": "2026年に公開された記事の中から、「AI」分野で特に注目された10本をランキング形式で紹介します。何が読者の関心を引いたのでしょうか。",
+      "content_orig": "2026年に公開された記事の中から、「AI」分野で特に注目された10本をランキング形式で紹介します。何が読者の関心を引いたのでしょうか。\n\n＠ITでは、アプリケーション開発やAI、セキュリティ、クラウド、ネットワーク、サーバ＆ストレージなど、ITに関わるさまざまなテーマの記事を日々取り上げています。こうした中で、どのような動向や技術が関心を集めたのでしょうか。\n\n本稿では2026年に公開された記事の中から、「AI」分野で特に注目を集めた10本を、記事へのアクセスや反響を基にランキング形式で紹介します。\n\nGoogleは、実験的AIブラウザ「Disco」と「Gemini 3」でタスク支援Webアプリを自動生成する「GenTabs」機能を発表した。",
+      "detail_fetched": true,
       "source": "ITmedia AI+",
       "source_lang": "JA",
       "category": "AI 模型",
       "published_at": "2026-12-28T07:00:00+08:00",
       "is_demo": false,
-      "title_yue": "「 SI 人正衰落」、「富士通嘅副駕駛使用率超過90 % 」 — — 人工智能正改變緊工程師同 IT 專業人士嘅工作同職業。",
-      "summary_yue": "呢個排名呈現咗2026年出版嘅10篇「人工智能」領域最值得留意嘅文章。呢啲文章有咩方面吸引咗讀者嘅注意力？",
+      "title_yue": "「 SIer 正衰落」「富士通副機師使用率超過90 % 」 - AI 將會改變工程師同 IT 人員嘅工作同職業",
+      "summary_yue": "喺2026年出版嘅文章當中，我哋會以排名格式介紹10篇喺「人工智能」領域特別受到關注嘅文章。有咩引起讀者注意？",
+      "content_yue": "喺2026年出版嘅文章當中，我哋會以排名格式介紹10篇喺「人工智能」領域特別受到關注嘅文章。有咩引起讀者注意？\n\n@IT 每日都會介紹唔同嘅 IT 相關主題嘅文章，包括應用程式開發、人工智能、安全、雲端、網絡、伺服器同儲存。喺呢啲情況下，有咩趨勢同技術引起咗你嘅注意？\n\n喺呢篇文章入面，我哋會介紹10篇喺2026年出版嘅文章，佢哋喺「人工智能」領域特別引起關注，並以文章存取同回應為基礎嘅排名格式。\n\nGoogle 宣布咗「 GenTabs 」功能，可以用佢嘅實驗性 AI 瀏覽器「 Disco 」同「 Gemini 3 」自動生成任務支援網絡應用程式。",
       "key_points_yue": [
-        "呢個排名呈現咗2026年出版嘅10篇「人工智能」領域最值得留意嘅文章。",
-        "呢啲文章有咩方面吸引咗讀者嘅注意力？"
+        "喺2026年出版嘅文章當中，我哋會以排名格式介紹10篇喺「人工智能」領域特別受到關注嘅文章。",
+        "@IT 每日都會介紹唔同嘅 IT 相關主題嘅文章，包括應用程式開發、人工智能、安全、雲端、網絡、伺服器同儲存。",
+        "喺呢啲情況下，有咩趨勢同技術引起咗你嘅注意？"
       ],
-      "translation_engine": "mymemory-yue",
-      "content_yue": "呢個排名呈現咗2026年出版嘅10篇「人工智能」領域最值得留意嘅文章。呢啲文章有咩方面吸引咗讀者嘅注意力？"
+      "translation_engine": "google-yue"
     },
     {
       "id": "f4a5ec3b6108e5",
       "url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news105.html",
       "title_orig": "日立はなぜSakana AIと組んだのか？ フィジカルAIの「停止リスク」に備えるセキュリティ戦略",
       "summary_orig": "工場や鉄道の設備をAIが動かすようになると、サイバー攻撃の被害は情報漏えいにとどまらず、設備の停止に及ぶ。日立製作所は重要インフラをどう守ろうとしているのか。Sakana AIとの提携の狙いと併せて紹介する。",
+      "content_orig": "工場や鉄道の設備をAIが動かすようになると、サイバー攻撃の被害は情報漏えいにとどまらず、設備の停止に及ぶ。日立製作所は重要インフラをどう守ろうとしているのか。Sakana AIとの提携の狙いと併せて紹介する。\n\n「新しい技術を生み出すことと、これを社会の中で安全に使い続けられるということは全く違います」\n\n公共システムのエンジニアとして長く働いた日立製作所（以下、日立）の細矢良智氏（執行役常務、AI＆ソフトウェアサービスビジネスユニットCEO）は、自身の経験からこう語った。AIが設備を自律的に動かすようになると、サイバー攻撃の被害は情報漏えいだけでは済まず、設備や社会インフラの停止に及ぶ。AIの活用だけでなく、守りの強化も必要なのはこのためだと細矢氏は話す。\n\n変圧器などの電力設備や鉄道車両を手掛ける日立は2026年12月11日、報道関係者向けの説明会「AI & Security Strategy Update Session」を会場とオンラインで開いた。現場の自律化を促すフィジカルAIを成長を切り開く「剣」、サイバーセキュリティを社会インフラを守る「盾」と呼び、両輪で強化する方針を示した。同日にはAIスタートアップのSakana AIとの提携も発表した。",
+      "detail_fetched": true,
       "source": "ITmedia AI+",
       "source_lang": "JA",
       "category": "AI 模型",
       "published_at": "2026-12-28T07:00:00+08:00",
       "is_demo": false,
-      "title_yue": "點解日立會同坂名 AI 合作？一個為實體 AI 嘅「停機風險」做好準備嘅安全策略。",
-      "summary_yue": "隨住人工智能開始運作工廠同鐵路設備，網絡攻擊嘅損害將會超出數據漏洞，包括設備停機。日立計劃點樣保護佢嘅重要基礎設施？呢篇文章會解釋呢個問題，同埋佢同 Sakana AI 嘅合作目標。",
+      "title_yue": "點解日立會同坂名 AI 合作？安全策略，為實體 AI 「停機風險」做好準備",
+      "summary_yue": "當 AI 嚟到運作工廠同鐵路設備嗰陣，網絡攻擊嘅損害唔單止係資訊洩漏，仲會令到設備停止運作。日立係點樣嘗試保護佢嘅重要基礎設施？我哋亦會介紹同 Sakana AI 嘅合作目標。",
+      "content_yue": "當 AI 嚟到運作工廠同鐵路設備嗰陣，網絡攻擊嘅損害唔單止係資訊洩漏，仲會令到設備停止運作。日立係點樣嘗試保護佢嘅重要基礎設施？我哋亦會介紹同 Sakana AI 嘅合作目標。\n\n「創造新科技同能夠繼續喺社會上安全噉使用佢係兩樣完全唔同嘅嘢。」\n\n做過多年公共系統工程師嘅日立有限公司（以下簡稱日立）嘅細谷吉智（行政執行官，人工智能同軟件服務業務部行政總裁），佢講嘅係佢自己嘅經歷。隨住人工智能開始自主操作設備，網絡攻擊嘅損害將會超越資訊洩漏，到可以關閉設備同社會基礎設施嘅地步。細谷話，呢個就係點解唔單止要利用 AI ，仲要加強防禦。\n\n喺2026年12月11日，處理變壓器同車輛等動力設備嘅日立喺會場同網上都為新聞界舉行咗一個叫做「人工智能同安全策略更新會議」嘅簡報會。佢將促進現場自主嘅實體 AI 稱為開啟增長嘅「劍」，而網絡安全則稱為保護社會基礎設施嘅「盾牌」，表明有一個政策去加強兩者。同日，佢亦宣布同 AI 初創公司 Sakana AI 建立合作關係。",
       "key_points_yue": [
-        "隨住人工智能開始運作工廠同鐵路設備，網絡攻擊嘅損害將會超出數據漏洞，包括設備停機。",
-        "呢篇文章會解釋呢個問題，同埋佢同 Sakana AI 嘅合作目標。"
+        "當 AI 嚟到運作工廠同鐵路設備嗰陣，網絡攻擊嘅損害唔單止係資訊洩漏，仲會令到設備停止運作。",
+        "日立係點樣嘗試保護佢嘅重要基礎設施？",
+        "我哋亦會介紹同 Sakana AI 嘅合作目標。"
       ],
-      "translation_engine": "mymemory-yue",
-      "content_yue": "隨住人工智能開始運作工廠同鐵路設備，網絡攻擊嘅損害將會超出數據漏洞，包括設備停機。日立計劃點樣保護佢嘅重要基礎設施？呢篇文章會解釋呢個問題，同埋佢同 Sakana AI 嘅合作目標。"
+      "translation_engine": "google-yue"
     },
     {
       "id": "84f86292c71d6b",
