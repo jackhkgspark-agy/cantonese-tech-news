@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-29T18:46:14.500258+08:00",
-  "translation_engine": "google-yue",
+  "updated_at": "2026-12-30T08:40:02.022905+08:00",
+  "translation_engine": "mymemory-yue",
   "archive_after_days": 30,
-  "total_active": 229,
+  "total_active": 272,
   "available_months": [
     {
       "month": "2026-11",
@@ -12,6 +12,888 @@
     }
   ],
   "articles": [
+    {
+      "id": "6786eb116754e9",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "title_orig": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "summary_orig": "The New York Times reported Tuesday on private remarks that Wang, Meta’s 29-year-old chief AI officer, made to startup founders this past summer at an event hosted by the investment firm Greenoaks, and they differ pretty dramatically from what his employer has been saying.",
+      "content_orig": "The New York Times reported Tuesday on private remarks that Wang, Meta’s 29-year-old chief AI officer, made to startup founders this past summer at an event hosted by the investment firm Greenoaks, and they differ pretty dramatically from what his employer has been saying.\n\nWhile Mark Zuckerberg has publicly argued that AI should empower workers rather than replace them, Wang told his audience that AI will be better than people at building businesses, and that tech giants like Meta could hollow out the economy. In a prediction that may be even harder for Americans to believe, given how rarely Washington agrees on anything, he said governments would redistribute the enormous wealth AI c…\n\nWang later apologized on X for his language, which included referring to humans as “stupid” and “retards.” Wrote Wang, “It was totally dumb and wrong and that’s on me.” But he said the Times used excerpts that were “clearly taken out of context,” and that while he takes AI’s risks seriously, he firmly believes they can be mitigated.\n\nHe has backup from his interviewer, Greenoaks founder Neil Mehta. “I deliberately challenged him to be provocative and explore uncomfortable scenarios about the future of AI,” Mehta said through the X account of his communications team, adding that the goal of the talk was to get founders thinking critically about AI’s implications for work and society.",
+      "detail_fetched": true,
+      "source": "TechCrunch AI",
+      "source_lang": "EN",
+      "category": "AI 模型",
+      "published_at": "2026-12-30T08:02:26+08:00",
+      "is_demo": false,
+      "title_yue": "Meta 一直賣緊一個關於 AI 嘅晴朗故事，但係私下，佢嘅首席 AI 官畫出咗一幅唔同嘅圖像",
+      "summary_yue": "《紐約時報》周二就私人言論報導，美達29歲嘅首席人工智能官王喺上年夏天喺投資公司 Greenoaks 主辦嘅一個活動上向初創公司創辦人發表過言論，而呢啲言論同佢嘅僱主一直講嘅嘢有好大分別。",
+      "content_yue": "《紐約時報》周二就私人言論報導，美達29歲嘅首席人工智能官王喺上年夏天喺投資公司 Greenoaks 主辦嘅一個活動上向初創公司創辦人發表過言論，而呢啲言論同佢嘅僱主一直講嘅嘢有好大分別。\n\n雖然馬克 · 扎克伯格公開認為人工智能應該令工人有權力，而唔係取代佢哋，但王同佢嘅觀眾講，人工智能會比人喺建立商業方面更好，而好似 Meta 呢類科技巨頭可能會將經濟掏空。 喺一個對美國人嚟講可能更加難以相信嘅預測入面，鑑於華盛頓好少會同意任何嘢，佢話政府會重新分配人工智能 c...\n\n王王後來因為佢嘅語言而喺 X 上道歉，當中包括將人類稱為「愚蠢」同「弱智」。王寫道：「呢個係完全愚蠢同錯誤，而呢個係我嘅責任。」但佢話《泰晤士報》用咗啲「明顯係冇背景」嘅摘錄，雖然佢認真對待人工智能嘅風險，但佢堅信可以緩解風險。\n\n佢有佢嘅訪問者，綠橡樹創辦人尼爾 · 梅塔嘅後備。 「我刻意挑戰佢挑釁，同埋探索有關人工智能未來嘅唔舒服情況。」梅塔透過佢嘅傳播團隊嘅 X 帳戶講，並補充話呢個講座嘅目標係令創辦人批判性噉思考人工智能對工作同社會嘅影響。",
+      "key_points_yue": [
+        "《紐約時報》周二就私人言論報導，美達29歲嘅首席人工智能官王喺上年夏天喺投資公司 Greenoaks 主辦嘅一個活動上向初創公司創辦人發表過言論，而呢啲言論同佢嘅僱主一直講嘅嘢有好大分別。",
+        "雖然馬克 · 扎克伯格公開認為人工智能應該令工人有權力，而唔係取代佢哋，但王同佢嘅觀眾講，人工智能會比人喺建立商業方面更好，而好似 Meta 呢類科技巨頭可能會將經濟掏空。",
+        "喺一個對美國人嚟講可能更加難以相信嘅預測入面，鑑於華盛頓好少會同意任何嘢，佢話政府會重新分配人工智能 c..."
+      ],
+      "translation_engine": "mymemory-yue"
+    },
+    {
+      "id": "202c0eedb5a891",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004478/",
+      "title_orig": "米Google、「Gemini 4」の2モデルでコード流出 クラウドテスト環境への不正侵入で",
+      "summary_orig": "米Googleは、AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」に関するコードが外部に流出したことを公表した。独立したクラウドテスト環境への不正侵入が原因だという。",
+      "content_orig": "米Googleは、AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」に関するコードが外部に流出したことを公表した。独立したクラウドテスト環境への不正侵入が原因だという。\n\n米Googleは2026年12月29日、同社のAIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」に関するコードが外部に流出したと公表した。攻撃者はGeminiモデルをホストする独立したクラウドテスト環境に不正侵入し、2つのAIモデルの各バージョンに関するコードのコピーを取得したという。同社は攻撃者のアクセスを遮断し、法執行機関と連携して調査を進めている。\n\nGoogleの公式発表によると、不正侵入は2026年12月24日および25日に発生した。攻撃者は、従業員の認証情報に関連する脆弱（ぜいじゃく）性を悪用してテスト環境にアクセスし、これらのAIモデルのコードを取得したとしている。\n\nGoogleは、セキュリティチームが事案に対応し、攻撃者によるアクセスを遮断したと説明している。現在も調査を継続しており、攻撃者の特定などに向けて法執行機関と連携している。",
+      "detail_fetched": true,
+      "source": "ITmedia AI+",
+      "source_lang": "JA",
+      "category": "AI 模型",
+      "published_at": "2026-12-30T08:00:20+08:00",
+      "is_demo": false,
+      "title_yue": "由於未經授權入侵雲端測試環境，美國 Google 嘅兩部 Gemini 4機型嘅代碼被洩露",
+      "summary_yue": "Google 宣布旗下 AI 型號「雙子座 4 氫」同「雙子座 4 碳」嘅代碼已經流出。據講原因係未經授權入侵獨立嘅雲端測試環境。",
+      "content_yue": "Google 宣布旗下 AI 型號「雙子座 4 氫」同「雙子座 4 碳」嘅代碼已經流出。據講原因係未經授權入侵獨立嘅雲端測試環境。\n\n2026 年 12 月 29 日， Google 宣佈旗下 AI 型號「雙子座 4 氫」同「雙子座 4 碳」嘅代碼被洩露。攻擊者入侵咗托管雙子座模型嘅獨立雲端測試環境，並取得咗兩個 AI 模型嘅每個版本嘅代碼副本。呢間公司已經封鎖咗襲擊者嘅存取權，同埋正同執法機構合作調查。\n\n根據 Google 嘅官方公告，呢次違規發生喺2026年12月24號同25號。據稱攻擊者利用咗同員工憑證有關嘅漏洞，嚟存取測試環境同埋攞到呢啲 AI 模型嘅代碼。\n\nGoogle 話佢嘅安全團隊對呢件事作出咗回應，並封鎖咗攻擊者嘅存取權。調查仍然持續，我哋正同執法機構合作，嚟識別襲擊者。",
+      "key_points_yue": [
+        "Google 宣布旗下 AI 型號「雙子座 4 氫」同「雙子座 4 碳」嘅代碼已經流出。",
+        "據講原因係未經授權入侵獨立嘅雲端測試環境。",
+        "2026 年 12 月 29 日， Google 宣佈旗下 AI 型號「雙子座 4 氫」同「雙子座 4 碳」嘅代碼被洩露。"
+      ],
+      "translation_engine": "google-yue"
+    },
+    {
+      "id": "68a7d83578f352",
+      "url": "https://news.hada.io/topic?id=39968&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title_orig": "TailRemote - 별도 앱 설치 없이 브라우저로 접속하는 0.5MB 원격 데스크톱",
+      "summary_orig": "원격으로 제어할 컴퓨터에만 설치하면 휴대폰, 태블릿, 다른 PC에서 별도 앱 없이 브라우저로 접속 해 화면을 보고 조작할 수 있는 오픈소스 원격 데스크톱 Tailscale이나 기존 VPN, LAN에서 링크를 열거나 QR 코드를 스캔하면 연결되며, 별도 서비스 가입이나 전용 중계 서버 없이 WebRTC로 화면과 소리를 직접 전송 Google의 libwebrtc 대신 C로 자체 구현한 WebRTC 엔진 TailRTC 를 사용하고, Electron이나 Qt, FFmpeg 없이 각 운영체제의 네이티브 API를 직접 활용 HEVC/H.264 하드웨어 인코딩으로 지원 환경에서 최대 120fps 및 HDR10 …",
+      "content_orig": "원격으로 제어할 컴퓨터에만 설치하면 휴대폰, 태블릿, 다른 PC에서 별도 앱 없이 브라우저로 접속 해 화면을 보고 조작할 수 있는 오픈소스 원격 데스크톱 Tailscale이나 기존 VPN, LAN에서 링크를 열거나 QR 코드를 스캔하면 연결되며, 별도 서비스 가입이나 전용 중계 서버 없이 WebRTC로 화면과 소리를 직접 전송 Google의 libwebrtc 대신 C로 자체 구현한 WebRTC 엔진 TailRTC 를 사용하고, Electron이나 Qt, FFmpeg 없이 각 운영체제의 네이티브 API를 직접 활용 HEVC/H.264 하드웨어 인코딩으로 지원 환경에서 최대 120fps 및 HDR10 …",
+      "detail_fetched": true,
+      "source": "GeekNews Korea",
+      "source_lang": "KO",
+      "category": "開發工具",
+      "published_at": "2026-12-30T08:00:03+08:00",
+      "is_demo": false,
+      "title_yue": "TailRemote - 0.5MB 嘅遠端桌面，可以透過瀏覽器存取，而唔使安裝獨立嘅應用程式",
+      "summary_yue": "當只係安裝喺要遙控嘅電腦上面，一個開放源碼嘅遠端桌面，可以畀你透過瀏覽器存取螢幕，而唔需要同手機、平板電腦或者其他電腦分開嘅應用程式，就可以睇到同操縱螢幕。打開連結或者掃描 Tailscale 、現有 VPN 或者 LAN 上面嘅二維碼就可以連線。畫面同聲音係直接透過 WebRTC 傳送，而唔需要單獨嘅服務訂閱或者專用嘅中繼伺服器。使用 TailRTC ，一個用 C 而唔係 Google 嘅 libwebrtc 實現嘅 WebRTC 引擎，而且可以喺每個操作系統上面運作，而唔需要電子、 Qt 或者 FFmpeg 。喺支援嘅環境入面，直接利用原生 API 嘅 HEVC/H.264硬件編碼，最高可達120fps 同 HDR10⋯",
+      "content_yue": "當只係安裝喺要遙控嘅電腦上面，一個開放源碼嘅遠端桌面，可以畀你透過瀏覽器存取螢幕，而唔需要同手機、平板電腦或者其他電腦分開嘅應用程式，就可以睇到同操縱螢幕。打開連結或者掃描 Tailscale 、現有 VPN 或者 LAN 上面嘅二維碼就可以連線。畫面同聲音係直接透過 WebRTC 傳送，而唔需要單獨嘅服務訂閱或者專用嘅中繼伺服器。使用 TailRTC ，一個用 C 而唔係 Google 嘅 libwebrtc 實現嘅 WebRTC 引擎，而且可以喺每個操作系統上面運作，而唔需要電子、 Qt 或者 FFmpeg 。喺支援嘅環境入面，直接利用原生 API 嘅 HEVC/H.264硬件編碼，最高可達120fps 同 HDR10⋯",
+      "key_points_yue": [
+        "當只係安裝喺要遙控嘅電腦上面，一個開放源碼嘅遠端桌面，可以畀你透過瀏覽器存取螢幕，而唔需要同手機、平板電腦或者其他電腦分開嘅應用程式，就可以睇到同操縱螢幕。",
+        "打開連結或者掃描 Tailscale 、現有 VPN 或者 LAN 上面嘅二維碼就可以連線。",
+        "畫面同聲音係直接透過 WebRTC 傳送，而唔需要單獨嘅服務訂閱或者專用嘅中繼伺服器。"
+      ],
+      "translation_engine": "google-yue"
+    },
+    {
+      "id": "2f897cba477ae1",
+      "url": "https://news.hada.io/topic?id=39967&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title_orig": "작고 별나고 손이 많이 가는 언어 모델을 처음부터 만들기",
+      "summary_orig": "40C3에서 직접 만든 데이터로 초소형 챗봇을 처음부터 훈련하는 프레임워크 를 소개함 사람마다 쓰는 말에는 각자의 문화와 지식, 신념이 담기며, 이런 다양성이 언어의 변화와 새로운 개념의 탄생을 이끔 기업의 대규모 언어 모델(LLM)은 수많은 사람의 데이터를 모아 인간의 언어 행동을 하나의 거대한 모델로 모사함 대안은 사람처럼 저마다 개성이 있고 불완전하며 다른 이의 도움이 필요한 챗봇 을 함께 만드는 것 작은 챗봇과 대화하면서 기업이 만든 LLM의 작동 원리를 이해하고, 그 과정에 직접 개입해 실험할 수 있음 사람처럼 한 …",
+      "content_orig": "40C3에서 직접 만든 데이터로 초소형 챗봇을 처음부터 훈련하는 프레임워크 를 소개함 사람마다 쓰는 말에는 각자의 문화와 지식, 신념이 담기며, 이런 다양성이 언어의 변화와 새로운 개념의 탄생을 이끔 기업의 대규모 언어 모델(LLM)은 수많은 사람의 데이터를 모아 인간의 언어 행동을 하나의 거대한 모델로 모사함 대안은 사람처럼 저마다 개성이 있고 불완전하며 다른 이의 도움이 필요한 챗봇 을 함께 만드는 것 작은 챗봇과 대화하면서 기업이 만든 LLM의 작동 원리를 이해하고, 그 과정에 직접 개입해 실험할 수 있음 사람처럼 한 …",
+      "detail_fetched": false,
+      "source": "GeekNews Korea",
+      "source_lang": "KO",
+      "category": "開發工具",
+      "published_at": "2026-12-30T07:31:29+08:00",
+      "is_demo": false,
+      "title_yue": "由零開始建立一個小型、古怪、勞動密集嘅語言模型",
+      "summary_yue": "40C3引入咗一個框架，用直接創建嘅數據由零開始訓練超小型聊天機械人。每個人嘅說話都包含佢哋自己嘅文化、知識同信仰，而呢種多樣性會導致語言嘅變化同新概念嘅誕生。呢間公司嘅大型語言模型（ LLM ）會收集好多人嘅數據，然後將人類嘅語言行為複製成一個巨大嘅模型。另一個方法係創造一啲獨特而唔完美嘅聊天機械人，就好似人噉，而且需要其他人嘅幫助。透過對話，你可以了解公司創建嘅 LLM 嘅運作原則，並直接干預過程同實驗。就好似人噉 ...",
+      "content_yue": "40C3引入咗一個框架，用直接創建嘅數據由零開始訓練超小型聊天機械人。每個人嘅說話都包含佢哋自己嘅文化、知識同信仰，而呢種多樣性會導致語言嘅變化同新概念嘅誕生。呢間公司嘅大型語言模型（ LLM ）會收集好多人嘅數據，然後將人類嘅語言行為複製成一個巨大嘅模型。另一個方法係創造一啲獨特而唔完美嘅聊天機械人，就好似人噉，而且需要其他人嘅幫助。透過對話，你可以了解公司創建嘅 LLM 嘅運作原則，並直接干預過程同實驗。就好似人噉 ...",
+      "key_points_yue": [
+        "40C3引入咗一個框架，用直接創建嘅數據由零開始訓練超小型聊天機械人。",
+        "每個人嘅說話都包含佢哋自己嘅文化、知識同信仰，而呢種多樣性會導致語言嘅變化同新概念嘅誕生。",
+        "呢間公司嘅大型語言模型（ LLM ）會收集好多人嘅數據，然後將人類嘅語言行為複製成一個巨大嘅模型。"
+      ],
+      "translation_engine": "google-yue"
+    },
+    {
+      "id": "3c6e7422ebc62e",
+      "url": "https://news.hada.io/topic?id=39966&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title_orig": "Show GN: 500hPa - 기상학과 출신이 만든 쉬운 대기과학 날씨 웹앱",
+      "summary_orig": "발행 2026-12-30 · 작성 hama001 출처 https://news.hada.io/topic?id=39966",
+      "content_orig": "발행 2026-12-30 · 작성 hama001 출처 https://news.hada.io/topic?id=39966\n\n기상학과(지구환경과학부 대기과학전공)를 나왔지만, 사실 졸업 후 꽤 오랜 기간 기상과는 전혀 상관없는 일을 하고 있습니다. 안드로이드 초창기부터 거의 16년째 쓰고 있는 날씨 앱이 있는데, 내가 쓰기에 조금 더 나은 앱을 만들어보자고 손댔다가 여기까지 오게 됐습니다.\n\n일상에서 날씨를 볼 때 결국 궁금한 건 어제보다 얼마나 춥고 더운지, 비나 눈이 오는지 정도입니다. 그래서 홈 화면은 어제 대비 기온 비교 그래프, 비·눈 판별, 0도 기준선이 표시된 주간예보, 에어코리아 미세먼지로 단순하게 잡았습니다.\n\n반대로 예보가 헷갈리거나 궁금할 때는 PRO 탭에서 기상청(KMA)·유럽(ECMWF)·미국(GFS) 공개 예보와 인근 AWS 1분 실황 편차를 같이 비교하고, 500hPa·이슬점·습구온도·고층 단열선도(Skew-T)·분석일기도를 쉬운 말과 용어집으로 풀어두었습니다. 기상청 HSR 레이더(3시간 실황·6시간 강수 예상도)와 천리안 2A 위성도 함께 볼 수 있습니다. 간편하게 날씨를 확인하면서도 대기과학 용어를 조금씩 자연스럽게 알 수 있으면 좋겠다는 생각으로 구성했습니다.",
+      "detail_fetched": true,
+      "source": "GeekNews Korea",
+      "source_lang": "KO",
+      "category": "開發工具",
+      "published_at": "2026-12-30T07:30:42+08:00",
+      "is_demo": false,
+      "title_yue": "顯示 GN:500hPa - 由氣象學畢業生創建嘅簡單大氣科學天氣網絡應用程式",
+      "summary_yue": "發佈時間：2026-12-30 · 撰文： hama001 來源 https : / / 新聞 . hada . io/ 主題？ id = 39966",
+      "content_yue": "發佈時間：2026-12-30 · 撰文： hama001 來源 https : / / 新聞 . hada . io/ 主題？ id = 39966\n\n我係氣象學系畢業（地球同環境科學系大氣科學專業），但其實畢業之後有相當一段時間，我都係做緊同氣象學冇乜關係嘅工作。我有個天氣應用程式，自從 Android 嘅早期開始，我已經用咗差唔多16年，我開始修改佢，令佢對我嚟講好少少，最後喺呢度。\n\n當我哋喺日常生活中睇天氣嗰陣，我哋最終會諗嘅係，比起尋日凍咗幾多或者熱咗幾多，同埋會唔會落雨定落雪。所以，主畫面保持簡單，有溫度比較圖同尋日相比，雨/雪歧視，每週預報，基線係 0 度，同埋韓國航空嘅細塵。\n\n另一方面，當你對預報感到困惑或者好奇嘅時候，喺 PRO 標籤入面，你可以將韓國氣象局（ KMA ）、歐洲（ ECMWF ）同美國（ GFS ）嘅公開預報同附近 AWS 嘅1分鐘實時偏差比較，同埋500hPa、露點、濕燈泡溫度、高層絕緣圖同分析。仲可以睇埋韓國氣象廳嘅高鐵雷達（3小時直播，6小時降水預報）同 Cheollian 2A 衛星。佢嘅設計諗法係可以輕鬆噉睇天氣同埋自然噉學大氣科學術語，噉樣會好正。",
+      "key_points_yue": [
+        "發佈時間：2026-12-30 · 撰文： hama001 來源 https : / / 新聞 . hada . io/ 主題？",
+        "我係氣象學系畢業（地球同環境科學系大氣科學專業），但其實畢業之後有相當一段時間，我都係做緊同氣象學冇乜關係嘅工作。",
+        "我有個天氣應用程式，自從 Android 嘅早期開始，我已經用咗差唔多16年，我開始修改佢，令佢對我嚟講好少少，最後喺呢度。"
+      ],
+      "translation_engine": "google-yue"
+    },
+    {
+      "id": "86f0d9a90acb30",
+      "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+      "title_orig": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+      "summary_orig": "Energy analysts weren’t too worried about Cuba threatening tankers off the Gulf Coast until the Trump administration struck Havana.",
+      "content_orig": "Energy analysts weren’t too worried about Cuba threatening tankers off the Gulf Coast until the Trump administration struck Havana.\n\nThe Trump administration’s attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world’s biggest exporter of liquefied natural gas (LNG) used for electricity and heating, and nearly all of it leaves from the Gulf Coast and passes near Cuba.\n\nThe White House has tried to frame its strikes on Cuba as necessary for “securing the Western Hemisphere” — including the Straits of Florida and Yucatán Channel through which 94 percent of LNG pass, according to a map it posted on X Monday.\n\nBut the safety of those shipping routes didn’t become a tangible concern until the Trump administration destroyed facilities at a naval shipyard in Havana Monday, energy analysts say. It could be “another potential case of the Trump administration using an overwrought risk as justification for military action that ultimately triggers that risk into reality,” oil analyst Rory Johnston tells Politico .",
+      "detail_fetched": true,
+      "source": "The Verge",
+      "source_lang": "EN",
+      "category": "商業動態",
+      "published_at": "2026-12-30T07:24:45+08:00",
+      "is_demo": false,
+      "title_yue": "特朗普對古巴嘅襲擊令到重要嘅能源航線面臨風險",
+      "summary_yue": "喺特朗普政府襲擊哈瓦那之前，能源分析師並冇太擔心古巴威脅海灣沿岸嘅油輪。",
+      "content_yue": "喺特朗普政府襲擊哈瓦那之前，能源分析師並冇太擔心古巴威脅海灣沿岸嘅油輪。\n\n特朗普政府今個星期對古巴軍事設施嘅襲擊突然令到主要石油同天然氣航線嘅安全受到質疑。美國係全球最大嘅用嚟供電同供暖嘅液化天然氣（ LNG ）出口國，幾乎全部都係由海灣海岸出發，經過古巴附近。\n\n根據佢喺星期一發佈嘅地圖，白宮試圖將佢對古巴嘅襲擊定義為「保護西半球」所必需嘅 —— 包括94 % 嘅液化天然氣經過嘅佛羅里達海峽同尤卡坦海峽。\n\n但係能源分析師話，直到特朗普政府星期一摧毀咗哈瓦那一個海軍造船廠嘅設施，嗰啲航線嘅安全先至成為一個實質嘅關注點。石油分析師羅里 · 約翰斯頓同《政治》講，呢個可能係「特朗普政府用過度嘅風險作為軍事行動嘅理由，最終將呢個風險變成現實嘅另一個潛在案例」。",
+      "key_points_yue": [
+        "喺特朗普政府襲擊哈瓦那之前，能源分析師並冇太擔心古巴威脅海灣沿岸嘅油輪。",
+        "特朗普政府今個星期對古巴軍事設施嘅襲擊突然令到主要石油同天然氣航線嘅安全受到質疑。",
+        "美國係全球最大嘅用嚟供電同供暖嘅液化天然氣（ LNG ）出口國，幾乎全部都係由海灣海岸出發，經過古巴附近。"
+      ],
+      "translation_engine": "mymemory-yue"
+    },
+    {
+      "id": "2db4cf3b9fa8c8",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "title_orig": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "summary_orig": "Here at TechCrunch, we’re obsessed with the business of tech and with finding the original and interesting stories that give readers insight into this world. That means writing about founders and startups, as well as former upstarts that have turned into giants (ahem, Meta). Original reporting takes all kinds of forms —narrative features,",
+      "content_orig": "Here at TechCrunch, we’re obsessed with the business of tech and with finding the original and interesting stories that give readers insight into this world. That means writing about founders and startups, as well as former upstarts that have turned into giants (ahem, Meta). Original reporting takes all kinds of forms —narrative features, stories that reveal an emerging trend, or articles that introduce readers to u…\n\nAnd then there are scoops and investigations, the kind of reporting that involves a bit more digging into documents, filing public records requests, and verifying information from sources who are fearful of sharing their names publicly.\n\nBelow is a list of some of our favorites, spanning cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech. Yes, we’re good at sniffing out venture deals, but that’s hardly all we do. Consider this an amuse-bouche.\n\nOur reporters and editors broke plenty of other scoops this year, big and small, and we can’t wait to do it again in 2027. See you next year!",
+      "detail_fetched": true,
+      "source": "TechCrunch AI",
+      "source_lang": "EN",
+      "category": "AI 模型",
+      "published_at": "2026-12-30T07:23:56+08:00",
+      "is_demo": false,
+      "title_yue": "我哋挖掘，我哋騷擾，我哋發佈：我哋2026年最鍾意嘅勺子",
+      "summary_yue": "喺 TechCrunch ，我哋對科技嘅業務好著迷，同埋搵啲原創同有趣嘅故事，令讀者深入了解呢個世界。咁即係要寫創辦人同初創公司，同埋以前變成巨頭嘅新貴（咳咳， Meta ）。 原創報導有各種形式 — 傳說特色、揭示新興趨勢嘅故事，或者向讀者介紹你嘅文章 ...",
+      "content_yue": "喺 TechCrunch ，我哋對科技嘅業務好著迷，同埋搵啲原創同有趣嘅故事，令讀者深入了解呢個世界。咁即係要寫創辦人同初創公司，同埋以前變成巨頭嘅新貴（咳咳， Meta ）。 原創報導有各種形式 — 傳說特色、揭示新興趨勢嘅故事，或者向讀者介紹你嘅文章 ...\n\n然後就係勺子同調查，呢種報導涉及多啲挖掘文件、提出公開記錄要求，同埋驗證嚟自怕公開分享自己個名嘅來源嘅資料。\n\n以下係我哋最鍾意嘅一啲，包括網絡安全同國防、人工智能、電動車同自動駕駛汽車、風險投資同氣候科技。係呀，我哋好叻嗅出創投交易，但係我哋做嘅嘢差唔多係咁。當呢個係一個開胃菜。\n\n我哋嘅記者同編輯今年破咗好多其他大大小小嘅報導，我哋都好期待2027年再做一次。下年見！",
+      "key_points_yue": [
+        "喺 TechCrunch ，我哋對科技嘅業務好著迷，同埋搵啲原創同有趣嘅故事，令讀者深入了解呢個世界。",
+        "咁即係要寫創辦人同初創公司，同埋以前變成巨頭嘅新貴（咳咳， Meta ）。",
+        "原創報導有各種形式 — 傳說特色、揭示新興趨勢嘅故事，或者向讀者介紹你嘅文章 ..."
+      ],
+      "translation_engine": "mymemory-yue"
+    },
+    {
+      "id": "db0327b36d2f25",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/30/news017.html",
+      "title_orig": "半導体でかせぐ企業たち ソフトバンクG、富士通、東京エレ、TOTO──キーマンが語る、AI特需の“裏側“【2026年ヒット記事】",
+      "summary_orig": "かつてないAIブームの中、半導体業界は激動の時代を迎えている。AI需要を商機と捉えて業績を伸ばす企業がある一方で、半導体材料からチップまでサプライチェーン全体に供給不安が広がっている。データセンター投資に対する減速の懸念も、半導体業界にとっては逆風になりかねない。",
+      "content_orig": "かつてないAIブームの中、半導体業界は激動の時代を迎えている。AI需要を商機と捉えて業績を伸ばす企業がある一方で、半導体材料からチップまでサプライチェーン全体に供給不安が広がっている。データセンター投資に対する減速の懸念も、半導体業界にとっては逆風になりかねない。\n\n半導体業界はこれからどこへ向かい、関連企業はビジネスの軸をどこに定めるのか。半導体製造装置大手の東京エレクトロン、半導体材料を手掛ける富士フイルムやTOTO、三井化学によるJSR買収――半導体関連企業を取材した記事のうち、特に読まれた記事をまとめてお届けする。\n\nAI需要による半導体不足が叫ばれている。その裏側で何が起こっているのか。東京エレクトロン デバイスの幹部が語った要点をまとめた。\n\n半導体開発の競争が加速している。半導体材料で世界トップ級の市場シェアを誇る富士フイルムのキーマンは「半導体メーカーに優劣が付いている」と、開発の現状を語る。",
+      "detail_fetched": true,
+      "source": "ITmedia AI+",
+      "source_lang": "JA",
+      "category": "AI 模型",
+      "published_at": "2026-12-30T07:00:00+08:00",
+      "is_demo": false,
+      "title_yue": "用半導體賺錢嘅公司：軟銀 G 、富士通、東京電子、 TOTO — 重點人士講 AI 特殊需求嘅「幕後」［2026年熱門文章］",
+      "summary_yue": "喺前所未有嘅人工智能熱潮中，半導體行業正進入一個動盪嘅時代。雖然有啲公司將人工智能嘅需求視為一個商機，並且提升緊佢哋嘅業務表現，但係供應嘅擔憂正蔓延到整個供應鏈，由半導體材料到芯片。對數據中心投資放緩嘅擔憂亦可能對半導體行業嚟講係一個逆風。",
+      "content_yue": "喺前所未有嘅人工智能熱潮中，半導體行業正進入一個動盪嘅時代。雖然有啲公司將人工智能嘅需求視為一個商機，並且提升緊佢哋嘅業務表現，但係供應嘅擔憂正蔓延到整個供應鏈，由半導體材料到芯片。對數據中心投資放緩嘅擔憂亦可能對半導體行業嚟講係一個逆風。\n\n由而家開始，半導體行業會向邊度發展，而相關公司會喺邊度決定佢哋嘅業務軸心？東京電子，一間大型半導體製造設備公司，富士膠片同 TOTO ，佢哋處理半導體材料，同埋三井化學收購 JSR - 我哋會為你帶嚟涵蓋半導體相關公司嘅最多人睇嘅文章。\n\n由於對人工智能嘅需求，有人呼籲半導體短缺。幕後發生緊咩事？我哋總結咗東京電子裝置高層所提出嘅主要論點。\n\n半導體開發嘅競爭正加速。擁有全球半導體材料市場份額最高嘅富士膠片公司嘅一位關鍵人士講到現時嘅發展狀況：「半導體製造商有優點同缺點。」",
+      "key_points_yue": [
+        "喺前所未有嘅人工智能熱潮中，半導體行業正進入一個動盪嘅時代。",
+        "雖然有啲公司將人工智能嘅需求視為一個商機，並且提升緊佢哋嘅業務表現，但係供應嘅擔憂正蔓延到整個供應鏈，由半導體材料到芯片。",
+        "對數據中心投資放緩嘅擔憂亦可能對半導體行業嚟講係一個逆風。"
+      ],
+      "translation_engine": "google-yue"
+    },
+    {
+      "id": "9aa176180a7b18",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/30/news007.html",
+      "title_orig": "ロボットが“空気”を読む!? 富士通が描く「空間を理解するフィジカルAI」の正体",
+      "summary_orig": "2026年に注目を集めたテーマの一つが「フィジカルAI」です。ITmedia ビジネスオンラインは、年初に大手IT企業のトップを取材し、フィジカルAIを巡る展望やビジネス戦略を聞いていました。約1年前、社長が語った見通しとは。インタビュー記事を再掲して紹介します。※記事の 初出 は1月14日、文中の記述は掲載当時のまま。",
+      "content_orig": "2026年に注目を集めたテーマの一つが「フィジカルAI」です。ITmedia ビジネスオンラインは、年初に大手IT企業のトップを取材し、フィジカルAIを巡る展望やビジネス戦略を聞いていました。約1年前、社長が語った見通しとは。インタビュー記事を再掲して紹介します。※記事の 初出 は1月14日、文中の記述は掲載当時のまま。\n\n生成AIの熱狂を経て「フィジカルAI」が話題となった2026年。年初に実施した本特集では、日立製作所、NEC、富士通の経営陣に、実社会の「現場」や「身体性」に潜む日本の勝機を聞きました。\n\nインフラ制御の日立、生体認証のNEC、そして空間認識の富士通。各社が持つフィジカルなアセットとAIを融合させ、米巨大テック企業にはまねできない「日本流」の勝ち筋をどう描いたのでしょうか。年末のいま、3人のリーダーが語った社会実装へのロードマップを振り返ります。\n\n政府は2025年12月23日の閣議で、AIの開発・利活用に関する初の「基本計画」を決定した。人工知能基本計画にはAIとロボットを組み合わせた「フィジカルAI」と呼ぶ新技術の開発に、国が本格的に取り組むことも掲げている。",
+      "detail_fetched": true,
+      "source": "ITmedia AI+",
+      "source_lang": "JA",
+      "category": "AI 模型",
+      "published_at": "2026-12-30T07:00:00+08:00",
+      "is_demo": false,
+      "title_yue": "機械人識讀「空氣」！？富士通「理解太空嘅實體 AI 」嘅真正本質",
+      "summary_yue": "2026年其中一個引起關注嘅主題係「實體人工智能」。 ITmedia Business Online 喺年初訪問咗各大 IT 公司嘅高層，問佢哋有關實體 AI 嘅前景同商業策略。總統一年前講過嘅前景係點？我會轉載同介紹訪問文章。 * 呢篇文章喺1月14號首次發佈，而文字入面嘅描述仍然保持喺發佈嗰陣嘅狀態。",
+      "content_yue": "2026年其中一個引起關注嘅主題係「實體人工智能」。 ITmedia Business Online 喺年初訪問咗各大 IT 公司嘅高層，問佢哋有關實體 AI 嘅前景同商業策略。總統一年前講過嘅前景係點？我會轉載同介紹訪問文章。 * 呢篇文章喺1月14號首次發佈，而文字入面嘅描述仍然保持喺發佈嗰陣嘅狀態。\n\n2026年，繼生成 AI 嘅熱潮之後，「實體 AI 」成為熱門話題。喺呢個喺年頭進行嘅特別節目入面，我哋問咗日立、 NEC 同富士通嘅高層，講下日本隱藏喺現實世界嘅「領域」同「實體」入面嘅成功機會。\n\n日立做基礎設施控制， NEC 做生物識別認證，富士通做空間識別。透過將每間公司嘅實體資產同 AI 融合，佢哋點樣創造出一個美國巨頭科技公司都模仿唔到嘅「日式」贏策略？而家，喺年尾，我哋回顧下三位領袖所描述嘅社會實施路線圖。\n\n喺2025年12月23號嘅內閣會議上，政府決定咗第一個開發同利用人工智能嘅「基本計劃」。人工智能基本計劃亦呼籲國家全力開發一種叫做「物理人工智能」嘅新技術，將人工智能同機械人結合埋一齊。",
+      "key_points_yue": [
+        "2026年其中一個引起關注嘅主題係「實體人工智能」。",
+        "ITmedia Business Online 喺年初訪問咗各大 IT 公司嘅高層，問佢哋有關實體 AI 嘅前景同商業策略。",
+        "* 呢篇文章喺1月14號首次發佈，而文字入面嘅描述仍然保持喺發佈嗰陣嘅狀態。"
+      ],
+      "translation_engine": "google-yue"
+    },
+    {
+      "id": "51189141e9dc48",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/30/news001.html",
+      "title_orig": "【2027年の技術トレンド10選】 半導体、防衛、宇宙……日本の勝機は？ OpenAIに出資した米投資家が解説",
+      "summary_orig": "アニス・ウッザマン ペガサス・テック・ベンチャーズ 創業者 兼 CEO スタートアップワールドカップ 創業者 兼 会長",
+      "content_orig": "アニス・ウッザマン ペガサス・テック・ベンチャーズ 創業者 兼 CEO スタートアップワールドカップ 創業者 兼 会長\n\n米シリコンバレーに本社を置くグローバルVC「ペガサス・テック・ベンチャーズ」創業者兼CEO。世界14カ国以上に展開し、40社超の一流企業と連携しながら46本以上のファンドを運用、総運用資産は3000億円超。AI、ロボティクス、宇宙テックなどの先端領域で300社以上に投資し、SpaceX、OpenAI、Anthropicなどの成長を支援。また、世界200以上の国と地域で開催されるピッチコンテスト「スタートアップワールドカップ」の創業者兼会長も務める。東京工業大学（現・東京科学大学）卒業後、東京都立大学で博士号を取得し、IBMなどを経て米国で起業。京都大学経営管理大学院特命教授や上場企業の社外取締役を務める。著書に『シリコンバレーは日本企業を求めている』（ダイヤモンド社）など。\n\n2026年の“主役”は「AI」でした。AIエージェントによる業務効率化や、AIとロボットを融合させるフィジカルAIの社会実装が期待された一方で、「AIが既存のITビジネスモデルを破壊する」「AIを悪用したサイバー攻撃が広がる」といった警戒感も強まりました。\n\n2027年は、技術の「可能性」だけでなく、実社会でどれだけの価値を生み出せるかが問われる年になります。AI企業が勝機をつかむには、AIを使う顧客の生産性の向上、確かな価値提供、持続可能な事業モデルが欠かせません。",
+      "detail_fetched": true,
+      "source": "ITmedia AI+",
+      "source_lang": "JA",
+      "category": "AI 模型",
+      "published_at": "2026-12-30T07:00:00+08:00",
+      "is_demo": false,
+      "title_yue": "【 2027 十大科技趨勢】半導體、國防、太空 … … 日本贏嘅機會有幾大？一位投資咗 OpenAI 嘅美國投資者嘅評論",
+      "summary_yue": "Anis Uzzaman 創辦人兼首席執行官，飛鷹科技創投創辦人兼董事長，創業世界盃",
+      "content_yue": "Anis Uzzaman 創辦人兼首席執行官，飛鷹科技創投創辦人兼董事長，創業世界盃\n\n飛鷹科技創投嘅創辦人兼首席執行官，係一間總部位於矽谷嘅全球投資公司。佢喺全球超過14個國家營運，同40多間龍頭公司合作管理超過46個基金，總管理資產超過3000億日圓。我哋投資咗超過300間喺人工智能、機械人同太空科技等尖端領域嘅公司，支援 SpaceX 、 OpenAI 、 Anthropic 等等嘅成長。佢亦都係初創世界盃嘅創辦人同主席，呢個係一個喺全球超過200個國家同地區舉行嘅球場比賽。東京工業大學（現東京理科大學）畢業後，於東京都大學取得博士學位，並於 IBM 工作，之後到美國創業。佢亦係京都大學管理研究生院嘅特約教授，亦係上市公司嘅外部董事。佢嘅書有《矽谷想要日本公司》（鑽石出版社）\n\n2026年嘅「領導角色」係「人工智能」。雖然有人期望透過人工智能代理同埋將人工智能同機械人結合埋一齊嘅實體人工智能嘅社會實施嚟提高商業效率，但係亦都越嚟越警惕「人工智能會破壞現有嘅 IT 商業模式」同埋「利用人工智能嘅網絡攻擊會傳播」。\n\n2027年，我哋唔單止會被問到科技嘅「可能性」，仲會問我哋可以喺現實世界創造幾多價值。人工智能公司如果想贏，就需要提高客戶生產力、提供穩固嘅價值，同埋有可持續嘅商業模式。",
+      "key_points_yue": [
+        "Anis Uzzaman 創辦人兼首席執行官，飛鷹科技創投創辦人兼董事長，創業世界盃",
+        "飛鷹科技創投嘅創辦人兼首席執行官，係一間總部位於矽谷嘅全球投資公司。",
+        "佢喺全球超過14個國家營運，同40多間龍頭公司合作管理超過46個基金，總管理資產超過3000億日圓。"
+      ],
+      "translation_engine": "google-yue"
+    },
+    {
+      "id": "ba76adbdf081d7",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/29/news010.html",
+      "title_orig": "結局、「M365 Copilot」は元が取れるのか？ 2026年によく読まれた「大企業のAI活用」記事10本【年間ランキング】",
+      "summary_orig": "生成AIの費用対効果をどのように説明し、AIエージェントに何を任せるのか――。「ITmedia エンタープライズ」で2026年によく読まれた大企業のAI活用の記事トップ10から、AIを前提として業務プロセスや組織の在り方を見直す企業の動きを振り返ります。",
+      "content_orig": "生成AIの費用対効果をどのように説明し、AIエージェントに何を任せるのか――。「ITmedia エンタープライズ」で2026年によく読まれた大企業のAI活用の記事トップ10から、AIを前提として業務プロセスや組織の在り方を見直す企業の動きを振り返ります。\n\n年末特別企画「2026年 年間記事ランキング」の今回のテーマは、大企業のAI活用です。企業や自治体、大学といった大規模な組織のAI導入と活用を扱った記事を対象に、ページビューと会員登録数を基に編集部が集計しました（集計期間：2026年1月1日〜12月23日）。取材記事に加え、発表資料や調査結果を基にしたニュース記事も対象としています。\n\nトップ10には、生成AIを数千人から数万人の規模で導入した組織の記事が並びました。導入した後、各組織は何に取り組んでいるのでしょうか。\n\n1位は「 結局、M365 Copilotって元取れるの？ グループ9000人に導入した住友商事に聞いた 」でした。住友商事は2024年4月、Microsoftの生成AIアシスタント「Microsoft 365 Copilot」を、海外のグループ会社を含む約9000人に一斉導入しました。同社は2024年度の見込みとして、年間約12億円のコスト削減効果を算出しました。この数字を、同社はどのように検証したのでしょうか。",
+      "detail_fetched": true,
+      "source": "ITmedia AI+",
+      "source_lang": "JA",
+      "category": "AI 模型",
+      "published_at": "2026-12-30T07:00:00+08:00",
+      "is_demo": false,
+      "title_yue": "到底「 M365副機師」會唔會為自己付出呢？ 2026年10篇最多人閱讀「大公司人工智能利用率」文章【年度排名】",
+      "summary_yue": "我哋點解釋生成式 AI 嘅成本效益，同埋我哋應該委托啲咩畀 AI 代理？根據 ITmedia Enterprise 喺2026年最多人閱讀嘅十大有關大型公司人工智能利用率嘅文章，我哋回顧咗公司重新思考基於人工智能嘅業務流程同組織嘅動作。",
+      "content_yue": "我哋點解釋生成式 AI 嘅成本效益，同埋我哋應該委托啲咩畀 AI 代理？根據 ITmedia Enterprise 喺2026年最多人閱讀嘅十大有關大型公司人工智能利用率嘅文章，我哋回顧咗公司重新思考基於人工智能嘅業務流程同組織嘅動作。\n\n年終專題「 2026 年度文章排行榜」主題係大公司運用 AI 。編輯部根據有關公司、地方政府同大學等大型組織引入同利用人工智能嘅文章嘅頁面瀏覽量同會員登記數量，編輯咗呢啲數據（收集期：2026年1月1日至2026年12月23日）。除咗訪問文章，我哋亦都會根據演講材料同調查結果去報導新聞文章。\n\n前十名係關於將生成人工智能引入幾千至幾萬人嘅組織嘅文章。組織喺實施之後做緊啲咩？\n\n第一名係「最後， M365 Copilot 會唔會為自己付出？我哋問咗住友公司，佢喺一個群組入面將佢介紹畀9，000人。」喺2024年4月，住友公司向大約9，000個海外集團公司嘅員工介紹咗微軟嘅生成 AI 助理「 Microsoft 365 Copilot 」。公司計算咗2024財政年度嘅年度成本減少效果大約係12億日圓。公司點樣驗證呢個數字？",
+      "key_points_yue": [
+        "我哋點解釋生成式 AI 嘅成本效益，同埋我哋應該委托啲咩畀 AI 代理？",
+        "根據 ITmedia Enterprise 喺2026年最多人閱讀嘅十大有關大型公司人工智能利用率嘅文章，我哋回顧咗公司重新思考基於人工智能嘅業務流程同組織嘅動作。",
+        "年終專題「 2026 年度文章排行榜」主題係大公司運用 AI 。"
+      ],
+      "translation_engine": "google-yue"
+    },
+    {
+      "id": "1e753c59111cef",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "title_orig": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "summary_orig": "Alexandr Wang says his comments made to explore potential scenarios were ‘clearly taken out of context.’",
+      "content_orig": "Alexandr Wang says his comments made to explore potential scenarios were ‘clearly taken out of context.’\n\nAlexandr Wang, Meta’s 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would “obviously” outrun their capabilities at some point, reports The New York Times . In a recording obtained by the paper, he said, “We’re such retards. Humans are so stupid. AI is definitely going to be better at building businesses than humans.”\n\nThe quotes have a different tone from the way Meta and Mark Zuckerberg have preferred to portray its AI goals in public . Recently, Zuckerberg wrote about entrepreneurship , for example , saying in his manifesto that “everyone will have powerful tools to create new businesses and the economy will become more entrepreneurial… Many ideas that would have been too hard or expensive to try before will now be possible.”\n\nIn a statement (included in full below), Wang said excerpts of his comments made in the spirit of debate intended to explore provocative scenarios were “clearly taken out of context,” and that “I take seriously the risks associated with AI and believe it is important to discuss and debate them, but I firmly believe those risks can be mitigated, which is the work we’re doing every day in our lab.”",
+      "detail_fetched": true,
+      "source": "The Verge",
+      "source_lang": "EN",
+      "category": "商業動態",
+      "published_at": "2026-12-30T06:44:41+08:00",
+      "is_demo": false,
+      "title_yue": "Meta 嘅 AI 首席稱人類為「愚蠢」，並預測咗一個人類唔工作嘅後 AI 社會",
+      "summary_yue": "亞歷山大王話佢為咗探討潛在情況而作出嘅評論「好明顯係斷章取義」。",
+      "content_yue": "亞歷山大王話佢為咗探討潛在情況而作出嘅評論「好明顯係斷章取義」。\n\n據《紐約時報》報導， Meta 嘅29歲人工智能主管亞歷山大 · 王喺今年嘅一個私人活動上同一班初創公司創辦人講，佢公司同其他人開發緊嘅人工智能「好明顯」會喺某個時候超出佢哋嘅能力。喺報紙取得嘅錄音入面，佢話：「我哋係噉嘅弱智。人類好蠢。人工智能絕對會比人類更擅長建立生意。」\n\n呢啲引述嘅語氣同 Meta 同 Mark Zuckerberg 偏好喺公開場合呈現佢嘅 AI 目標嘅方式唔同。例如，最近，扎克伯格寫咗一篇關於創業嘅文章，佢喺佢嘅政綱入面話「每個人都會有強大嘅工具去創造新嘅商業，而經濟會變得更加創業⋯好多以前試過太難或者太貴嘅想法，而家都可以成為可能。」 ”\n\n喺一份聲明中（全文包含喺下面），王偉哲話佢喺辯論精神下所講嘅評論摘錄，旨在探討挑釁性嘅情況，「明顯係斷章取義」，同埋「我認真對待同人工智能相關嘅風險，相信討論同辯論佢哋係好重要，但我堅信呢啲風險可以緩解，呢個就係我哋實驗室每日做緊嘅工作。」",
+      "key_points_yue": [
+        "亞歷山大王話佢為咗探討潛在情況而作出嘅評論「好明顯係斷章取義」。",
+        "據《紐約時報》報導， Meta 嘅29歲人工智能主管亞歷山大 · 王喺今年嘅一個私人活動上同一班初創公司創辦人講，佢公司同其他人開發緊嘅人工智能「好明顯」會喺某個時候超出佢哋嘅能力。",
+        "喺報紙取得嘅錄音入面，佢話：「我哋係噉嘅弱智。"
+      ],
+      "translation_engine": "mymemory-yue"
+    },
+    {
+      "id": "3f26f933582c1e",
+      "url": "https://news.hada.io/topic?id=39965&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title_orig": "로컬 사용자가 비밀번호 없이 루트 권한을 얻을 수 있는 26년 된 glibc 버그",
+      "summary_orig": "발행 2026-12-30 · 작성 neo 출처 https://news.hada.io/topic?id=39965",
+      "content_orig": "발행 2026-12-30 · 작성 neo 출처 https://news.hada.io/topic?id=39965\n\n늘 하는 말이지만 문자열 연산은 악임 . 이번에도 불필요한 문자열 연산 이 곳곳에 얽혀 있음.\n\nAI와 함께 살펴보면서도 놓친 게 더 있을 듯함. 모두 사람이 읽을 수 있는 문자열처럼 보여서 실제 복잡성은 드러나지 않고, 우회책을 더할 때마다 복잡성이 커짐.\n\n수십 년간 Linux와 오픈 소스를 써 왔지만, 앞으로 닥칠 변화가 얼마나 클지 가늠하기조차 어려움. glibc, GCC, LLVM, Linux, Firefox/Chromium처럼 너무 복잡해서 대체가 불가능하다고 여겼던 코드베이스가 머지않아 더 나은 대안으로 완전히 교체될 것으로 예상함. 약 2년 안에 Linux와 완전히 호환되면서 보안과 속도, 기능 모두 놀라운 수준인 대안이 나올 것임. CPU 마이크로코드도 리팩터링하거나 다시 쓰고 칩도 최적화할 수 있음. 가상화가 안전해지고 성능과 신뢰성이 비약적으로 높아져 하드웨어와 소프트웨어 모두 지금과는 알아볼 수 없을 만큼 달라질 것임.",
+      "detail_fetched": true,
+      "source": "GeekNews Korea",
+      "source_lang": "KO",
+      "category": "開發工具",
+      "published_at": "2026-12-30T06:33:03+08:00",
+      "is_demo": false,
+      "title_yue": "26 年前嘅 glibc 錯誤，令本地用戶可以喺冇密碼嘅情況下獲得 root 權限",
+      "summary_yue": "發佈時間：2026-12-30 · 撰文： neo 源 https : / / 新聞 . hada . io / topic? id = 39965",
+      "content_yue": "發佈時間：2026-12-30 · 撰文： neo 源 https : / / 新聞 . hada . io / topic? id = 39965\n\n正如我成日講，字串操作係邪惡嘅。今次亦都係，唔必要嘅字串操作喺呢度同嗰度交織埋一齊。\n\n就算我哋用 AI 去睇，似乎仲有更多我哋錯過咗。由於佢哋全部都似乎係人類可讀嘅字串，所以實際嘅複雜性並冇被透露，而且複雜度會隨住每次額外嘅解決方法而增加。\n\n就算我用咗幾十年嘅 Linux 同開源，都好難估計到未來嘅變化會有幾大。被認為太複雜同無法取代嘅代碼庫，例如 glibc 、 GCC 、 LLVM 、 Linux 同 Firefox / Chromium ，預計好快就會被更好嘅替代品完全取代。大約兩年後，就會有一個完全兼容 Linux 嘅替代方案，並且提供驚人嘅安全性、速度同功能水平。 CPU 微碼亦都可以重構或者重寫，而個晶片亦都可以優化。虛擬化會變得更加安全，性能同可靠性會大幅提升，而硬件同軟件都係唔會再係而家嘅狀態。",
+      "key_points_yue": [
+        "發佈時間：2026-12-30 · 撰文： neo 源 https : / / 新聞 . hada . io / topic? id = 39965",
+        "今次亦都係，唔必要嘅字串操作喺呢度同嗰度交織埋一齊。",
+        "就算我哋用 AI 去睇，似乎仲有更多我哋錯過咗。"
+      ],
+      "translation_engine": "google-yue"
+    },
+    {
+      "id": "bbb5a3f64082db",
+      "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004477/",
+      "title_orig": "Googleにサイバー攻撃 主力AIモデル「Gemini 4」2種のコードが流出",
+      "summary_orig": "米Googleは12月29日（現地時間）、サイバー攻撃を受け、主力AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出したと発表した。親会社の米Alphabetは同日付で、米証券取引委員会（SEC）に重大なサイバーセキュリティインシデントとして報告した。",
+      "content_orig": "米Googleは12月29日（現地時間）、サイバー攻撃を受け、主力AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出したと発表した。親会社の米Alphabetは同日付で、米証券取引委員会（SEC）に重大なサイバーセキュリティインシデントとして報告した。\n\n攻撃は12月24日から25日にかけて発生した。攻撃者は従業員の認証情報に関連する脆弱性を悪用し、Geminiモデルを稼働させていた独立したクラウドテスト環境に侵入。既に広く提供されている上記2つのAIモデルのコードのコピーを入手したという。流出したコードにモデルの重み（学習によって得られたパラメータ）が含まれているかどうかは明らかにしていない。\n\nGoogleのセキュリティチームは、攻撃者によるテスト環境へのアクセスを遮断した。現時点で、モデルの改ざんや内部関係者の関与、顧客データ、ユーザーデータ、学習データへの不正アクセスの痕跡はないとしている。Googleの製品やサービスも正常に稼働しており、一般ユーザーへの直接的な影響は確認されていない。同社は今回の発表で、ユーザーにパスワードの変更などの対応を求めてはいない。\n\nただし、AIモデルのコードはGoogleの競争力を支える重要な知的財産だ。仮に学習済みの重み一式とモデルの実行に必要な情報が流出していた場合、第三者が膨大な費用をかけて改めて学習させることなく、Googleの主力AIモデルを独自の環境で稼働させられる可能性がある。Googleのサービス側で実施している利用制限や監視が及ばない環境で悪用される恐れもあり、流出の範囲によっては、同社の競争力だけでなく、AIの安全性にも関わる問題となる。",
+      "detail_fetched": true,
+      "source": "ITmedia AI+",
+      "source_lang": "JA",
+      "category": "AI 模型",
+      "published_at": "2026-12-30T06:29:31+08:00",
+      "is_demo": false,
+      "title_yue": "Google 網絡攻擊主要 AI 機型「雙子座 4 」洩露兩種代碼",
+      "summary_yue": "谷歌喺當地時間 12 月 29 日宣布，佢嘅主要 AI 型號「雙子座 4 氫」同「雙子座 4 碳」嘅代碼因為網絡攻擊而被洩露。同日，美國母公司 Alphabet 向美國證券交易委員會（ SEC ）報告，係一個嚴重嘅網絡安全事件。",
+      "content_yue": "谷歌喺當地時間 12 月 29 日宣布，佢嘅主要 AI 型號「雙子座 4 氫」同「雙子座 4 碳」嘅代碼因為網絡攻擊而被洩露。同日，美國母公司 Alphabet 向美國證券交易委員會（ SEC ）報告，係一個嚴重嘅網絡安全事件。\n\n呢啲襲擊係喺12月24至25號之間發生。攻擊者利用咗一個同員工憑證有關嘅漏洞，滲透咗一個獨立嘅雲端測試環境，而呢個環境正喺度運行緊雙子座模型。呢間公司話佢哋已經攞到兩個已經廣泛使用嘅 AI 模型嘅代碼副本。目前仍未透露洩露嘅代碼係咪包括模型權重（透過學習得到嘅參數）。\n\nGoogle 嘅安全團隊阻止咗攻擊者存取測試環境。呢個時候，冇證據顯示有模型被篡改、內部人士參與，或者未經授權存取客戶、用戶或者培訓資料。 Google 嘅產品同服務亦都運作正常，而且冇確認對一般用戶有直接影響。呢間公司喺呢個公告入面唔會要求用戶採取任何行動，例如更改佢哋嘅密碼。\n\n不過，人工智能模型嘅代碼係重要嘅知識產權，支持 Google 嘅競爭力。如果一套經過訓練嘅權重同埋運行模型所需嘅資料被洩露，第三方有可能喺佢自己嘅環境運行 Google 嘅旗艦 AI 模型，而唔使花大量錢去重新訓練佢。喺 Google 服務實施嘅使用限制同監控未覆蓋嘅環境入面，有可能會被濫用嘅風險，而視乎漏洞嘅程度，呢個可能會引起一個唔單止影響公司競爭力，仲會影響佢嘅 AI 安全嘅問題。",
+      "key_points_yue": [
+        "谷歌喺當地時間 12 月 29 日宣布，佢嘅主要 AI 型號「雙子座 4 氫」同「雙子座 4 碳」嘅代碼因為網絡攻擊而被洩露。",
+        "同日，美國母公司 Alphabet 向美國證券交易委員會（ SEC ）報告，係一個嚴重嘅網絡安全事件。",
+        "呢啲襲擊係喺12月24至25號之間發生。"
+      ],
+      "translation_engine": "google-yue"
+    },
+    {
+      "id": "757b2b74959579",
+      "url": "https://news.hada.io/topic?id=39963&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title_orig": "인터넷 아카이브에 레이브 테이프 1,700개가 올라옴",
+      "summary_orig": "인터넷 아카이브 에 1988~1995년 레이브 테이프 1,700개 가 MP3로 공개됨 날짜와 행사명, 장소를 파일명에 넣고 전체 녹음을 시간순으로 정리함 모든 트랙에 ID3 태그를 채우고 구할 수 있었던 당시 행사 전단을 MP3 앨범 아트로 넣음 트랙 번호는 원래 테이프 세트가 발매됐을 때의 수록 순서를 따름 1988~1991년 모음의 70번 트랙에는 U2가 부른 〈Night and Day〉의 희귀한 리믹스가 실림 레이브 테이프와 행사 전단을 한데 모은 과정 인터넷 아카이브의 기존 레이브 테이프 컬렉션 에 1988~1995년 레이브 테이프 1,700개 를 MP3로 모은 새 …",
+      "content_orig": "인터넷 아카이브 에 1988~1995년 레이브 테이프 1,700개 가 MP3로 공개됨 날짜와 행사명, 장소를 파일명에 넣고 전체 녹음을 시간순으로 정리함 모든 트랙에 ID3 태그를 채우고 구할 수 있었던 당시 행사 전단을 MP3 앨범 아트로 넣음 트랙 번호는 원래 테이프 세트가 발매됐을 때의 수록 순서를 따름 1988~1991년 모음의 70번 트랙에는 U2가 부른 〈Night and Day〉의 희귀한 리믹스가 실림 레이브 테이프와 행사 전단을 한데 모은 과정 인터넷 아카이브의 기존 레이브 테이프 컬렉션 에 1988~1995년 레이브 테이프 1,700개 를 MP3로 모은 새 …",
+      "detail_fetched": true,
+      "source": "GeekNews Korea",
+      "source_lang": "KO",
+      "category": "開發工具",
+      "published_at": "2026-12-30T05:31:32+08:00",
+      "is_demo": false,
+      "title_yue": "1，700張狂歡錄音帶上載到互聯網檔案館",
+      "summary_yue": "1988-1995年嘅1，700張狂歡磁帶已經喺互聯網上面以 MP3形式發行。檔案日期、活動名稱同地點都包含喺檔案名入面，而所有錄音都係按時間順序組織嘅， ID3標籤會加入所有曲目，而當時可用嘅活動傳單都包括喺 MP3專輯藝術入面，曲目編號包括原始磁帶集合198198嘅發行順序一首歌由 U2 收錄咗一首罕有嘅〈夜與日〉混音。收集狂歡錄音帶同活動傳單嘅過程。 1988年至1995年嘅1，700張狂歡磁帶嘅新收藏，係互聯網檔案館現有嘅狂歡磁帶收藏入面嘅 MP3。",
+      "content_yue": "1988-1995年嘅1，700張狂歡磁帶已經喺互聯網上面以 MP3形式發行。檔案日期、活動名稱同地點都包含喺檔案名入面，而所有錄音都係按時間順序組織嘅， ID3標籤會加入所有曲目，而當時可用嘅活動傳單都包括喺 MP3專輯藝術入面，曲目編號包括原始磁帶集合198198嘅發行順序一首歌由 U2 收錄咗一首罕有嘅〈夜與日〉混音。收集狂歡錄音帶同活動傳單嘅過程。 1988年至1995年嘅1，700張狂歡磁帶嘅新收藏，係互聯網檔案館現有嘅狂歡磁帶收藏入面嘅 MP3。",
+      "key_points_yue": [
+        "1988-1995年嘅1，700張狂歡磁帶已經喺互聯網上面以 MP3形式發行。",
+        "檔案日期、活動名稱同地點都包含喺檔案名入面，而所有錄音都係按時間順序組織嘅， ID3標籤會加入所有曲目，而當時可用嘅活動傳單都包括喺 MP3專輯藝術入面，曲目編號包括原始磁帶集合198198嘅發行順序一首歌由 U2 收錄咗一首罕有嘅〈夜與日〉混音。",
+        "1988年至1995年嘅1，700張狂歡磁帶嘅新收藏，係互聯網檔案館現有嘅狂歡磁帶收藏入面嘅 MP3。"
+      ],
+      "translation_engine": "google-yue"
+    },
+    {
+      "id": "27fc28df53624c",
+      "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
+      "title_orig": "Politics overrules personal experience: partisanship and antidepressants",
+      "summary_orig": "Over the decades, the US has seen a lot of basic scientific information become polarized. Evolution, climate change, and (more recently) vaccine safety have all seen differences grow in the views of partisans, driven by factors unrelated to the quality of our knowledge regarding these topics. While politics isn’t the only factor driving t",
+      "content_orig": "Over the decades, the US has seen a lot of basic scientific information become polarized. Evolution, climate change, and (more recently) vaccine safety have all seen differences grow in the views of partisans, driven by factors unrelated to the quality of our knowledge regarding these topics. While politics isn’t the only factor driving these differences in opinion, it’s clear that partisans are more willing to adop…\n\nNow, two researchers—Bethany Albertson and Michael Shepherd—have documented how the loopy medical views of RFK Jr. may be driving an expansion of partisan differences on yet another topic where we have lots of solid medical data: antidepressant use. Earlier in 2026, Kennedy announced that the federal government would be seeking to discourage the use of antidepressants . Albertson and Shepherd used polling to show th…\n\nAntidepressants are essential tools for treating a variety of neurological ailments, and we have years of studies showing where they work, as well as many instances where they don’t. But RFK Jr., whose misrepresentations of science are legion , says that antidepressants are overprescribed and harder to quit than heroin. He has been unable to offer any evidence in support of his claims, as none exists.",
+      "detail_fetched": true,
+      "source": "Ars Technica",
+      "source_lang": "EN",
+      "category": "硬件晶片",
+      "published_at": "2026-12-30T04:41:40+08:00",
+      "is_demo": false,
+      "title_yue": "政治壓倒個人經驗：党派同抗抑鬱藥",
+      "summary_yue": "幾十年嚟，美國見到好多基本嘅科學資訊變得兩極化。進化、氣候變化同埋（最近）疫苗安全性都令到党派嘅觀點有所不同，呢啲都係由同我哋對呢啲主題嘅知識質素無關嘅因素所驅動。雖然政治唔係唯一推動呢啲意見分歧嘅因素，但好明顯党派更願意採用⋯",
+      "content_yue": "幾十年嚟，美國見到好多基本嘅科學資訊變得兩極化。進化、氣候變化同埋（最近）疫苗安全性都令到党派嘅觀點有所不同，呢啲都係由同我哋對呢啲主題嘅知識質素無關嘅因素所驅動。雖然政治唔係唯一推動呢啲意見分歧嘅因素，但好明顯党派更願意採用⋯\n\n而家，兩位研究人員 — Bethany Albertson 同 Michael Shepherd — 記錄咗 RFK Jr. 嘅瘋狂醫學觀點可能會點樣喺另一個我哋有好多堅實嘅醫學數據嘅話題上推動党派分歧嘅擴大：抗抑鬱藥嘅使用。 2026年初，肯尼迪宣布聯邦政府會尋求阻止使用抗抑鬱藥。艾伯森同謝普德用民調嚟顯示 ...\n\n抗抑鬱藥係治療各種神經疾病嘅必要工具，我哋有多年嘅研究顯示佢哋喺邊度有效，亦有好多情況下冇效。但係 RFK Jr., 佢對科學嘅誤解係好多，佢話抗抑鬱藥係被過度處方，而且比海洛因更難戒掉。佢一直都提供唔到任何證據去支持佢嘅聲稱，因為冇證據存在。",
+      "key_points_yue": [
+        "幾十年嚟，美國見到好多基本嘅科學資訊變得兩極化。",
+        "進化、氣候變化同埋（最近）疫苗安全性都令到党派嘅觀點有所不同，呢啲都係由同我哋對呢啲主題嘅知識質素無關嘅因素所驅動。",
+        "雖然政治唔係唯一推動呢啲意見分歧嘅因素，但好明顯党派更願意採用⋯"
+      ],
+      "translation_engine": "google-yue"
+    },
+    {
+      "id": "59eae28b7cd5f1",
+      "url": "https://news.hada.io/topic?id=39962&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title_orig": "바이브 코딩으로 만든 프로젝트는 오픈소스라도 믿지 말라",
+      "summary_orig": "오픈소스의 장점은 누구나 코드를 읽을 수 있다는 것이지만, 누군가 실제로 코드를 검토했다는 보장은 없음 GitHub에 매일 수많은 도구와 애플리케이션이 등장하는 가운데, 프로그래밍을 할 줄 모르는 사람이 바이브 코딩으로 만든 프로젝트도 많아지고 있음 코드의 오류를 잘 찾아내는 AI 도구가 정작 코드를 생성할 때는 심각한 오류를 만들어내기도 함 특히 제작자조차 자신이 만든 소프트웨어의 코드를 이해하지 못하는 상황 이 문제 참여자가 많은 오픈소스 프로젝트에서도 다른 사람이 작성한 코드를 꼼꼼히 읽는 개발자는 드물며, …",
+      "content_orig": "오픈소스의 장점은 누구나 코드를 읽을 수 있다는 것이지만, 누군가 실제로 코드를 검토했다는 보장은 없음 GitHub에 매일 수많은 도구와 애플리케이션이 등장하는 가운데, 프로그래밍을 할 줄 모르는 사람이 바이브 코딩으로 만든 프로젝트도 많아지고 있음 코드의 오류를 잘 찾아내는 AI 도구가 정작 코드를 생성할 때는 심각한 오류를 만들어내기도 함 특히 제작자조차 자신이 만든 소프트웨어의 코드를 이해하지 못하는 상황 이 문제 참여자가 많은 오픈소스 프로젝트에서도 다른 사람이 작성한 코드를 꼼꼼히 읽는 개발자는 드물며, …",
+      "detail_fetched": false,
+      "source": "GeekNews Korea",
+      "source_lang": "KO",
+      "category": "開發工具",
+      "published_at": "2026-12-30T04:39:44+08:00",
+      "is_demo": false,
+      "title_yue": "唔好信任用 Vive 編碼製作嘅項目，就算佢哋係開源嘅。",
+      "summary_yue": "開源嘅好處係任何人都可以睇代碼，但係唔保證有人實際睇過代碼。雖然每日都會喺 GitHub 上面出現好多工具同應用程式，但係由唔識編程嘅人用 Vibe 編碼創建嘅項目亦都越嚟越多。叻喺代碼入面搵錯誤嘅 AI 工具有時會喺生成代碼嗰陣產生嚴重嘅錯誤。特別係，就算係創作者都唔明白佢哋創作嘅軟件嘅代碼。呢個問題就算喺有好多參與者嘅開源項目入面，仔細閱讀其他人寫嘅代碼嘅開發人員都係罕見嘅⋯",
+      "content_yue": "開源嘅好處係任何人都可以睇代碼，但係唔保證有人實際睇過代碼。雖然每日都會喺 GitHub 上面出現好多工具同應用程式，但係由唔識編程嘅人用 Vibe 編碼創建嘅項目亦都越嚟越多。叻喺代碼入面搵錯誤嘅 AI 工具有時會喺生成代碼嗰陣產生嚴重嘅錯誤。特別係，就算係創作者都唔明白佢哋創作嘅軟件嘅代碼。呢個問題就算喺有好多參與者嘅開源項目入面，仔細閱讀其他人寫嘅代碼嘅開發人員都係罕見嘅⋯",
+      "key_points_yue": [
+        "開源嘅好處係任何人都可以睇代碼，但係唔保證有人實際睇過代碼。",
+        "雖然每日都會喺 GitHub 上面出現好多工具同應用程式，但係由唔識編程嘅人用 Vibe 編碼創建嘅項目亦都越嚟越多。",
+        "叻喺代碼入面搵錯誤嘅 AI 工具有時會喺生成代碼嗰陣產生嚴重嘅錯誤。"
+      ],
+      "translation_engine": "google-yue"
+    },
+    {
+      "id": "4366badecf7922",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+      "title_orig": "PaperCut patches seven flaws exploited in zero-day attacks",
+      "summary_orig": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers.",
+      "content_orig": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers.\n\nThe company alerted users to the patches earlier this month in a pre-release notification , warning that some of the flaws were being exploited in zero-day, AI-assisted attacks.\n\nAt the time, the vendor did not share details about the incidents or the vulnerabilities. In a new security bulletin, PaperCut explains that an attacker chained up to four flaws in multiple steps to achieve remote code execution on target systems.\n\n“This release addresses security issues that were identified through analysis of a small number of public-facing PaperCut server attacks, vulnerabilities found through the Anthropic Threats team’s assistance and Attack Delta’s analysis,” the company says .",
+      "detail_fetched": true,
+      "source": "BleepingComputer",
+      "source_lang": "EN",
+      "category": "網絡安全",
+      "published_at": "2026-12-30T04:36:45+08:00",
+      "is_demo": false,
+      "title_yue": "PaperCut 修補咗零日攻擊中利用嘅七個缺陷",
+      "summary_yue": "PaperCut 發佈咗佢嘅 NG 同 MF 打印管理軟件嘅緊急安全更新，解決咗七個缺陷，其中有啲缺陷係用嚟攻擊互聯網曝光嘅伺服器。",
+      "content_yue": "PaperCut 發佈咗佢嘅 NG 同 MF 打印管理軟件嘅緊急安全更新，解決咗七個缺陷，其中有啲缺陷係用嚟攻擊互聯網曝光嘅伺服器。\n\n該公司喺今個月較早前嘅發佈前通知中提醒用戶有關呢啲補丁，警告部分缺陷正被利用喺零日、人工智能輔助嘅攻擊中。\n\n當時，供應商冇分享有關事件或者漏洞嘅詳情。喺一份新嘅安全公告入面， PaperCut 解釋，攻擊者喺多個步驟中連鎖多達四個缺陷，以便喺目標系統上實現遠端代碼執行。\n\n該公司表示：「呢個版本解決咗透過分析少數面向公眾嘅 PaperCut 伺服器攻擊、透過人類威脅團隊嘅協助發現嘅漏洞同埋 Attack Delta 嘅分析而發現嘅安全問題。」",
+      "key_points_yue": [
+        "PaperCut 發佈咗佢嘅 NG 同 MF 打印管理軟件嘅緊急安全更新，解決咗七個缺陷，其中有啲缺陷係用嚟攻擊互聯網曝光嘅伺服器。",
+        "該公司喺今個月較早前嘅發佈前通知中提醒用戶有關呢啲補丁，警告部分缺陷正被利用喺零日、人工智能輔助嘅攻擊中。",
+        "當時，供應商冇分享有關事件或者漏洞嘅詳情。"
+      ],
+      "translation_engine": "google-yue"
+    },
+    {
+      "id": "aedbdae572fdea",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "title_orig": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "summary_orig": "Chinese electric vehicle maker XPeng is betting that humanoid robots will be bigger than its car business — and sooner than some might expect.",
+      "content_orig": "Chinese electric vehicle maker XPeng is betting that humanoid robots will be bigger than its car business — and sooner than some might expect.\n\nXPeng founder and CEO He Xiaopeng told TechCrunch in an exclusive interview that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.\n\nIt’s an ambitious aim for the automaker as it enters the humanoid robotics market, a nascent industry that has become increasingly crowded with startups and larger companies, including Chinese rivals, that are already producing robots. XPeng plans to begin mass production of its IRON humanoid robot in January 2027.\n\nXPeng’s push into robotics isn’t a recent pivot. The company began investing in the field in 2018 and has developed several generations of robots, including quadruped and bipedal machines, He said. Over the past three to four years, XPeng has developed its autonomous driving technology alongside its physical AI architecture, which is shared by its vehicles and humanoid robots, the CEO told TechCrunch.",
+      "detail_fetched": true,
+      "source": "TechCrunch AI",
+      "source_lang": "EN",
+      "category": "AI 模型",
+      "published_at": "2026-12-30T04:15:00+08:00",
+      "is_demo": false,
+      "title_yue": "XPeng CEO 話，人型機械人可能會比佢嘅汽車更有利可圖",
+      "summary_yue": "中國電動車製造商 XPeng 賭注，人形機械人將會比佢嘅汽車業務更大 —— 而且比一啲人預期嘅更早。",
+      "content_yue": "中國電動車製造商 XPeng 賭注，人形機械人將會比佢嘅汽車業務更大 —— 而且比一啲人預期嘅更早。\n\nXPeng 創辦人兼 CEO 何小鵬接受 TechCrunch 專訪時表示，預計公司人形機械人業務會喺三至四年內產生比汽車業務更多嘅利潤。\n\n呢個係汽車製造商進入人型機械人市場嘅雄心勃勃嘅目標，呢個係一個興起嘅行業，而呢個行業越嚟越擠滿初創公司同大型公司，包括中國競爭對手，佢哋已經生產緊機械人。 XPeng 計劃喺 2027 年 1 月開始量產佢嘅 IRON 人形機械人。\n\nXPeng 對機械人嘅推進唔係最近嘅一個轉折點。佢話，公司喺2018年開始投資呢個領域，並開發咗幾代機械人，包括四腳同雙腳機器。首席執行官同 TechCrunch 講，過去三至四年， XPeng 同佢嘅實體 AI 架構一齊開發咗佢嘅自動駕駛技術，而呢個架構係由佢嘅車輛同人形機械人共享嘅。",
+      "key_points_yue": [
+        "中國電動車製造商 XPeng 賭注，人形機械人將會比佢嘅汽車業務更大 —— 而且比一啲人預期嘅更早。",
+        "XPeng 創辦人兼 CEO 何小鵬接受 TechCrunch 專訪時表示，預計公司人形機械人業務會喺三至四年內產生比汽車業務更多嘅利潤。",
+        "呢個係汽車製造商進入人型機械人市場嘅雄心勃勃嘅目標，呢個係一個興起嘅行業，而呢個行業越嚟越擠滿初創公司同大型公司，包括中國競爭對手，佢哋已經生產緊機械人。"
+      ],
+      "translation_engine": "mymemory-yue"
+    },
+    {
+      "id": "124e652b244193",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "title_orig": "A 26-year-old glibc bug that gives you root without a password",
+      "summary_orig": "We reproduced the bug on Debian, Ubuntu, RHEL, Fedora, Amazon Linux and Arch and helped glibc fix it. Most systems are still vulnerable.",
+      "content_orig": "We reproduced the bug on Debian, Ubuntu, RHEL, Fedora, Amazon Linux and Arch and helped glibc fix it. Most systems are still vulnerable.\n\nYigit Colakoglu , Toon Kling , Ozgun Kultekin , and Taha Biyikli at Wakefield\n\nIn Linux, the LANGUAGE env variable controls the language programs respond with while OUTPUT_CHARSET selects the encoding used when printing. When testing glibc recently, Wakefield agents set LANGUAGE=de and OUTPUT_CHARSET= UTF-7 on Debian 12, and ran su with invalid arguments.\n\nThe pattern in line 2 came from the marker in OUTPUT_CHARSET . It should not have appeared in the error message.",
+      "hn_points": 627,
+      "hn_comments": 229,
+      "detail_fetched": true,
+      "source": "Hacker News 頭條",
+      "source_lang": "EN",
+      "category": "開發工具",
+      "published_at": "2026-12-30T04:01:30+08:00",
+      "is_demo": false,
+      "title_yue": "一個26年前嘅 glibc 錯誤，令你唔使密碼就可以 root",
+      "summary_yue": "我哋喺 Debian 、 Ubuntu 、 RHEL 、 Fedora 、亞馬遜 Linux 同 Arch 上面重現咗個錯誤，並且幫 glibc 修正咗佢。大部分系統仍然容易受到攻擊。",
+      "content_yue": "我哋喺 Debian 、 Ubuntu 、 RHEL 、 Fedora 、亞馬遜 Linux 同 Arch 上面重現咗個錯誤，並且幫 glibc 修正咗佢。大部分系統仍然容易受到攻擊。\n\n伊吉特 · 科拉科格魯、圖恩 · 克林、奧茲根 · 庫爾特金同埋塔哈 · 比伊克利喺韋克菲爾德\n\n喺 Linux 入面， LANGUAGE env 變數控制語言程式會用嚟回應，而 OUTPUT_CHARSET 就會選擇列印嗰陣用嘅編碼。最近測試 glibc 嗰陣，韋克菲爾德代理喺 Debian 12上面設定咗 LANGUAGE = de 同 OUTPUT _ CHARSET = UTF-7，並且用無效嘅引數執行咗 su 。\n\n第2行嘅模式係嚟自 OUTPUT_CHARSET 入面嘅標記。佢應該唔會出現喺錯誤訊息入面。",
+      "key_points_yue": [
+        "我哋喺 Debian 、 Ubuntu 、 RHEL 、 Fedora 、亞馬遜 Linux 同 Arch 上面重現咗個錯誤，並且幫 glibc 修正咗佢。",
+        "伊吉特 · 科拉科格魯、圖恩 · 克林、奧茲根 · 庫爾特金同埋塔哈 · 比伊克利喺韋克菲爾德",
+        "喺 Linux 入面， LANGUAGE env 變數控制語言程式會用嚟回應，而 OUTPUT_CHARSET 就會選擇列印嗰陣用嘅編碼。"
+      ],
+      "translation_engine": "mymemory-yue"
+    },
+    {
+      "id": "eaf74871c5d0ba",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+      "title_orig": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+      "summary_orig": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication.",
+      "content_orig": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication.\n\nThe flaw received the maximum severity score and was reported to the vendor in June by researchers at Pluto Security, who say it was fixed in the source code but not in the npm package.\n\n\"ByteDance fixed the code on GitHub, never published that fix to npm, and then archived the project [on November 9],\" the researchers warn.\n\nUI-TARS is ByteDance's open-source AI agent project designed to autonomously operate computers through graphical user interfaces (GUIs). It is a popular tool with 40,000 stars and over 4,000 forks on GitHub.",
+      "detail_fetched": true,
+      "source": "BleepingComputer",
+      "source_lang": "EN",
+      "category": "網絡安全",
+      "published_at": "2026-12-30T03:17:32+08:00",
+      "is_demo": false,
+      "title_yue": "黑客利用字節跳動 AI 代理嘅重大 RCE 缺陷",
+      "summary_yue": "字節跳動嘅開放源碼 AI 代理項目 UI-TARS 嘅一個重要漏洞（ CVE-2026-81735）正被利用喺攻擊中，喺冇認證嘅情況下執行指令。",
+      "content_yue": "字節跳動嘅開放源碼 AI 代理項目 UI-TARS 嘅一個重要漏洞（ CVE-2026-81735）正被利用喺攻擊中，喺冇認證嘅情況下執行指令。\n\n呢個缺陷得到咗最高嘅嚴重性分數，並且喺6月由 Pluto Security 嘅研究員向供應商報告，佢哋話呢個缺陷喺源碼入面修正咗，但係喺 npm 包入面就冇修正過。\n\n研究人員警告：「字節跳動喺 GitHub 上面修正咗個代碼，從來都冇將呢個修正發佈到 npm ，然後將個項目封存咗 [ 喺11月9號］。」\n\nUI-TARS 係字節跳動嘅開放源碼 AI 代理項目，旨在透過圖形用戶介面（ GUI ）自主操作電腦。佢係一個受歡迎嘅工具，喺 GitHub 上面有4萬個星同超過4，000個分叉。",
+      "key_points_yue": [
+        "字節跳動嘅開放源碼 AI 代理項目 UI-TARS 嘅一個重要漏洞（ CVE-2026-81735）正被利用喺攻擊中，喺冇認證嘅情況下執行指令。",
+        "呢個缺陷得到咗最高嘅嚴重性分數，並且喺6月由 Pluto Security 嘅研究員向供應商報告，佢哋話呢個缺陷喺源碼入面修正咗，但係喺 npm 包入面就冇修正過。",
+        "研究人員警告：「字節跳動喺 GitHub 上面修正咗個代碼，從來都冇將呢個修正發佈到 npm ，然後將個項目封存咗 [ 喺11月9號］。"
+      ],
+      "translation_engine": "google-yue"
+    },
+    {
+      "id": "c72f9d0df8ea6c",
+      "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
+      "title_orig": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
+      "summary_orig": "Egg drop competitions are a staple of physics classes . Students must build a device designed to hold an egg and keep it intact after being dropped from a substantial height. It’s not an easy feat; most of the dropped eggs break.",
+      "content_orig": "Egg drop competitions are a staple of physics classes . Students must build a device designed to hold an egg and keep it intact after being dropped from a substantial height. It’s not an easy feat; most of the dropped eggs break.\n\nFuture competitors might have a new material at their disposal to keep their eggs unscrambled: a low-cost hydrogel developed by researchers at Tsinghua University in China. According to a new paper published in the journal Advanced Functional Materials, soaking the hydrogel into an ordinary sponge protected an egg dropped from an impressive height of 13 meters (nearly 42 feet). Check it out:\n\nFrom a physics standpoint, hydrogel is a non-Newtonian fluid, in this case of the shear-thickening variety . Ketchup, for instance, is also a shear-thickening non-Newtonian fluid, which is one reason smacking the bottom of the bottle doesn’t make the ketchup come out any faster—the application of force increases its viscosity. By contrast, non-drip paint exhibits a “shear-thinning” effect, brushing on easily but bec…\n\nShear-thickening fluids have been used in prototype bulletproof vests and sporting equipment for over a decade, because their sensitivity to impact means they can better absorb the energy of a high-velocity projectile or hard impact while still being flexible enough to wear comfortably. US and Canadian skiers in the 2006 Winter Olympics wore a form of this “smart armor” manufactured by a British company called D3O L…",
+      "detail_fetched": true,
+      "source": "Ars Technica",
+      "source_lang": "EN",
+      "category": "硬件晶片",
+      "published_at": "2026-12-30T02:10:01+08:00",
+      "is_demo": false,
+      "title_yue": "由於海綿浸咗喺水凝膠入面，蛋可以喺13米落差下生存",
+      "summary_yue": "落蛋比賽係物理堂嘅主要課程。學生必須建造一個設計嚟容納一個蛋嘅裝置，同埋喺佢由一個相當高嘅地方跌落嚟之後保持佢完好無損。呢個唔係一件容易嘅事；大部分掉咗嘅蛋都爛咗",
+      "content_yue": "落蛋比賽係物理堂嘅主要課程。學生必須建造一個設計嚟容納一個蛋嘅裝置，同埋喺佢由一個相當高嘅地方跌落嚟之後保持佢完好無損。呢個唔係一件容易嘅事；大部分掉咗嘅蛋都爛咗\n\n未來嘅競爭對手可能會有一種新嘅材料可以用嚟保持佢哋嘅蛋唔會炒：一種由中國清華大學嘅研究員開發嘅低成本水凝膠。根據一篇喺《先進功能材料》期刊上發表嘅新論文，將水凝膠浸入一個普通嘅海綿，可以保護一個由13米（近42呎）高度跌落嚟嘅蛋。睇下：\n\n從物理學嘅角度睇，水凝膠係一種非牛頓流體，喺呢個情況下係剪切增厚品種。例如，番茄醬亦都係一種剪切增稠嘅非牛頓流體，呢個係打樽底唔會令番茄醬出得更快嘅原因之一 — 施加力會增加佢嘅粘度。相反，非滴水漆呈現出「剪切薄化」效果，刷上去好容易，但係因為 ...\n\n剪切增厚液體已經用喺原型防彈背心同運動器材入面超過十年，因為佢哋對衝擊嘅敏感性意味住佢哋可以更好噉吸收高速彈藥或者硬衝擊嘅能量，同時仍然夠靈活，可以舒適噉着。 2006年冬奧會嘅美國同加拿大滑雪選手着咗呢種由一間叫做 D3O L 嘅英國公司製造嘅「智能盔甲」嘅形式⋯",
+      "key_points_yue": [
+        "學生必須建造一個設計嚟容納一個蛋嘅裝置，同埋喺佢由一個相當高嘅地方跌落嚟之後保持佢完好無損。",
+        "未來嘅競爭對手可能會有一種新嘅材料可以用嚟保持佢哋嘅蛋唔會炒：一種由中國清華大學嘅研究員開發嘅低成本水凝膠。",
+        "根據一篇喺《先進功能材料》期刊上發表嘅新論文，將水凝膠浸入一個普通嘅海綿，可以保護一個由13米（近42呎）高度跌落嚟嘅蛋。"
+      ],
+      "translation_engine": "google-yue"
+    },
+    {
+      "id": "b632104c08e37f",
+      "url": "https://380kv.eu/",
+      "title_orig": "Europe's Electricity, Live",
+      "summary_orig": "Live maps of electricity in Europe, one per country.",
+      "content_orig": "Live maps of electricity in Europe, one per country.",
+      "hn_points": 555,
+      "hn_comments": 232,
+      "detail_fetched": true,
+      "source": "Hacker News 頭條",
+      "source_lang": "EN",
+      "category": "開發工具",
+      "published_at": "2026-12-30T00:56:17+08:00",
+      "is_demo": false,
+      "title_yue": "歐洲嘅電力，直播",
+      "summary_yue": "歐洲電力嘅即時地圖，每個國家一張。",
+      "content_yue": "歐洲電力嘅即時地圖，每個國家一張。",
+      "key_points_yue": [],
+      "translation_engine": "mymemory-yue"
+    },
+    {
+      "id": "20719502430677",
+      "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+      "title_orig": "Wyoming declares state of emergency after flood of cyberattacks",
+      "summary_orig": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month.",
+      "content_orig": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month.\n\nIn a press conference yesterday, state officials confirmed that personal information of state employees and citizens was stolen in an attack on Christmas Day exploiting web server and application flaws. A similar attack caused IT system outages on December 20.\n\nOn December 8, software vendor CGI took systems offline after detecting suspicious activity at its data center, disrupting Wyoming’s financial systems.\n\nThe next day, cybersecurity company CrowdStrike informed Wyoming’s Department of Enterprise Technology Systems (ETS) of a mass exploitation event affecting state servers.",
+      "detail_fetched": true,
+      "source": "BleepingComputer",
+      "source_lang": "EN",
+      "category": "網絡安全",
+      "published_at": "2026-12-30T00:32:43+08:00",
+      "is_demo": false,
+      "title_yue": "懷俄明州喺網絡攻擊洪水之後宣布進入緊急狀態",
+      "summary_yue": "懷俄明州喺星期一宣布進入緊急狀態，之後發生咗多次網絡攻擊，最近一次係今個月影響咗政府系統。",
+      "content_yue": "懷俄明州喺星期一宣布進入緊急狀態，之後發生咗多次網絡攻擊，最近一次係今個月影響咗政府系統。\n\n喺尋日嘅記者會上，州官員證實，喺聖誕節當日嘅一次攻擊中，利用網絡伺服器同應用程式嘅缺陷，令州員工同公民嘅個人資料被盜。類似嘅攻擊喺12月20號導致 IT 系統停機。\n\n喺12月8號，軟件供應商 CGI 喺佢嘅數據中心偵測到可疑活動之後，將系統離線，令怀俄明州嘅金融系統受到打擊。\n\n第二日，網絡安全公司 CrowdStrike 通知怀俄明州嘅企業技術系統部（ ETS ）一個大規模嘅剝削事件，影響咗州伺服器。",
+      "key_points_yue": [
+        "懷俄明州喺星期一宣布進入緊急狀態，之後發生咗多次網絡攻擊，最近一次係今個月影響咗政府系統。",
+        "喺尋日嘅記者會上，州官員證實，喺聖誕節當日嘅一次攻擊中，利用網絡伺服器同應用程式嘅缺陷，令州員工同公民嘅個人資料被盜。",
+        "類似嘅攻擊喺12月20號導致 IT 系統停機。"
+      ],
+      "translation_engine": "google-yue"
+    },
+    {
+      "id": "403870212f3c79",
+      "url": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
+      "title_orig": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
+      "summary_orig": "We also found deals on Google’s Nest Thermostat and a pocket-friendly portable charger.﻿",
+      "content_orig": "We also found deals on Google’s Nest Thermostat and a pocket-friendly portable charger.﻿\n\nIf you buy something from a link, The Verge may earn a commission. See our ethics statement.\n\nIf getting more exercise is on your list of New Year’s resolutions, some of our favorite fitness earbuds, the Beats Powerbeats Pro 2 , have dropped to a new low price. Now through December 31st, you can buy the black-and-gray model for $169.99 ($80 off) at Best Buy . Other colors are also on sale for $10 more at Amazon , Best Buy , and Target , matching their Black Friday price.\n\nUnlike most wireless earbuds, the Powerbeats Pro 2 can pull double duty as a fitness tracker of sorts. Their built-in heart rate sensors let you monitor your heart rate using apps like Peloton, Runna, Open, and Nike Run Club, while Apple Fitness Plus subscribers can also track estimated calories burned. Apple’s latest AirPods Pro offer similar functionality, but the Beats are more platform-agnostic, with support for…",
+      "detail_fetched": true,
+      "source": "The Verge",
+      "source_lang": "EN",
+      "category": "商業動態",
+      "published_at": "2026-12-30T00:30:00+08:00",
+      "is_demo": false,
+      "title_yue": "Beats Powerbeats Pro 2 減價 $ 80 ，創下新低價",
+      "summary_yue": "我哋仲搵到 Google 嘅 Nest 恆溫器同一個適合口袋嘅便攜充電器嘅優惠",
+      "content_yue": "我哋仲搵到 Google 嘅 Nest 恆溫器同一個適合口袋嘅便攜充電器嘅優惠\n\n如果你喺連結度買嘢， The Verge 可能會賺到佣金。睇我哋嘅道德聲明。\n\n如果做多啲運動係你嘅新年決心，我哋最鍾意嘅一啲健身耳機， Beats Powerbeats Pro 2，已經跌到新低價。由而家到 12 月 31 號，你可以喺百思買以 $ 169.99（減 $ 80）嘅價錢買到黑色同灰色嘅型號。其他顏色亦都喺亞馬遜、百思買同目標買多10美元，同佢哋嘅黑色星期五價錢相襯。\n\n同大部分無線耳機唔同， Powerbeats Pro 2可以作為健身追蹤器嘅雙重功能。佢哋內置嘅心率感應器可以畀你用 Peloton 、 Runna 、 Open 同 Nike Run Club 等應用程式監測你嘅心率，而 Apple Fitness Plus 嘅訂閱者亦可以追蹤估計燃燒嘅卡路里。 蘋果最新嘅 AirPods Pro 提供類似嘅功能，但係 Beats 更加唔關平台事，支援 ...",
+      "key_points_yue": [
+        "我哋仲搵到 Google 嘅 Nest 恆溫器同一個適合口袋嘅便攜充電器嘅優惠",
+        "如果你喺連結度買嘢， The Verge 可能會賺到佣金。",
+        "如果做多啲運動係你嘅新年決心，我哋最鍾意嘅一啲健身耳機， Beats Powerbeats Pro 2，已經跌到新低價。"
+      ],
+      "translation_engine": "mymemory-yue"
+    },
+    {
+      "id": "21022bb6a336fa",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "title_orig": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "summary_orig": "No company has capitalized on the AI revolution more dramatically than Nvidia. Its revenue, profitability, and cash reserves have skyrocketed since the introduction of ChatGPT over four years ago — and the many competitive generative AI services that have launched since.",
+      "content_orig": "No company has capitalized on the AI revolution more dramatically than Nvidia. Its revenue, profitability, and cash reserves have skyrocketed since the introduction of ChatGPT over four years ago — and the many competitive generative AI services that have launched since.\n\nThat’s why when Nvidia found itself embroiled in crisis at the end of 2026, the reverberations extended far beyond the company itself. Nvidia’s high-performance GPUs power the most influential technology companies in the world, but its ballooning fortunes have also supplied AI startups with hefty investments that accelerate the industry’s momentum.\n\nAfter news broke of CEO Jensen Huang’s affair with a woman who the U.S. government believes is a Chinese spy, Nvidia’s seemingly invincible stock took a nose dive, declining about 40% from its peak in October to the end of 2026. But even as Huang testified in Congress this month about potentially endangering U.S. national security, Nvidia still has about a $3.4 trillion market cap.\n\nNvidia is among the busiest investors in the AI industry. According to PitchBook data, Nvidia participated in 139 investment deals in 2026, 67 venture capital deals in 2025, and 54 deals in 2024. Note that these investments exclude those made by its formal corporate VC fund, NVentures, which has also significantly increased its investment pace. (PitchBook says NVentures engaged in 30 deals in 2025, compared to just…",
+      "detail_fetched": true,
+      "source": "TechCrunch AI",
+      "source_lang": "EN",
+      "category": "AI 模型",
+      "published_at": "2026-12-30T00:05:00+08:00",
+      "is_demo": false,
+      "title_yue": "英偉達自2023年以來最大嘅初創企業賭注，由人工智能實驗室到機械人",
+      "summary_yue": "冇一間公司可以比 Nvidia 更戲劇性噉利用人工智能革命。自從四年多前推出 ChatGPT 之後，佢嘅收入、盈利能力同現金儲備都飆升咗 — 同埋自此之後推出嘅好多有競爭力嘅生成人工智能服務。",
+      "content_yue": "冇一間公司可以比 Nvidia 更戲劇性噉利用人工智能革命。自從四年多前推出 ChatGPT 之後，佢嘅收入、盈利能力同現金儲備都飆升咗 — 同埋自此之後推出嘅好多有競爭力嘅生成人工智能服務。\n\n就係因為咁，當 Nvidia 喺2026年底發現自己陷入危機嘅時候，混沌就遠遠超出咗公司本身。 Nvidia 嘅高性能 GPU 為全球最有影響力嘅科技公司提供動力，但係佢嘅財富亦都為人工智能初創公司提供咗大量投資，加速咗呢個行業嘅勢頭。\n\n喺行政總裁黃珍森同一個美國政府認為係中國間諜嘅女人發生戀情嘅消息傳出之後，英偉達嘅看似無敵嘅股票就跌咗落去，由10月嘅高峰到2026年底跌咗大約40 % 。但就算黃偉哲今個月喺國會作證話可能危及美國國家安全，英偉達仍然有大約3.4萬億美元嘅市值。\n\nNvidia 係人工智能行業最繁忙嘅投資者之一。根據 PitchBook 數據，英偉達喺2026年參與咗139個投資交易，2025年參與咗67個風險投資交易，2024年參與咗54個交易。請注意，呢啲投資唔包括佢嘅正式企業投資基金 NVentures 所作出嘅投資，而呢個基金亦都大幅加快咗佢嘅投資步伐。 （ PitchBook 話 NVentures 喺2025年有30個交易，相比之下只係 ...",
+      "key_points_yue": [
+        "冇一間公司可以比 Nvidia 更戲劇性噉利用人工智能革命。",
+        "自從四年多前推出 ChatGPT 之後，佢嘅收入、盈利能力同現金儲備都飆升咗 — 同埋自此之後推出嘅好多有競爭力嘅生成人工智能服務。",
+        "就係因為咁，當 Nvidia 喺2026年底發現自己陷入危機嘅時候，混沌就遠遠超出咗公司本身。"
+      ],
+      "translation_engine": "mymemory-yue"
+    },
+    {
+      "id": "eb38f4030a2b0e",
+      "url": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
+      "title_orig": "Wooting’s 100HE is its next full-size keyboard, coming in 2027",
+      "summary_orig": "Wooting says it’s giving its full-size Two HE keyboard ‘the update it deserves.’﻿",
+      "content_orig": "Wooting says it’s giving its full-size Two HE keyboard ‘the update it deserves.’﻿\n\nWooting is returning to full-size keyboards with the 100HE , the successor to the Wooting Two HE it launched nearly six years ago. The 100HE is slated to launch in Q3 2027 , but Wooting hasn’t announced how much it will cost yet. Its teaser video includes a glimpse at the design, which looks like a light refresh of the Wooting Two HE, with a new chassis and flat media keys above the numpad.\n\nWhen Wooting launched its last full-size keyboard, Hall effect switches were still niche, but its smaller keyboards, like the 60HE , have popularized them in the years since. The analog switches, combined with features like Wooting’s Rapid Trigger, can help speed up PC gaming performance with quicker key activation and customizable actuation and reset points. Wooting’s page for the 100HE says it will have some “bran…\n\nThis is the title for the native ad",
+      "detail_fetched": true,
+      "source": "The Verge",
+      "source_lang": "EN",
+      "category": "商業動態",
+      "published_at": "2026-12-30T00:04:50+08:00",
+      "is_demo": false,
+      "title_yue": "Wooting 嘅 100HE 係佢下一個全尺寸鍵盤，將會喺2027年推出",
+      "summary_yue": "Wooting 話佢哋畀緊佢嘅全尺寸 Two HE 鍵盤「佢應有嘅更新」",
+      "content_yue": "Wooting 話佢哋畀緊佢嘅全尺寸 Two HE 鍵盤「佢應有嘅更新」\n\nWooting 用 100HE 重返全尺寸鍵盤，呢個係佢喺近六年前推出嘅 Wooting Two HE 嘅後繼機。 100HE 預計會喺2027年第三季度推出，但係伍廷仲未公佈佢嘅價錢係幾多。佢嘅預告片包括睇吓個設計，睇落好似係 Wooting Two HE 嘅輕微刷新，仲有個新嘅底盤同埋數字鍵盤上面嘅平面媒體鍵。\n\n當 Wooting 推出佢最後一個全尺寸鍵盤嗰陣，霍爾效應開關仲係一個小眾，但係佢嘅較小型鍵盤，例如60HE，喺之後嘅幾年入面就普及咗佢哋。模擬開關，結合咗 Wooting 嘅快速觸發器等功能，可以幫助加快 PC 遊戲性能，透過更快嘅鍵啟動同可自訂嘅致動同重設點。 伍丁嘅 100HE 專頁話佢會有啲「糠 ...\n\n呢個係原生廣告嘅標題",
+      "key_points_yue": [
+        "Wooting 話佢哋畀緊佢嘅全尺寸 Two HE 鍵盤「佢應有嘅更新」",
+        "Wooting 用 100HE 重返全尺寸鍵盤，呢個係佢喺近六年前推出嘅 Wooting Two HE 嘅後繼機。",
+        "100HE 預計會喺2027年第三季度推出，但係伍廷仲未公佈佢嘅價錢係幾多。"
+      ],
+      "translation_engine": "mymemory-yue"
+    },
+    {
+      "id": "73172ccdfa3cb9",
+      "url": "https://github.com/simeronAI/marlin",
+      "title_orig": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "summary_orig": "Live Demo | Colab | Models | Benchmarks | Quick Start | Architecture | Paper 1 | Citation License : Apache-2.0 | Paper : arXiv:2612.39723 | Models : Hugging Face",
+      "content_orig": "Live Demo | Colab | Models | Benchmarks | Quick Start | Architecture | Paper 1 | Citation License : Apache-2.0 | Paper : arXiv:2612.39723 | Models : Hugging Face\n\nMarlin ( marlin-kv ) is the official PyTorch library, evaluation suite, and open-weight model family for Marlin: Recurrent KV Memory for Looped Language Models by Konstantinos Sarantinos and Gregory Sarantinos (Simeron Technologies).\n\nAll models ran inside the same zero-shot greedy No-Think evaluation setup ( temperature=0.0 , max_tokens=2048 , enable_thinking=False for baselines, B=512 bounded slots for Marlin, and native mistral_common chat formatting for Mistral 3 and Devstral 2) across GPQA Diamond ( N=198 ), MATH-500 ( N=500 ), HumanEval ( N=164 ), MBPP ( N=257 ), IFEval ( N=541 ), and LiveCodeBench v6 ( N=175 ). Gemma 4 E2B (9.4% boxed) and…\n\nMarlin-4B (2.6 GB, 11.2 s) remains the top model under 4 GB and beats all four newest Mistral sub-25B models ( Ministral 3 3B 54.8%, Ministral 3 8B 58.8%, Ministral 3 14B 62.7%, Devstral Small 2 24B 65.1%) plus Gemma 4 E2B (61.7%, 5.1B total, 3.1 GB). Larger models scoring higher overall require 2x to 3x more memory and 3.6x to 4.1x slower decode: Qwen3.5-9B (68.8%, 5.3 GB, 40.8 s), Gemma 4 E4B (69.2%, 8.0B total, 5…",
+      "hn_points": 431,
+      "hn_comments": 112,
+      "detail_fetched": true,
+      "source": "Hacker News 頭條",
+      "source_lang": "EN",
+      "category": "開發工具",
+      "published_at": "2026-12-29T23:45:09+08:00",
+      "is_demo": false,
+      "title_yue": "馬林 -4B ，2.6 GB 型號以115T/s速度擊敗米斯特拉爾24B同傑瑪12B",
+      "summary_yue": "現場示範 |可可 |模型 |基準 |快速入門 |建築 |第 1 篇論文 |引用授權：阿帕奇 -2.0 |論文： arXiv ：2612.39723 |模特兒：攬住個臉",
+      "content_yue": "現場示範 |可可 |模型 |基準 |快速入門 |建築 |第 1 篇論文 |引用授權：阿帕奇 -2.0 |論文： arXiv ：2612.39723 |模特兒：攬住個臉\n\n馬林（ marlin-kv ）係馬林嘅官方 PyTorch 庫、評估套件同開放權重模型系列：康斯坦丁諾斯 · 薩蘭蒂諾斯同格雷戈里 · 薩蘭蒂諾斯（西梅隆科技）嘅循環語言模型嘅循環 KV 記憶體。\n\n所有模型都喺同一個零射貪婪嘅無思考評估設定入面運行（溫度 = 0.0，最大代幣 = 2048，基線嘅啟用思考 = 假，馬林嘅 B = 512個有界插槽，同埋米斯特拉爾 3 同德夫斯特拉爾 2 嘅原生 mistral _ 共同聊天格式），跨 GPQ1980（ N =人類評估（ N = 164）、 MBPP （ N = 257）、 IFE 評估（ N = 541）同埋實時代碼台 v6（ N = 175）。傑瑪4 E2B （9。 4 % 盒裝）同埋 …\n\n馬林 -4B （2.6 GB ，11.2秒）仍然係4GB以下嘅頂級型號，並且擊敗咗所有四個最新嘅米斯特拉爾亞25B型號（米斯特拉爾33B54.8 % 、米尼斯特拉38B 58.8 % 、小型314B62.71 % 、德夫拉爾314B62.71 % ）加52.7 %傑瑪4 E2B （61.7 % ，總共5.1B，3.1GB）。較大嘅型號整體上得分較高，需要多2至3倍嘅記憶體，同埋3.6至4.1倍嘅解碼速度： Qwen3。 5-9B （68.8 % ，5.3GB，40.8秒），傑瑪4 E4B （69. 2 % ，總共8。0B，5⋯",
+      "key_points_yue": [
+        "現場示範 |可可 |模型 |基準 |快速入門 |建築 |第 1 篇論文 |引用授權：阿帕奇 -2.0 |論文： arXiv ：2612.39723 |模特兒：攬住個臉",
+        "馬林（ marlin-kv ）係馬林嘅官方 PyTorch 庫、評估套件同開放權重模型系列：康斯坦丁諾斯 · 薩蘭蒂諾斯同格雷戈里 · 薩蘭蒂諾斯（西梅隆科技）嘅循環語言模型嘅循環 KV 記憶體。",
+        "較大嘅型號整體上得分較高，需要多2至3倍嘅記憶體，同埋3.6至4.1倍嘅解碼速度： Qwen3。"
+      ],
+      "translation_engine": "mymemory-yue"
+    },
+    {
+      "id": "9029bbdd3760f7",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "title_orig": "AI will get cheaper to use, and pricier to build, in 2027",
+      "summary_orig": "Frontier labs and infrastructure providers are betting enormous amounts of capital on future demand for AI, yet increasingly capable open-weight models and more efficient inference could make intelligence itself increasingly cheap.",
+      "content_orig": "Frontier labs and infrastructure providers are betting enormous amounts of capital on future demand for AI, yet increasingly capable open-weight models and more efficient inference could make intelligence itself increasingly cheap.\n\nThe question in 2027 will be whether AI companies can keep growing usage without eroding the economics that justified their investments in the first place.\n\nWe’re already seeing signs that the Jevons paradox that has underpinned the entire AI boom — the idea that as a resource (e.g., AI) gets cheaper and more efficient to use, it will drive increased consumption — is starting to lose steam since that usage bump isn’t leading to a corresponding revenue bump. Since the summer, token consumption has surged 89%, but overall token spending has remained flat , due in large pa…\n\nAt the same time, the AI buildout is getting more expensive amid increased GPU prices, supply shortages, and rising interest rates from banks that are getting choosier about who they lend to. That could spell trouble for a host of neoclouds that have no other revenue to float their massive capital expenditures.",
+      "detail_fetched": true,
+      "source": "TechCrunch AI",
+      "source_lang": "EN",
+      "category": "AI 模型",
+      "published_at": "2026-12-29T23:45:00+08:00",
+      "is_demo": false,
+      "title_yue": "喺2027年，人工智能會變得更平，而且建造更貴",
+      "summary_yue": "前沿實驗室同基礎設施供應商喺未來對人工智能嘅需求上投入咗大量嘅資本，但係越嚟越有能力嘅開放權重模型同更有效率嘅推斷可能會令智能本身越嚟越平。",
+      "content_yue": "前沿實驗室同基礎設施供應商喺未來對人工智能嘅需求上投入咗大量嘅資本，但係越嚟越有能力嘅開放權重模型同更有效率嘅推斷可能會令智能本身越嚟越平。\n\n2027年嘅問題將會係人工智能公司係咪可以繼續增加使用量，而唔會侵蝕原本證明佢哋投資合理嘅經濟效益。\n\n我哋已經見到跡象，支撐整個人工智能熱潮嘅 Jevons 矛盾 — 即係隨住資源（例如人工智能）嘅使用變得更便宜同更有效率，佢會推動消費增加 — 開始失去動力，因為呢個使用量嘅增長並唔係導致相應嘅收入增長。 自夏天以來，代幣消費量急升咗89 % ，但係整體代幣支出仍然保持平穩，因為大 ...\n\n同時，由於 GPU 價格上升、供應短缺，同埋銀行對貸款畀邊個嘅利率上升，而銀行嘅利率亦都上升，人工智能嘅構建亦都越嚟越貴。噉樣可能會對一班冇其他收入去浮動佢哋大量資本支出嘅新雲嚟講係麻煩。",
+      "key_points_yue": [
+        "前沿實驗室同基礎設施供應商喺未來對人工智能嘅需求上投入咗大量嘅資本，但係越嚟越有能力嘅開放權重模型同更有效率嘅推斷可能會令智能本身越嚟越平。",
+        "2027年嘅問題將會係人工智能公司係咪可以繼續增加使用量，而唔會侵蝕原本證明佢哋投資合理嘅經濟效益。",
+        "我哋已經見到跡象，支撐整個人工智能熱潮嘅 Jevons 矛盾 — 即係隨住資源（例如人工智能）嘅使用變得更便宜同更有效率，佢會推動消費增加 — 開始失去動力，因為呢個使用量嘅增長並唔係導致相應嘅收入增長。"
+      ],
+      "translation_engine": "mymemory-yue"
+    },
+    {
+      "id": "61e898a4bad8ca",
+      "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+      "title_orig": "Google confirms hackers stole Gemini 4 AI model code in breach",
+      "summary_orig": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models.",
+      "content_orig": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models.\n\nIn a Form 8-K filing with the U.S. Securities and Exchange Commission (SEC) on Tuesday, Google's parent company, Alphabet, said the cyberattack occurred on December 24 and 25.\n\nThe attacker exploited a vulnerability involving an employee credential to breach a standalone cloud testing environment, stealing code from two publicly available AI models, Gemini 4 Hydrogen and Gemini 4 Carbon.\n\nGoogle's security teams have since blocked the attacker's access to the environment.",
+      "detail_fetched": true,
+      "source": "BleepingComputer",
+      "source_lang": "EN",
+      "category": "網絡安全",
+      "published_at": "2026-12-29T23:00:16+08:00",
+      "is_demo": false,
+      "title_yue": "谷歌證實黑客偷咗雙子座 4 AI 型號代碼，違反咗",
+      "summary_yue": "Google 披露咗一個網絡安全事件，當時有個威脅行為者破壞咗雲端測試環境，偷咗佢兩個雙子座人工智能模型嘅代碼。",
+      "content_yue": "Google 披露咗一個網絡安全事件，當時有個威脅行為者破壞咗雲端測試環境，偷咗佢兩個雙子座人工智能模型嘅代碼。\n\n喺星期二向美國證券交易委員會（ SEC ）提交嘅 8-K 表格中，谷歌嘅母公司 Alphabet 話呢次網絡攻擊發生喺12月24同25日。\n\n攻擊者利用咗一個涉及員工憑證嘅漏洞去破壞獨立嘅雲端測試環境，偷取咗兩個公開嘅 AI 型號 Gemini 4 Hydrogen 同 Gemini 4 Carbon 嘅代碼。\n\n之後 Google 嘅安全團隊就阻止咗攻擊者存取環境。",
+      "key_points_yue": [
+        "Google 披露咗一個網絡安全事件，當時有個威脅行為者破壞咗雲端測試環境，偷咗佢兩個雙子座人工智能模型嘅代碼。",
+        "喺星期二向美國證券交易委員會（ SEC ）提交嘅 8-K 表格中，谷歌嘅母公司 Alphabet 話呢次網絡攻擊發生喺12月24同25日。",
+        "攻擊者利用咗一個涉及員工憑證嘅漏洞去破壞獨立嘅雲端測試環境，偷取咗兩個公開嘅 AI 型號 Gemini 4 Hydrogen 同 Gemini 4 Carbon 嘅代碼。"
+      ],
+      "translation_engine": "google-yue"
+    },
+    {
+      "id": "2f3dff4861db88",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+      "title_orig": "Hidden Claude Code data collector used on less than 10% of users",
+      "summary_orig": "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test.",
+      "content_orig": "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test.\n\nOlder versions of the AI app still contain the scanning code, although it is inactive. Users are recommended to update to the latest version of Claude Code to eliminate the inactive code.\n\nAccording to the AI giant, the data collection module was part of a fraud-prevention experiment that ran between December 15 and 27. The company says it affected less than 10% of users on Free, Pro, Max, and Ultra plans.\n\nThe scanner, named Umber Finch (umber-finch.bin), was present in Claude Desktop for Windows and macOS in encrypted form and was discovered by a Chinese software developer .",
+      "detail_fetched": true,
+      "source": "BleepingComputer",
+      "source_lang": "EN",
+      "category": "網絡安全",
+      "published_at": "2026-12-29T22:43:10+08:00",
+      "is_demo": false,
+      "title_yue": "隱藏嘅克勞德代碼數據收集器用喺少過10 % 嘅用戶身上",
+      "summary_yue": "Anthropic 證實佢哋移除咗 Claude Desktop 入面嘅裝置指紋機制，同埋刪除緊測試期間收集嘅所有數據。",
+      "content_yue": "Anthropic 證實佢哋移除咗 Claude Desktop 入面嘅裝置指紋機制，同埋刪除緊測試期間收集嘅所有數據。\n\n舊版本嘅 AI 應用程式仍然包含掃描碼，雖然佢係閒置狀態。建議用戶更新到最新版本嘅 Claude Code ，以消除閒置代碼。\n\n根據呢個人工智能巨頭嘅講法，呢個數據收集模組係喺12月15至27號期間進行嘅防止欺詐實驗嘅一部分。公司話呢個模組影響咗唔夠10 % 嘅 Free 、 Pro 、 Max 同 Ultra 計劃嘅用戶。\n\n呢個掃描器名為 Umber Finch （ umber-finch . bin ），以加密形式存在於 Windows 同 macOS 版克勞德桌面，係由一個中國軟件開發人員發現嘅。",
+      "key_points_yue": [
+        "Anthropic 證實佢哋移除咗 Claude Desktop 入面嘅裝置指紋機制，同埋刪除緊測試期間收集嘅所有數據。",
+        "舊版本嘅 AI 應用程式仍然包含掃描碼，雖然佢係閒置狀態。",
+        "建議用戶更新到最新版本嘅 Claude Code ，以消除閒置代碼。"
+      ],
+      "translation_engine": "google-yue"
+    },
+    {
+      "id": "e37a7ef576f088",
+      "url": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
+      "title_orig": "1700 rave tapes uploaded to the Internet Archive",
+      "summary_orig": "Hacker News discussion (329 points, 109 comments).",
+      "content_orig": "Hacker News discussion (329 points, 109 comments).",
+      "hn_points": 329,
+      "hn_comments": 109,
+      "detail_fetched": false,
+      "source": "Hacker News 頭條",
+      "source_lang": "EN",
+      "category": "開發工具",
+      "published_at": "2026-12-29T22:34:50+08:00",
+      "is_demo": false,
+      "title_yue": "1700張狂歡錄音帶上載到互聯網檔案館",
+      "summary_yue": "黑客新聞討論（329點，109個留言）。",
+      "content_yue": "黑客新聞討論（329點，109個留言）。",
+      "key_points_yue": [],
+      "translation_engine": "mymemory-yue"
+    },
+    {
+      "id": "06faff96d109c1",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "title_orig": "Unauthorized exfiltration from a testing environment",
+      "summary_orig": "https://www.theguardian.com/technology/2026/dec/29/google-sa... https://www.nytimes.com/2026/12/29/technology/google-attacke...",
+      "content_orig": "https://www.theguardian.com/technology/2026/dec/29/google-sa... https://www.nytimes.com/2026/12/29/technology/google-attacke...",
+      "hn_points": 1496,
+      "hn_comments": 744,
+      "detail_fetched": true,
+      "source": "Hacker News 頭條",
+      "source_lang": "EN",
+      "category": "開發工具",
+      "published_at": "2026-12-29T22:16:35+08:00",
+      "is_demo": false,
+      "title_yue": "未經授權嘅測試環境滲透",
+      "summary_yue": "2026/12/29/谷歌-sa...",
+      "content_yue": "2026/12/29/谷歌-sa...",
+      "key_points_yue": [
+        "2026/12/29/谷歌-sa..."
+      ],
+      "translation_engine": "mymemory-yue"
+    },
+    {
+      "id": "61143574474330",
+      "url": "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review",
+      "title_orig": "The Aeon Pro is an elite controller for the gamer who has everything else",
+      "summary_orig": "SteelSeries’ ultra-premium gamepad nails the essentials, but its ambitious feature set comes at a cost.",
+      "content_orig": "SteelSeries’ ultra-premium gamepad nails the essentials, but its ambitious feature set comes at a cost.\n\nIf you buy something from a link, The Verge may earn a commission. See our ethics statement.\n\nSteelSeries has spent the last few years focused on high-end gaming audio, so the Aeon Pro came as a bit of a surprise when it was announced in September. The controller nails the fundamentals, though, especially for a company that hasn’t released one in some time. The buttons, joysticks, and triggers are excellent, and there are features you won’t find on most other Xbox / PC controllers, including swappable batter…\n\nThe luxe build quality and cutting-edge features that have come to define the most premium SteelSeries headsets are carried through to the Aeon Pro; however, at $259.99, I feel like those extra dollars go further on the headsets than they do here. Plus, some of the additions are so new that their tradeoffs may outweigh their benefits.",
+      "detail_fetched": true,
+      "source": "The Verge",
+      "source_lang": "EN",
+      "category": "商業動態",
+      "published_at": "2026-12-29T22:00:00+08:00",
+      "is_demo": false,
+      "title_yue": "Aeon Pro 係一個精英控制器，適合擁有其他所有嘢嘅玩家",
+      "summary_yue": "SteelSeries 嘅超高級遊戲手柄係必要嘅，但係佢嘅雄心勃勃嘅功能集係要付出代價嘅。",
+      "content_yue": "SteelSeries 嘅超高級遊戲手柄係必要嘅，但係佢嘅雄心勃勃嘅功能集係要付出代價嘅。\n\n如果你喺連結度買嘢， The Verge 可能會賺到佣金。睇我哋嘅道德聲明。\n\nSteelSeries 過去幾年都係專注於高端遊戲音響，所以 Aeon Pro 喺九月發佈嗰陣有啲驚喜。不過，控制器係基本嘅，尤其係對於一間好耐冇發佈過嘅公司嚟講。掣、操縱桿同觸發器都好出色，仲有啲功能係你喺大部分其他 Xbox / PC 控制器上面搵唔到嘅，包括可換電池⋯\n\n豪華嘅組裝質素同尖端功能，係定義最高級嘅 SteelSeries 耳機，而呢啲功能亦都帶到去 Aeon Pro ；不過，以 $ 259.99嘅價錢，我覺得嗰啲額外嘅錢喺耳機上面比起佢哋喺呢度嘅價錢更遠。加上，有啲新增嘅嘢係咁新，佢哋嘅折衷可能會大過佢哋嘅好處。",
+      "key_points_yue": [
+        "SteelSeries 嘅超高級遊戲手柄係必要嘅，但係佢嘅雄心勃勃嘅功能集係要付出代價嘅。",
+        "如果你喺連結度買嘢， The Verge 可能會賺到佣金。",
+        "SteelSeries 過去幾年都係專注於高端遊戲音響，所以 Aeon Pro 喺九月發佈嗰陣有啲驚喜。"
+      ],
+      "translation_engine": "google-yue"
+    },
+    {
+      "id": "34a2a7d0fa9c1b",
+      "url": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
+      "title_orig": "A new app tries to redefine your relationship with phone calls",
+      "summary_orig": "Catch aims to help you find time to chat with the people you care about.",
+      "content_orig": "Catch aims to help you find time to chat with the people you care about.\n\nEvery new app or startup says they’ll improve your life in some way; Catch is the rare service that sounds like it actually might. It’s a phone dialer app from one of the cofounders of Clicks, and it’s designed to help you find more time for calls with the people you care about. Sounds suspiciously wholesome, right?\n\nCatch helps you find pockets of time throughout your day when you’d be open to a phone call, like when you’re in the car or on a walk. During those chunks of time, you can indicate in the app that you’re available for a phone call. Catch will indicate your availability to whichever group of contacts you choose. They’ll know it’s a good time to talk, and you can provide a little more context with a status message not…\n\nYou can manually set yourself as available or have Catch automatically set your availability based on your calendar or activity. There’s a surprisingly deep feature set, too — group calling, the ability to request a catch-up with someone in your contacts, and the option to automatically start a call when two people who want to catch up both become available. The idea is to make it as frictionless as possible to star…",
+      "detail_fetched": true,
+      "source": "The Verge",
+      "source_lang": "EN",
+      "category": "商業動態",
+      "published_at": "2026-12-29T22:00:00+08:00",
+      "is_demo": false,
+      "title_yue": "有個新嘅應用程式會嘗試重新定義你同電話嘅關係",
+      "summary_yue": "Catch 旨在幫你搵到時間同你關心嘅人傾偈。",
+      "content_yue": "Catch 旨在幫你搵到時間同你關心嘅人傾偈。\n\n每個新嘅應用程式或者初創公司都話佢哋會以某種方式改善你嘅生活； Catch 係一個難得嘅服務，聽落好似實際上係咁。呢個係 Clicks 其中一位聯合創辦人嘅電話撥號應用程式，旨在幫你搵到更多時間同你關心嘅人打電話。聽落好似好健康，係咪？\n\nCatch 可以幫你喺一日入面搵到時間，等你可以接聽電話，例如喺車入面或者散步嘅時候。喺呢段時間，你可以喺應用程式入面表示你可以打電話。 Catch 會顯示你可以用嚟做任何你揀嘅聯絡人群組。佢哋會知道呢個係傾偈嘅好時機，而你可以用狀態訊息提供更多背景資料，而唔係 ...\n\n你可以手動將自己設定為可用，或者畀 Catch 根據你嘅日曆或者活動自動設定你嘅可用性。仲有一個出奇地深入嘅功能集 — 群組通話、可以要求同你聯絡人入面嘅某人聯絡，同埋當兩個想同佢哋聯絡嘅人可用嗰陣自動開始通話嘅選項。個諗法係令到佢可以盡量冇摩擦去星 ...",
+      "key_points_yue": [
+        "Catch 旨在幫你搵到時間同你關心嘅人傾偈。",
+        "每個新嘅應用程式或者初創公司都話佢哋會以某種方式改善你嘅生活；",
+        "Catch 係一個難得嘅服務，聽落好似實際上係咁。"
+      ],
+      "translation_engine": "google-yue"
+    },
+    {
+      "id": "37b7c787d55b20",
+      "url": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
+      "title_orig": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
+      "summary_orig": "It’s been a tumultuous year for health in the US, with the news often feeling consumed by the realities of having an anti-vaccine activist with no medical or scientific background as the country’s top health official.",
+      "content_orig": "It’s been a tumultuous year for health in the US, with the news often feeling consumed by the realities of having an anti-vaccine activist with no medical or scientific background as the country’s top health official.\n\nThe year began with the US officially withdrawing from the World Health Organization. Although the Trump administration had effectively severed ties by then, it was still a dark milestone. The US has increasingly isolated itself from global health and withdrawn lifesaving aid around the world. Infectious threats, meanwhile, continue to disregard trifling borders and politics.\n\nAs the year progressed, anti-science and anti-vaccine forces only seemed to escalate as the Trump administration and Health Secretary Robert F. Kennedy Jr. continued to dismantle and thwart the government’s public health, research, and medical capabilities. Still, despite slashed funding and political interference, biomedical researchers trudged on, producing advances that offer hope and a sense of normalcy.\n\nHere are some things—the good and the bad—from 2026 that we’ll be watching as the calendar flips to 2027:",
+      "detail_fetched": true,
+      "source": "Ars Technica",
+      "source_lang": "EN",
+      "category": "硬件晶片",
+      "published_at": "2026-12-29T21:00:18+08:00",
+      "is_demo": false,
+      "title_yue": "喺同 RFK Jr. 一齊過咗殘酷嘅一年之後，喺2027年睇吓健康新聞。",
+      "summary_yue": "呢一年對美國嘅健康嚟講係動盪嘅一年，新聞經常會被一個冇醫學或科學背景嘅反疫苗活動家擔任美國最高衛生官員嘅現實所消耗。",
+      "content_yue": "呢一年對美國嘅健康嚟講係動盪嘅一年，新聞經常會被一個冇醫學或科學背景嘅反疫苗活動家擔任美國最高衛生官員嘅現實所消耗。\n\n一年開始，美國正式退出世界衛生組織。雖然到時特朗普政府已經有效斷絕關係，但係呢個仍然係一個黑暗嘅里程碑。美國越嚟越同全球健康隔離，喺世界各地撤回救生援助。同時，傳染性威脅仍然無視微不足道嘅邊界同政治。\n\n隨住年份嘅推移，反科學同反疫苗嘅勢力似乎只係升級，因為特朗普政府同衛生部長小肯尼迪繼續拆解同挫折政府嘅公共衛生、研究同醫療能力。不過，儘管資金被減少同政治干預，生物醫學研究人員仍然努力前進，取得咗令人希望同正常感嘅進步。\n\n以下係一啲好同壞嘅嘢，由2026年開始，我哋會喺日曆翻轉到2027年嗰陣睇住：",
+      "key_points_yue": [
+        "呢一年對美國嘅健康嚟講係動盪嘅一年，新聞經常會被一個冇醫學或科學背景嘅反疫苗活動家擔任美國最高衛生官員嘅現實所消耗。",
+        "一年開始，美國正式退出世界衛生組織。",
+        "雖然到時特朗普政府已經有效斷絕關係，但係呢個仍然係一個黑暗嘅里程碑。"
+      ],
+      "translation_engine": "google-yue"
+    },
+    {
+      "id": "384c237ec41435",
+      "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+      "title_orig": "Red Hat takes Ansible Galaxy offline following security breach",
+      "summary_orig": "Red Hat has taken its Ansible Galaxy public registry offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend .",
+      "content_orig": "Red Hat has taken its Ansible Galaxy public registry offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend .\n\nAnsible Galaxy is a community hub with hundreds of millions of downloads each month, where developers share automation roles and collections for Ansible, an open-source tool that helps automate tasks across server and cloud infrastructure.\n\nThe platform has been offline since Lava's December 26 report that attackers exploited a zero-day flaw in Ansible Galaxy's import worker on December 7 to compromise its production infrastructure.\n\n\"An active investigation of the matter has activated incident response procedures. Containment measures (including taking the site offline, credential rotation and invalidation of all Galaxy sessions) have been implemented to reduce risk while forensic analysis, remediation, and validation activities continue,\" a member of the Ansible community team says in a Monday security notice .",
+      "detail_fetched": true,
+      "source": "BleepingComputer",
+      "source_lang": "EN",
+      "category": "網絡安全",
+      "published_at": "2026-12-29T20:28:42+08:00",
+      "is_demo": false,
+      "title_yue": "紅帽因為安全漏洞而令 Ansible Galaxy 離線",
+      "summary_yue": "紅帽喺調查網絡安全公司 Lava 喺週末報告嘅安全漏洞嗰陣，已經將佢嘅 Ansible Galaxy 公開註冊處離線。",
+      "content_yue": "紅帽喺調查網絡安全公司 Lava 喺週末報告嘅安全漏洞嗰陣，已經將佢嘅 Ansible Galaxy 公開註冊處離線。\n\nAnsible Galaxy 係一個社群中心，每個月都有幾千萬次下載，開發人員會喺呢度分享 Ansible 嘅自動化角色同集合，呢個係一個開放源碼工具，可以幫助跨伺服器同雲端基礎架構自動化任務。\n\n自從 Lava 喺12月26號報告攻擊者喺12月7號利用 Ansible Galaxy 嘅進口工人嘅零日缺陷嚟損害佢嘅生產基礎設施之後，呢個平台就一直離線。\n\n「積極調查呢件事已經啟動咗事件應變程序。已經實施咗封鎖措施（包括將個網站離線、憑證輪流同埋將所有 Galaxy 會議無效），以降低風險，同時法醫分析、補救同驗證活動繼續進行。」 Ansible 社區團隊成員喺星期一嘅安全通知中表示。",
+      "key_points_yue": [
+        "紅帽喺調查網絡安全公司 Lava 喺週末報告嘅安全漏洞嗰陣，已經將佢嘅 Ansible Galaxy 公開註冊處離線。",
+        "Ansible Galaxy 係一個社群中心，每個月都有幾千萬次下載，開發人員會喺呢度分享 Ansible 嘅自動化角色同集合，呢個係一個開放源碼工具，可以幫助跨伺服器同雲端基礎架構自動化任務。",
+        "自從 Lava 喺12月26號報告攻擊者喺12月7號利用 Ansible Galaxy 嘅進口工人嘅零日缺陷嚟損害佢嘅生產基礎設施之後，呢個平台就一直離線。"
+      ],
+      "translation_engine": "google-yue"
+    },
+    {
+      "id": "197790bfb527e3",
+      "url": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
+      "title_orig": "Film Technica: Our top picks for the best films of 2026",
+      "summary_orig": "Editor’s note: Although we’ve done our best to avoid spoiling anything too major, please note this list does include a few specific references that some might consider spoiler-y.",
+      "content_orig": "Editor’s note: Although we’ve done our best to avoid spoiling anything too major, please note this list does include a few specific references that some might consider spoiler-y.\n\nCinephiles have a lot of genres to choose from in our list of the best films of 2026: comedy, drama, rom-com, biopic, documentary, superhero blockbuster, sci-fi, dystopian satire, animated fantasy, historical epic, and a generous serving of horror.\n\nThe entities that produced the films are equally diverse. Sure, heavy-hitter studios Sony, Warner Bros., and Universal each have two entries, as does Amazon MGM Studios, while Netflix snagged one entry for good measure. But if there’s a noticeable trend in this year’s list, it’s the dominance of smaller, independent production companies—especially A24, which got four entries.\n\nThe 14-year-old production company has had a string of critically acclaimed hits in recent years, even sweeping all the main Oscar categories in 2023. A24 built its reputation producing influential, innovative, auteur-driven arthouse fare, yet it earned the ire of its fanbase earlier this year when it signed a $75 million “research partnership” deal with Google to use DeepMind to develop AI tools for filmmaking. We’…",
+      "detail_fetched": true,
+      "source": "Ars Technica",
+      "source_lang": "EN",
+      "category": "硬件晶片",
+      "published_at": "2026-12-29T20:00:15+08:00",
+      "is_demo": false,
+      "title_yue": "電影技術：我哋揀選嘅2026年最佳電影",
+      "summary_yue": "編輯留言：雖然我哋已經盡力避免劇透任何太重要嘅嘢，但請注意呢個清單確實包括咗幾個特定嘅參考資料，有啲人可能會認為係劇透。",
+      "content_yue": "編輯留言：雖然我哋已經盡力避免劇透任何太重要嘅嘢，但請注意呢個清單確實包括咗幾個特定嘅參考資料，有啲人可能會認為係劇透。\n\n喺我哋嘅2026年最佳電影名單入面，愛影迷有好多類型可以揀：喜劇、劇情片、浪漫喜劇、傳記電影、紀錄片、超級英雄大片、科幻片、反烏托邦諷刺片、動畫奇幻、歷史史詩，同埋大量嘅恐怖片。\n\n製作呢啲電影嘅實體同樣咁多元化。當然，重打電影公司索尼、華納兄弟同環球都有兩個作品，亞馬遜美孚影城亦都係咁，而 Netflix 就搶咗一個作品。但如果今年嘅名單有一個明顯嘅趨勢，就係較小型、獨立嘅製作公司嘅主導地位 — — 尤其係 A24，佢有四個入圍。\n\n呢間已經有14年歷史嘅製作公司近年有一連串嘅熱門作品，甚至喺2023年橫掃所有主要嘅奧斯卡類別。 A24建立咗佢嘅名聲，製作有影響力、創新、作者驅動嘅藝術電影，但係佢喺今年初同 Google 簽署咗一份價值 7,500 萬美元嘅「研究合作夥伴關係」協議，同 Google 合作開發 DeepMind 嘅電影工具，令到佢嘅粉絲群憤怒。我哋'…",
+      "key_points_yue": [
+        "編輯留言：雖然我哋已經盡力避免劇透任何太重要嘅嘢，但請注意呢個清單確實包括咗幾個特定嘅參考資料，有啲人可能會認為係劇透。",
+        "喺我哋嘅2026年最佳電影名單入面，愛影迷有好多類型可以揀：喜劇、劇情片、浪漫喜劇、傳記電影、紀錄片、超級英雄大片、科幻片、反烏托邦諷刺片、動畫奇幻、歷史史詩，同埋大量嘅恐怖片。",
+        "當然，重打電影公司索尼、華納兄弟同環球都有兩個作品，亞馬遜美孚影城亦都係咁，而 Netflix 就搶咗一個作品。"
+      ],
+      "translation_engine": "google-yue"
+    },
+    {
+      "id": "03065ba63c12c4",
+      "url": "https://github.com/constantterm/gln",
+      "title_orig": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
+      "summary_orig": "https://www.scientificamerican.com/article/was-maths-grand-u...",
+      "content_orig": "https://www.scientificamerican.com/article/was-maths-grand-u...",
+      "hn_points": 285,
+      "hn_comments": 197,
+      "detail_fetched": true,
+      "source": "Hacker News 頭條",
+      "source_lang": "EN",
+      "category": "開發工具",
+      "published_at": "2026-12-29T19:58:22+08:00",
+      "is_demo": false,
+      "title_yue": "數字場上嘅 GL_n 嘅朗蘭德互惠同埋大黎曼假設",
+      "summary_yue": "https : / / www . 科學美國人 . com / 文章 / 係 - 數學 - 大 -",
+      "content_yue": "https : / / www . 科學美國人 . com / 文章 / 係 - 數學 - 大 -",
+      "key_points_yue": [
+        "https : / / www . 科學美國人 . com / 文章 / 係 - 數學 - 大"
+      ],
+      "translation_engine": "mymemory-yue"
+    },
+    {
+      "id": "fe7b3f1f8ddcde",
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "title_orig": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "summary_orig": "Sony Interactive Entertainment has updated its PlayStation Privacy Policy to say it may use players' personal information to develop and train artificial intelligence and machine learning models. The revised policy, listed as Version 10 (08.2026), went into effect on September 29, 2026. Sony only started notifying players in late December",
+      "content_orig": "Sony Interactive Entertainment has updated its PlayStation Privacy Policy to say it may use players' personal information to develop and train artificial intelligence and machine learning models. The revised policy, listed as Version 10 (08.2026), went into effect on September 29, 2026. Sony only started notifying players in late December, sending out its \"Global Privacy Policy Update\" email nearly three months afte…\n\nThose changes also merge PlayStation's older region-specific privacy policies into a single global document, keeping extra country-specific details only where local laws require them. Until now, none of those versions mentioned AI. Archived copies reviewed by Inven Global show that Sony's previous US policy from March 2026 only covered developing and optimizing user interfaces or game performance, and earlier UK and…\n\nThe updated wording does not specify which player data can be used for training. Instead, it only refers to personal information, a category that on PlayStation covers voice and text messages (including their content), recorded support calls, user-generated content, gameplay recordings, in-game actions, and error screenshots or videos. Consoles can also save offline session data locally and upload it the next time t…",
+      "hn_points": 688,
+      "hn_comments": 389,
+      "detail_fetched": true,
+      "source": "Hacker News (AI)",
+      "source_lang": "EN",
+      "category": "AI 模型",
+      "published_at": "2026-12-29T19:37:46+08:00",
+      "is_demo": false,
+      "title_yue": "索尼更新咗 PlayStation 私隱政策，加入咗用戶唔可以選擇退出嘅人工智能規則",
+      "summary_yue": "索尼互動娛樂更新咗佢嘅 PlayStation 私隱政策，話可能會用玩家嘅個人資料去開發同訓練人工智能同機器學習模型。修訂後嘅政策，列為第10版（2026年08月），喺2026年9月29日生效。 索尼喺12月底先開始通知玩家，喺近三個月後發送咗佢嘅「全球私隱政策更新」電郵⋯",
+      "content_yue": "索尼互動娛樂更新咗佢嘅 PlayStation 私隱政策，話可能會用玩家嘅個人資料去開發同訓練人工智能同機器學習模型。修訂後嘅政策，列為第10版（2026年08月），喺2026年9月29日生效。 索尼喺12月底先開始通知玩家，喺近三個月後發送咗佢嘅「全球私隱政策更新」電郵⋯\n\n呢啲變動亦都將 PlayStation 嘅舊版特定地區私隱權政策合併成一份全球文件，只會喺當地法律要求嘅地方保留額外嘅特定國家 / 地區詳情。到而家為止，嗰啲版本都冇提到 AI 。 Inven Global 審查嘅封存副本顯示，索尼之前嘅美國政策由 2026 年 3 月開始只係涵蓋開發同優化用戶介面或遊戲性能，而早前英國同 ...\n\n更新咗嘅字眼冇指明邊啲球員資料可以用嚟訓練。相反，佢只係指個人資料，呢個類別喺 PlayStation 上面包括語音同短訊（包括佢哋嘅內容）、錄音支援電話、用戶自行產生嘅內容、遊戲錄音、遊戲內動作同埋錯誤螢幕截圖或者影片。 控制台亦可以喺本機儲存離線工作階段資料，然後下次上載⋯",
+      "key_points_yue": [
+        "索尼互動娛樂更新咗佢嘅 PlayStation 私隱政策，話可能會用玩家嘅個人資料去開發同訓練人工智能同機器學習模型。",
+        "修訂後嘅政策，列為第10版（2026年08月），喺2026年9月29日生效。",
+        "索尼喺12月底先開始通知玩家，喺近三個月後發送咗佢嘅「全球私隱政策更新」電郵⋯"
+      ],
+      "translation_engine": "mymemory-yue"
+    },
     {
       "id": "f1b4936fcbbad5",
       "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
@@ -62,7 +944,7 @@
       "title_orig": "Humane이 Ai Pin 출시 몇 달 전 손바닥 터치를 포기한 이유",
       "summary_orig": "Humane은 손바닥에 레이저로 키보드를 비춰 글자를 입력하는 방식까지 시험했지만, Ai Pin 출시 몇 달 전 손바닥 터치를 포기함 손가락 위치를 정밀하게 인식하기 어려워 손바닥 위에서 구슬을 굴리듯 손을 기울이는 방식 으로 바꿨지만, 끝내 감도를 제대로 맞추지 못함 시계 크기의 기기에 스마트폰 한 대분의 전자 부품을 넣자 온도 변화만으로도 본체 터치패드가 오작동했고, 출하 시점에도 발열과 느린 반응, 사용성 문제가 남아 있었음 하드웨어는 양산을 시작하면 다음 버전까지 설계의 전제를 바꿀 수 없으므로 최대한 일찍 실제 …",
       "content_orig": "Humane은 손바닥에 레이저로 키보드를 비춰 글자를 입력하는 방식까지 시험했지만, Ai Pin 출시 몇 달 전 손바닥 터치를 포기함 손가락 위치를 정밀하게 인식하기 어려워 손바닥 위에서 구슬을 굴리듯 손을 기울이는 방식 으로 바꿨지만, 끝내 감도를 제대로 맞추지 못함 시계 크기의 기기에 스마트폰 한 대분의 전자 부품을 넣자 온도 변화만으로도 본체 터치패드가 오작동했고, 출하 시점에도 발열과 느린 반응, 사용성 문제가 남아 있었음 하드웨어는 양산을 시작하면 다음 버전까지 설계의 전제를 바꿀 수 없으므로 최대한 일찍 실제 …",
-      "detail_fetched": false,
+      "detail_fetched": true,
       "source": "GeekNews Korea",
       "source_lang": "KO",
       "category": "開發工具",
@@ -228,6 +1110,72 @@
         "原始源碼係喺1988年莫里斯蟲案嘅試驗材料嘅磁帶副本中發現嘅。",
         "喺大約300個恢復嘅檔案當中，有六個備份顯示咗個蠕蟲嘅開發過程，而原始源碼同二進制檔案亦都發佈咗去互聯網檔案館。",
         "到而家為止，常見嘅解釋係互聯網癱瘓，因為每七個蟲複製品中，有一個係冇檢查過有冇現有嘅感染。"
+      ],
+      "translation_engine": "google-yue"
+    },
+    {
+      "id": "7761d6cf0efd3a",
+      "url": "https://www.ithome.com.tw/news/181785",
+      "title_orig": "美國懷俄明州接連遭網攻宣布進入緊急狀態，證實部分個資遭竊",
+      "summary_orig": "Dough4872／Wikimedia Commons（裁切、縮放） CC BY-SA 4.0",
+      "content_orig": "Dough4872／Wikimedia Commons（裁切、縮放） CC BY-SA 4.0\n\n美國懷俄明州12月接連發生4起資安事件，州長Mark Gordon於當地時間12月28日簽署 行政命令 ，宣布進入緊急狀態，動員國民兵協助應變，並證實部分民眾與州政府員工的個資遭竊。州政府研判，最近兩起網攻都有AI輔助的跡象，攻擊者還試圖竊取伺服器的加密金鑰。\n\n懷俄明州政府資訊長Jeff Clines在28日的記者會上指出，個資外洩主要與12月25日凌晨2時發生的網攻有關，州政府仍在調查遭竊的資料類型及受影響人數，將個別通知當事人。資安團隊目前尚未發現攻擊者部署勒索軟體。\n\n在12月8日前後，懷俄明州政府財務系統服務商CGI就因資料中心出現可疑活動，暫時關閉系統，影響州政府財務作業。12月9日前後，州政府又透過資安業者CrowdStrike接獲通報，得知有駭客大規模利用漏洞發動攻擊，波及州政府部分伺服器。",
+      "detail_fetched": true,
+      "source": "iThome",
+      "source_lang": "ZH",
+      "category": "開源",
+      "published_at": "2026-12-29T15:12:27+08:00",
+      "is_demo": false,
+      "title_yue": "美國懷俄明州接連遭網攻宣布進入緊急狀態，證實部分個資遭竊",
+      "summary_yue": "Dough4872/維基媒體共享（裁切、縮放） CC BY-SA 4.0",
+      "content_yue": "Dough4872/維基媒體共享（裁切、縮放） CC BY-SA 4.0\n\n美國懷俄明州12月連續發生4起資安事件，州長 Mark Gordon 喺當地時間12月28日簽署行政命令，宣布進入緊急狀態，動員國民兵協助應變，並證實部分民眾同州政府員工嘅個資遭竊。州政府研判，最近兩起網攻都有 AI 輔助嘅跡象，攻擊者仲試圖竊取伺服器嘅加密金鑰。\n\n懷俄明州政府資訊長 Jeff Clines 喺28日嘅記者會上指出，個資外洩主要同12月25日凌晨2點發生嘅網攻有關，州政府仍然調查緊遭竊嘅資料類型及受影響人數，將個別通知當事人。資安團隊目前仲未發現攻擊者部署勒索軟件。\n\n喺12月8日前後，懷俄明州政府財務系統服務商 CGI 就因為資料中心出現可疑活動，暫時關閉系統，影響州政府財務作業。 12月9日前後，州政府又透過資安業者 CrowdStrike 接獲通報，得知有駭客大規模利用漏洞發動攻擊，波及州政府部分伺服器。",
+      "key_points_yue": [
+        "Dough4872/維基媒體共享（裁切、縮放） CC BY-SA 4.0",
+        "美國懷俄明州12月連續發生4起資安事件，州長 Mark Gordon 喺當地時間12月28日簽署行政命令，宣布進入緊急狀態，動員國民兵協助應變，並證實部分民眾同州政府員工嘅個資遭竊。",
+        "州政府研判，最近兩起網攻都有 AI 輔助嘅跡象，攻擊者仲試圖竊取伺服器嘅加密金鑰。"
+      ],
+      "translation_engine": "google-yue"
+    },
+    {
+      "id": "cce4b9f21e5d81",
+      "url": "https://www.ithome.com.tw/news/181782",
+      "title_orig": "Mistral Vibe沙箱遭未授權存取，使用者原始碼與存取憑證恐外洩",
+      "summary_orig": "法國AI業者Mistral AI於12月24日 通知受影響的使用者 ，旗下AI程式開發工具Vibe Code與工作助理Vibe Work使用的部分雲端沙箱遭到未授權存取，使用者的原始碼、上傳檔案及工作紀錄可能外洩。該公司建議受影響的使用者撤銷並更換可能曾存放於沙箱中的存取憑證，並檢查帳號有無異常活動。",
+      "content_orig": "法國AI業者Mistral AI於12月24日 通知受影響的使用者 ，旗下AI程式開發工具Vibe Code與工作助理Vibe Work使用的部分雲端沙箱遭到未授權存取，使用者的原始碼、上傳檔案及工作紀錄可能外洩。該公司建議受影響的使用者撤銷並更換可能曾存放於沙箱中的存取憑證，並檢查帳號有無異常活動。\n\nMistral AI調查發現，身分不明的第三方存取了少數於11月3日及4日建立的Vibe沙箱，受影響的範圍僅限於攻擊發生時仍在運作的沙箱。使用者在11月4日之後提供給Vibe的資訊均未受影響。\n\n沙箱是Mistral AI在雲端提供的臨時工作環境，各自獨立運作，Vibe Code與Vibe Work部分功能需要在沙箱內執行任務，待使用者結束工作階段後，系統便會刪除沙箱。\n\n沙箱內可能存有從GitHub儲存庫複製的原始碼、使用者上傳的檔案，以及使用者與Vibe互動的內容和歷史紀錄。Mistral AI無法確認各個沙箱當時存有哪些資料，也無法確認攻擊者實際複製了哪些內容。",
+      "detail_fetched": true,
+      "source": "iThome",
+      "source_lang": "ZH",
+      "category": "開源",
+      "published_at": "2026-12-29T15:12:16+08:00",
+      "is_demo": false,
+      "title_yue": "Mistral Vibe 沙箱遭未授權存取，使用者原始碼同存取憑證恐外洩",
+      "summary_yue": "法國 AI 業者 Mistral AI 於12月24日通知受影響嘅使用者，旗下 AI 程式開發工具 Vibe Code 同工作助理 Vibe Work 使用嘅部分雲端沙箱遭到未授權存取，使用者嘅原始碼、上傳檔案及工作紀錄可能外洩。該公司建議受影響嘅使用者撤銷同埋更換可能曾經存放喺沙箱入面嘅存取憑證，同埋檢查帳號有冇異常活動。",
+      "content_yue": "法國 AI 業者 Mistral AI 於12月24日通知受影響嘅使用者，旗下 AI 程式開發工具 Vibe Code 同工作助理 Vibe Work 使用嘅部分雲端沙箱遭到未授權存取，使用者嘅原始碼、上傳檔案及工作紀錄可能外洩。該公司建議受影響嘅使用者撤銷同埋更換可能曾經存放喺沙箱入面嘅存取憑證，同埋檢查帳號有冇異常活動。\n\nMistral AI 調查發現，身分唔明嘅第三方存取咗少數喺11月3日及4日建立嘅 Vibe 沙箱，受影響嘅範圍只限於攻擊發生時仍然運作嘅沙箱。使用者喺11月4日之後提供畀 Vibe 嘅資訊都未受影響。\n\n沙箱係 Mistral AI 喺雲端提供嘅臨時工作環境，各自獨立運作， Vibe Code 同 Vibe Work 部分功能需要喺沙箱內執行任務，待使用者結束工作階段後，系統就會刪除沙箱。\n\n沙箱內可能存在從 GitHub 儲存庫複製嘅原始碼、使用者上傳嘅檔案，以及使用者同 Vibe 互動嘅內容同歷史記錄。 Mistral AI 無法確認各個沙箱當時存有咩資料，亦無法確認攻擊者實際複製咗啲咩內容。",
+      "key_points_yue": [
+        "法國 AI 業者 Mistral AI 於12月24日通知受影響嘅使用者，旗下 AI 程式開發工具 Vibe Code 同工作助理 Vibe Work 使用嘅部分雲端沙箱遭到未授權存取，使用者嘅原始碼、上傳檔案及工作紀錄可能外洩。",
+        "該公司建議受影響嘅使用者撤銷同埋更換可能曾經存放喺沙箱入面嘅存取憑證，同埋檢查帳號有冇異常活動。",
+        "Mistral AI 調查發現，身分唔明嘅第三方存取咗少數喺11月3日及4日建立嘅 Vibe 沙箱，受影響嘅範圍只限於攻擊發生時仍然運作嘅沙箱。"
+      ],
+      "translation_engine": "google-yue"
+    },
+    {
+      "id": "ddf480f5461e02",
+      "url": "https://www.ithome.com.tw/news/181788",
+      "title_orig": "MyData近46萬戶戶籍資料疑外洩，多次資安檢測未能發現弱點，數發部將強化API安全",
+      "summary_orig": "數發部今天（12/29）公布個人化資料自主運用平臺（MyData）重大資安事件，研判駭客利用AI工具繞過MyData身分驗證機制，透過與內政部戶政系統介接的應用程式介面（API），以少量、多次的方式取得戶籍及國民身分證相關資料，經判斷可能有45萬8,986戶的資料遭不當下載。值得注意的是，存在弱點的身分驗證程式於今年7月上線前後，曾經過多次資安檢測、滲透測試及AI源碼檢測，均未能明確發現該弱點，直到事發後改用另一款先進AI工具進行檢測才發現。",
+      "content_orig": "數發部今天（12/29）公布個人化資料自主運用平臺（MyData）重大資安事件，研判駭客利用AI工具繞過MyData身分驗證機制，透過與內政部戶政系統介接的應用程式介面（API），以少量、多次的方式取得戶籍及國民身分證相關資料，經判斷可能有45萬8,986戶的資料遭不當下載。值得注意的是，存在弱點的身分驗證程式於今年7月上線前後，曾經過多次資安檢測、滲透測試及AI源碼檢測，均未能明確發現該弱點，直到事發後改用另一款先進AI工具進行檢測才發現。\n\n數發部資料創新司司長王復中指出，數發部是在12月16日自行發現MyData服務量異常升高，經檢查研判可能發生個資外洩事件，依《資通安全管理法》規定，於1小時內通報第3級資通安全事件，同時也封鎖主要來自美國San Jose的境外攻擊IP，並停用存在弱點的身分驗證程式。\n\n王復中說明，駭客並沒有直接駭入MyData或內政部戶政系統，而是利用MyData身分驗證程式的弱點，透過既有的API取得內政部戶政系統的資料。數發部研判，駭客可能為避免遭到偵測，自11月初開始，採取每日少量、多次的方式讀取資料。\n\n王復中強調，MyData本身並不留存民眾個資，數發部透過分析系統連線紀錄，掌握可能遭到不當存取的資料範圍，涉及戶籍謄本所包含的資料欄位，以及國民身分證相關資料，但不包括銀行帳戶、信用卡、手機號碼、電子郵件及社群媒體帳號。",
+      "detail_fetched": true,
+      "source": "iThome",
+      "source_lang": "ZH",
+      "category": "開源",
+      "published_at": "2026-12-29T15:12:12+08:00",
+      "is_demo": false,
+      "title_yue": "MyData 近46萬戶戶籍資料疑外洩，多次資安檢測未能發現弱點，數發部將強化 API 安全",
+      "summary_yue": "數發部今日（12/29）公布個人化資料自主運用平臺（ MyData ）重大資安事件，研判駭客利用 AI 工具繞過 MyData 身分驗證機制，透過同內政部戶政系統介接嘅應用程式介面（ API ），以少量、多次嘅方式取得戶籍及國民身分證相關資料，經判斷可能有45萬8，986戶嘅資料遭不當下載。值得注意嘅係，存在弱點嘅身分驗證程式喺今年7月上線前後，曾經過多次資安檢測、滲透測試及 AI 源碼檢測，均未能明確發現該弱點，直到事發後改用另一款先進 AI 工具進行檢測先發現。",
+      "content_yue": "數發部今日（12/29）公布個人化資料自主運用平臺（ MyData ）重大資安事件，研判駭客利用 AI 工具繞過 MyData 身分驗證機制，透過同內政部戶政系統介接嘅應用程式介面（ API ），以少量、多次嘅方式取得戶籍及國民身分證相關資料，經判斷可能有45萬8，986戶嘅資料遭不當下載。值得注意嘅係，存在弱點嘅身分驗證程式喺今年7月上線前後，曾經過多次資安檢測、滲透測試及 AI 源碼檢測，均未能明確發現該弱點，直到事發後改用另一款先進 AI 工具進行檢測先發現。\n\n數發部資料創新司司長王復中指出，數發部係喺12月16日自行發現 MyData 服務量異常升高，經檢查研判可能發生個資外洩事件，依《資通安全管理法》規定，喺1小時內通報第3級資通安全事件，同時亦封鎖主要來自美國 San Jose 嘅境外攻擊 IP ，並停用存在弱點嘅身分驗證程式。\n\n王復中說明，駭客並冇直接駭入 MyData 或內政部戶政系統，而係利用 MyData 身分驗證程式嘅弱點，透過既有嘅 API 取得內政部戶政系統嘅資料。數發部研判，駭客可能為咗避免遭到偵測，自11月初開始，採取每日少量、多次嘅方式讀取資料。\n\n王復中強調， MyData 本身並唔留存民眾個資，數發部透過分析系統連線紀錄，掌握可能遭到不當存取嘅資料範圍，涉及戶籍謄本所包含嘅資料欄位，以及國民身分證相關資料，但唔包括銀行帳戶、信用卡、手機號碼、電子郵件及社群媒體帳號。",
+      "key_points_yue": [
+        "值得注意嘅係，存在弱點嘅身分驗證程式喺今年7月上線前後，曾經過多次資安檢測、滲透測試及 AI 源碼檢測，均未能明確發現該弱點，直到事發後改用另一款先進 AI 工具進行檢測先發現。",
+        "王復中說明，駭客並冇直接駭入 MyData 或內政部戶政系統，而係利用 MyData 身分驗證程式嘅弱點，透過既有嘅 API 取得內政部戶政系統嘅資料。",
+        "數發部研判，駭客可能為咗避免遭到偵測，自11月初開始，採取每日少量、多次嘅方式讀取資料。"
       ],
       "translation_engine": "google-yue"
     },
@@ -3141,7 +4089,8 @@
         "因為快速實施同慢嘅審查嘅錯覺，人哋覺得有壓力，要喺多任務上做到最大。"
       ],
       "translation_engine": "mymemory-yue",
-      "content_yue": "個人認為，我真係好掙扎 AI 帶嚟呢個領域嘅非決定性。而問題唔單止係 AI 會生成非決定性嘅代碼 —— 所有過程都變得非決定性。冇人知道任何嘢，冇人想擁有任務。冇人想再真正深入探討同理解個問題。 因為快速實施同慢嘅審查嘅錯覺，人哋覺得有壓力，要喺多任務上做到最大。康斯坦 …"
+      "content_yue": "個人認為，我真係好掙扎 AI 帶嚟呢個領域嘅非決定性。而問題唔單止係 AI 會生成非決定性嘅代碼 —— 所有過程都變得非決定性。冇人知道任何嘢，冇人想擁有任務。冇人想再真正深入探討同理解個問題。 因為快速實施同慢嘅審查嘅錯覺，人哋覺得有壓力，要喺多任務上做到最大。康斯坦 …",
+      "detail_fetched": true
     },
     {
       "id": "0d83c790ac3dd3",
@@ -3161,23 +4110,30 @@
         "由於我哋生活喺一個「軟件係 fr ..."
       ],
       "translation_engine": "mymemory-yue",
-      "content_yue": "經過多年嘅 Rust 同強大嘅 AI 模型，我哋見到咗好多難以置信嘅項目，例如 unkernel [ 0 ］、藝術工藝品堆疊 [ 1 ］、無數嘅瀏覽器同 JavaScript 引擎。但係有啲項目仲未見到有嚴重嘅重寫。 ffmpeg [2] 係其中一個， clickhouse [3] 係另一個，我肯定仲有好多。點解？佢哋有咩護城河？佢哋係咪複雜到唔值得努力？ 係咪冇適合嘅語言去完成呢個任務？由於我哋生活喺一個「軟件係 fr ..."
+      "content_yue": "經過多年嘅 Rust 同強大嘅 AI 模型，我哋見到咗好多難以置信嘅項目，例如 unkernel [ 0 ］、藝術工藝品堆疊 [ 1 ］、無數嘅瀏覽器同 JavaScript 引擎。但係有啲項目仲未見到有嚴重嘅重寫。 ffmpeg [2] 係其中一個， clickhouse [3] 係另一個，我肯定仲有好多。點解？佢哋有咩護城河？佢哋係咪複雜到唔值得努力？ 係咪冇適合嘅語言去完成呢個任務？由於我哋生活喺一個「軟件係 fr ...",
+      "detail_fetched": true
     },
     {
       "id": "92ff63de5253ab",
       "url": "https://theconversation.com/hello-there-the-jacobian-conjecture-is-false-thanx-why-a-tiny-social-media-post-has-mathematicians-rethinking-ai-283883",
       "title_orig": "(Bit dated now) Why a tiny social media post has mathematicians rethinking AI",
-      "summary_orig": "Hacker News discussion (1 points, 1 comments).",
+      "summary_orig": "As millions of people were coming down from the excitement of the FIFA World Cup Final at the start of this week, a different kind of excitement was building within the mathematical community.",
+      "content_orig": "As millions of people were coming down from the excitement of the FIFA World Cup Final at the start of this week, a different kind of excitement was building within the mathematical community.\n\nLevent Alpöge, a mathematician working at the artificial intelligence (AI) company Anthropic, made a very casual announcement on X that he had found a counterexample to the Jacobian conjecture, a very old and well-known problem in a field of mathematics called algebraic geometry. He had done this using Anthropic’s large language model Claude Fable 5, released to the general public only a few weeks ago.\n\nThis is just the latest of many striking mathematical breakthroughs made by mathematicians working with large language models. But this one feels a little different to those that have come before.\n\nFirst, what is a conjecture? It’s an idea that some mathematicians believe is true but nobody has been able to prove or disprove.",
+      "detail_fetched": true,
       "source": "Hacker News (AI)",
       "source_lang": "EN",
       "category": "AI 模型",
       "published_at": "2026-12-27T18:09:22+08:00",
       "is_demo": false,
       "title_yue": "（而家有啲過時）點解一個好細嘅社交媒體帖子令到數學家重新思考人工智能",
-      "summary_yue": "黑客新聞討論（1分，1個評論）。",
-      "key_points_yue": [],
-      "translation_engine": "mymemory-yue",
-      "content_yue": "黑客新聞討論（1分，1個評論）。"
+      "summary_yue": "當幾百萬人喺今個星期頭嘅世界盃決賽嘅興奮中落嚟嘅時候，數學界內部正正建立緊一種唔同嘅興奮。",
+      "content_yue": "當幾百萬人喺今個星期頭嘅世界盃決賽嘅興奮中落嚟嘅時候，數學界內部正正建立緊一種唔同嘅興奮。\n\n喺人工智能（ AI ）公司 Anthropic 做嘢嘅數學家 Levent Alp ö ge 喺 X 上面做咗一個好隨便嘅宣布，話佢搵到咗雅各布猜想嘅反例，呢個係一個叫做代數幾何嘅數學領域入面一個好古老同埋好出名嘅問題。佢用咗 Anthropic 嘅大型語言模型 Claude Fable 5去做呢件事，呢個模型只係喺幾個星期前向一般公眾發佈。\n\n呢個只係數學家用大型語言模型所取得嘅許多醒目嘅數學突破之中嘅最新一個。但係呢個同之前嚟過嘅感覺有少少唔同。\n\n首先，乜嘢係猜測？呢個係一個有啲數學家認為係真嘅諗法，但係冇人能夠證明或者反駁。",
+      "key_points_yue": [
+        "當幾百萬人喺今個星期頭嘅世界盃決賽嘅興奮中落嚟嘅時候，數學界內部正正建立緊一種唔同嘅興奮。",
+        "喺人工智能（ AI ）公司 Anthropic 做嘢嘅數學家 Levent Alp ö ge 喺 X 上面做咗一個好隨便嘅宣布，話佢搵到咗雅各布猜想嘅反例，呢個係一個叫做代數幾何嘅數學領域入面一個好古老同埋好出名嘅問題。",
+        "佢用咗 Anthropic 嘅大型語言模型 Claude Fable 5去做呢件事，呢個模型只係喺幾個星期前向一般公眾發佈。"
+      ],
+      "translation_engine": "google-yue"
     },
     {
       "id": "7bff799ab22dcc",
@@ -3193,7 +4149,8 @@
       "summary_yue": "黑客新聞討論（2分，2個評論）。",
       "key_points_yue": [],
       "translation_engine": "mymemory-yue",
-      "content_yue": "黑客新聞討論（2分，2個評論）。"
+      "content_yue": "黑客新聞討論（2分，2個評論）。",
+      "detail_fetched": true
     },
     {
       "id": "d20a89e59d7f0e",
@@ -3213,7 +4170,8 @@
         "短暫嚟講，我覺得當呢度提到一個特定嘅特工嗰陣，幾乎成日都係 Claude 。"
       ],
       "translation_engine": "mymemory-yue",
-      "content_yue": "有啲人聲稱佢哋只會用最近發佈嘅任何嘢，而唔理實驗室，雖然我唔完全明白點解你會想更頻繁噉換你嘅工具，而唔係你可以習慣佢哋嘅怪癖同習慣。但係我識嘅人幾乎所有人都用 Anthropic 型號，包括我自己。短暫嚟講，我覺得當呢度提到一個特定嘅特工嗰陣，幾乎成日都係 Claude 。 我知道佢哋今年有幾好嘅成績，但係我覺得可能會有⋯"
+      "content_yue": "有啲人聲稱佢哋只會用最近發佈嘅任何嘢，而唔理實驗室，雖然我唔完全明白點解你會想更頻繁噉換你嘅工具，而唔係你可以習慣佢哋嘅怪癖同習慣。但係我識嘅人幾乎所有人都用 Anthropic 型號，包括我自己。短暫嚟講，我覺得當呢度提到一個特定嘅特工嗰陣，幾乎成日都係 Claude 。 我知道佢哋今年有幾好嘅成績，但係我覺得可能會有⋯",
+      "detail_fetched": true
     },
     {
       "id": "d2a4492e483bad",
@@ -3249,23 +4207,30 @@
       "summary_yue": "我哋見過 VR 好難被正確採用。部分似乎係硬件，部分係軟件。你覺得未來5年 VR 會點樣過？",
       "key_points_yue": [],
       "translation_engine": "mymemory-yue",
-      "content_yue": "我哋見過 VR 好難被正確採用。部分似乎係硬件，部分係軟件。你覺得未來5年 VR 會點樣過？"
+      "content_yue": "我哋見過 VR 好難被正確採用。部分似乎係硬件，部分係軟件。你覺得未來5年 VR 會點樣過？",
+      "detail_fetched": true
     },
     {
       "id": "eff87384105486",
       "url": "https://www.nippon.com/en/articles/-/58275",
       "title_orig": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-      "summary_orig": "Hacker News discussion (493 points, 247 comments).",
+      "summary_orig": "Author: Nippon.com Staff + Published: Dec 17, 2026",
+      "content_orig": "Author: Nippon.com Staff + Published: Dec 17, 2026\n\nAmid great strides in artificial intelligence, the Japanese dictionary publisher Sanseidō chose gyurareru as its word of the year, which is a verb describing being bested or overtaken by AI.\n\nEditors at the Japanese dictionary publisher Sanseidō picked gyurareru (ギュられる) as their word of the year for 2026, a term describing the unwelcome fate of humans brushed aside by the “singularity” of advancing AI.\n\nThe verb gyurareru combines the gyu sound from the second syllable of “singularity,” the theoretical point where AI surpasses all human intelligence, with the Japanese passive verb suffix - rareru , which implies being on the receiving end of an (often unwanted) action. The term recently gained traction as internet slang.",
+      "detail_fetched": true,
       "source": "Hacker News 頭條",
       "source_lang": "EN",
       "category": "開發工具",
       "published_at": "2026-12-27T17:16:39+08:00",
       "is_demo": false,
       "title_yue": "日本嘅年度詞語係「 gyurareru 」，呢個係一個因為人工智能而失去工作嘅詞語",
-      "summary_yue": "黑客新聞討論（493點，247個評論）。",
-      "key_points_yue": [],
-      "translation_engine": "mymemory-yue",
-      "content_yue": "黑客新聞討論（493點，247個評論）。"
+      "summary_yue": "作者：日本網職員 + 發佈時間：2026年12月17日",
+      "content_yue": "作者：日本網職員 + 發佈時間：2026年12月17日\n\n喺人工智能嘅大進步之中，日本字典出版商三生堂選擇咗 gyurareru 做佢嘅年度詞語，呢個係一個形容被人工智能擊敗或者超越嘅動詞。\n\n日本字典出版商三生堂嘅編輯揀咗 gyurareru （ギュられる）做佢哋2026年嘅年度詞語，呢個詞語描述咗人類因為先進嘅人工智能嘅「奇異性」而被拋諸腦後嘅不受歡迎命運。\n\n動詞 gyurareru 將人工智能超越所有人類智力嘅第二個音節嘅 gyu 聲，即係 AI 超越所有人類智力嘅理論點，同日文被動動詞後綴 - rareru 結合咗，暗示喺一個（通常係唔想要嘅）動作嘅接收端。呢個詞語最近成為咗互聯網俚語。",
+      "key_points_yue": [
+        "作者：日本網職員 + 發佈時間：2026年12月17日",
+        "喺人工智能嘅大進步之中，日本字典出版商三生堂選擇咗 gyurareru 做佢嘅年度詞語，呢個係一個形容被人工智能擊敗或者超越嘅動詞。",
+        "日本字典出版商三生堂嘅編輯揀咗 gyurareru （ギュられる）做佢哋2026年嘅年度詞語，呢個詞語描述咗人類因為先進嘅人工智能嘅「奇異性」而被拋諸腦後嘅不受歡迎命運。"
+      ],
+      "translation_engine": "google-yue"
     },
     {
       "id": "bcf6c321c82dd7",
@@ -3305,7 +4270,8 @@
         "由於佢係單一可執行檔案，所以佢唔需要 Java 或者 Maven 就可以運行，而且因為佢唔會向外部發送源碼或者報告，所以就算喺封閉嘅網絡入面都可以用到。"
       ],
       "translation_engine": "mymemory-yue",
-      "content_yue": "呢個係一個 CLI ，佢會提供一份報告，顯示啲咩係危險嘅，同埋喺舊版 Java 系統入面應該先升級啲咩。如果你輸入 WAR/EAR 檔案或者 Git/SVN 存儲庫，佢會顯示易受攻擊嘅庫、支援結束產品同埋要升級嘅版本。 由於佢係單一可執行檔案，所以佢唔需要 Java 或者 Maven 就可以運行，而且因為佢唔會向外部發送源碼或者報告，所以就算喺封閉嘅網絡入面都可以用到。如果你加入存儲庫，佢會上載庫，甚至會喺副本上面套用機械修改，例如包名同 JSP 表示法。佢支援由電子政府標準框架3.x升級到4.3.2。"
+      "content_yue": "呢個係一個 CLI ，佢會提供一份報告，顯示啲咩係危險嘅，同埋喺舊版 Java 系統入面應該先升級啲咩。如果你輸入 WAR/EAR 檔案或者 Git/SVN 存儲庫，佢會顯示易受攻擊嘅庫、支援結束產品同埋要升級嘅版本。 由於佢係單一可執行檔案，所以佢唔需要 Java 或者 Maven 就可以運行，而且因為佢唔會向外部發送源碼或者報告，所以就算喺封閉嘅網絡入面都可以用到。如果你加入存儲庫，佢會上載庫，甚至會喺副本上面套用機械修改，例如包名同 JSP 表示法。佢支援由電子政府標準框架3.x升級到4.3.2。",
+      "detail_fetched": true
     },
     {
       "id": "a263f5a961e49d",
@@ -3325,7 +4291,8 @@
         "但係，當閂咗同一層隨機揀出嘅56個神經元嗰陣，分數差異幾乎保持不變。"
       ],
       "translation_engine": "mymemory-yue",
-      "content_yue": "當 Qwen3-32B 檢測到短合成 C 碼嘅緩衝區溢出時，56個神經元會發揮重要作用。喺 Juliet 驗證實驗中，閂咗呢啲神經元可以根據中位數，將易受攻擊嘅代碼同修改後嘅代碼之間嘅判斷分數差異減少78 % ；但係，當閂咗同一層隨機揀出嘅56個神經元嗰陣，分數差異幾乎保持不變。喺朱麗婭入面嘅脆弱 畀較高分數嘅碼嘅百分比係95 % ，但係正確識別兩個碼嘅安全性嘅百分比只係10 % 。隨住神經元輸出嘅增加，有更多嘅情況係由模型自願加入嘅陣列界限檢查實際上喺某啲代碼寫作任務中有效，但係 …"
+      "content_yue": "當 Qwen3-32B 檢測到短合成 C 碼嘅緩衝區溢出時，56個神經元會發揮重要作用。喺 Juliet 驗證實驗中，閂咗呢啲神經元可以根據中位數，將易受攻擊嘅代碼同修改後嘅代碼之間嘅判斷分數差異減少78 % ；但係，當閂咗同一層隨機揀出嘅56個神經元嗰陣，分數差異幾乎保持不變。喺朱麗婭入面嘅脆弱 畀較高分數嘅碼嘅百分比係95 % ，但係正確識別兩個碼嘅安全性嘅百分比只係10 % 。隨住神經元輸出嘅增加，有更多嘅情況係由模型自願加入嘅陣列界限檢查實際上喺某啲代碼寫作任務中有效，但係 …",
+      "detail_fetched": true
     },
     {
       "id": "2f98cb15cc8aac",
@@ -3344,23 +4311,30 @@
         "對於 Google Play 個人帳戶，12個預先發佈測試員必須連續14日參與，而用群組聊天交流，你只會喺幾日後先知道邊個離開，而用信用交流，你就要執行多個其他人嘅應用程式嚟收集積分，所以你最後會失去時間去開發你自己嘅應用程式。"
       ],
       "translation_engine": "mymemory-yue",
-      "content_yue": "每當我創建同啟動一個副項目，我總係會撞到兩面牆。 對於 Google Play 個人帳戶，12個預先發佈測試員必須連續14日參與，而用群組聊天交流，你只會喺幾日後先知道邊個離開，而用信用交流，你就要執行多個其他人嘅應用程式嚟收集積分，所以你最後會失去時間去開發你自己嘅應用程式。"
+      "content_yue": "每當我創建同啟動一個副項目，我總係會撞到兩面牆。 對於 Google Play 個人帳戶，12個預先發佈測試員必須連續14日參與，而用群組聊天交流，你只會喺幾日後先知道邊個離開，而用信用交流，你就要執行多個其他人嘅應用程式嚟收集積分，所以你最後會失去時間去開發你自己嘅應用程式。",
+      "detail_fetched": true
     },
     {
       "id": "6ffb9173ac5e6a",
       "url": "https://github.com/rshetty/miser",
       "title_orig": "Miser – A security-first AI Gateway that saves you real money",
-      "summary_orig": "Hacker News discussion (1 points, 0 comments).",
+      "summary_orig": "Miser is an open-source, Rust-based AI gateway that intelligently routes OpenAI-compatible chat requests through OpenRouter. Powered by Jev (TypeSafe's System One evaluation model), Miser classifies request complexity and routes to the model configured for that tier. Optional catalog routing can select cheaper eligible models.",
+      "content_orig": "Miser is an open-source, Rust-based AI gateway that intelligently routes OpenAI-compatible chat requests through OpenRouter. Powered by Jev (TypeSafe's System One evaluation model), Miser classifies request complexity and routes to the model configured for that tier. Optional catalog routing can select cheaper eligible models.\n\nFull results and methodology: Benchmarks , Quality , and Evaluation Methodology .\n\nGet an OpenRouter API key and, for Jev classification, a key from the TypeSafe Console . A Vercel AI Gateway key requires changing the endpoint settings as described in the install guide.\n\nIn another terminal, run curl -fsS http://127.0.0.1:8787/health/live . The binary reads the process environment, not .env itself. To persist credentials, issue client keys, or use ./start_server.sh (which sources .env and requires an existing key-store file), follow the install guide.",
+      "detail_fetched": true,
       "source": "Hacker News (AI)",
       "source_lang": "EN",
       "category": "AI 模型",
       "published_at": "2026-12-27T16:05:41+08:00",
       "is_demo": false,
       "title_yue": "吝嗇者 – 一個以安全為先嘅 AI 閘道，可以為你慳到真錢",
-      "summary_yue": "黑客新聞討論（1分，0個評論）。",
-      "key_points_yue": [],
-      "translation_engine": "google-yue",
-      "content_yue": "黑客新聞討論（1分，0個評論）。"
+      "summary_yue": "Miser 係一個開源嘅基於 Rust 嘅人工智能閘道，可以透過 OpenRouter 智能路由同 OpenAI 兼容嘅即時通訊請求。由 Jev （ TypeSafe 嘅 System One 評估模型）提供支援嘅 Miser 會將請求複雜性分類，並將路由到為嗰層配置嘅模型。可選嘅目錄路由可以揀平啲嘅合資格型號。",
+      "content_yue": "Miser 係一個開源嘅基於 Rust 嘅人工智能閘道，可以透過 OpenRouter 智能路由同 OpenAI 兼容嘅即時通訊請求。由 Jev （ TypeSafe 嘅 System One 評估模型）提供支援嘅 Miser 會將請求複雜性分類，並將路由到為嗰層配置嘅模型。可選嘅目錄路由可以揀平啲嘅合資格型號。\n\n完整結果同方法：基準、質量同評估方法。\n\n喺 TypeSafe 控制台攞個 OpenRouter API 密鑰同埋 Jev 分類嘅密鑰。 Vercel AI 閘道密鑰需要按照安裝指南所述更改端點設定。\n\n喺另一個終端，執行捲曲 -fsS http://127.0.0.1:8787/健康/直播。二進制檔案會讀取進程環境，而唔係 .env 本身。如果要保留憑證、發出用戶端密鑰，或者使用 ./start_server.sh （呢個檔案來源係 .env ，而且需要現有嘅密鑰庫檔案），請按照安裝指南進行。",
+      "key_points_yue": [
+        "Miser 係一個開源嘅基於 Rust 嘅人工智能閘道，可以透過 OpenRouter 智能路由同 OpenAI 兼容嘅即時通訊請求。",
+        "由 Jev （ TypeSafe 嘅 System One 評估模型）提供支援嘅 Miser 會將請求複雜性分類，並將路由到為嗰層配置嘅模型。",
+        "可選嘅目錄路由可以揀平啲嘅合資格型號。"
+      ],
+      "translation_engine": "google-yue"
     },
     {
       "id": "e1e1d0a1946375",
@@ -3396,23 +4370,28 @@
       "summary_yue": "黑客新聞討論（1分，0個評論）。",
       "key_points_yue": [],
       "translation_engine": "google-yue",
-      "content_yue": "黑客新聞討論（1分，0個評論）。"
+      "content_yue": "黑客新聞討論（1分，0個評論）。",
+      "detail_fetched": true
     },
     {
       "id": "a20fef11884db4",
       "url": "https://discuss.google.dev/t/trusted-automation-with-google-antigravity-scaling-secure-finance-integrations-from-40-days-to-5/383313",
       "title_orig": "Can AI fight cyber attacks?",
-      "summary_orig": "Hacker News discussion (2 points, 0 comments).",
+      "summary_orig": "How Inspired Entertainment reduced integration development from 8 weeks to 1 week A special thank you to Simon Twigg, CTO of Inspired Entertainment, and Trace Wax, Head of AI Engineering at Barefoot Coders, for partnering to bring this incredible story to life!\" Problem At Inspired Entertainment, our core technology is processing the secu",
+      "content_orig": "How Inspired Entertainment reduced integration development from 8 weeks to 1 week A special thank you to Simon Twigg, CTO of Inspired Entertainment, and Trace Wax, Head of AI Engineering at Barefoot Coders, for partnering to bring this incredible story to life!\" Problem At Inspired Entertainment, our core technology is processing the secure financial transactions that power the global online betting industry. Our cen",
+      "detail_fetched": true,
       "source": "Hacker News (AI)",
       "source_lang": "EN",
       "category": "AI 模型",
       "published_at": "2026-12-27T15:37:07+08:00",
       "is_demo": false,
       "title_yue": "AI 可以對抗網絡攻擊嗎？",
-      "summary_yue": "黑客新聞討論（2分，0個評論）。",
-      "key_points_yue": [],
-      "translation_engine": "google-yue",
-      "content_yue": "黑客新聞討論（2分，0個評論）。"
+      "summary_yue": "啟發娛樂點樣將整合開發時間由8個星期縮短到1個星期特別多謝啟發娛樂嘅首席技術官 Simon Twigg 同 Barefoot Coders 人工智能工程主管 Trace Wax 合作，將呢個難以置信嘅故事變成現實！",
+      "content_yue": "啟發娛樂點樣將整合開發時間由8個星期縮短到1個星期特別多謝啟發娛樂嘅首席技術官 Simon Twigg 同 Barefoot Coders 人工智能工程主管 Trace Wax 合作，將呢個難以置信嘅故事變成現實！",
+      "key_points_yue": [
+        "啟發娛樂點樣將整合開發時間由8個星期縮短到1個星期特別多謝啟發娛樂嘅首席技術官 Simon Twigg 同 Barefoot Coders 人工智能工程主管 Trace Wax 合作，將呢個難以置信嘅故事變成現實！"
+      ],
+      "translation_engine": "google-yue"
     },
     {
       "id": "2a86750fa75f58",
@@ -3428,7 +4407,8 @@
       "summary_yue": "房間建造器 / 草率遊戲引擎 / 模板存儲庫去建造類似嘅嘢（到目前為止所有嘅問題都記錄喺 AGENTS . md 入面）： https : / / github . com / giprav2/ tsukuru 由克勞德同罪製作嘅音樂： https : / / sin-music . netlify . app/ 開發平台： https ：// www . webfoundry . app/ 開發平台： https ：我可以為我旨在建立嘅項目編寫各種複雜嘅遊戲引擎，但係藝術品一直都係一個問題。幾時…",
       "key_points_yue": [],
       "translation_engine": "google-yue",
-      "content_yue": "房間建造器 / 草率遊戲引擎 / 模板存儲庫去建造類似嘅嘢（到目前為止所有嘅問題都記錄喺 AGENTS . md 入面）： https : / / github . com / giprav2/ tsukuru 由克勞德同罪製作嘅音樂： https : / / sin-music . netlify . app/ 開發平台： https ：// www . webfoundry . app/ 開發平台： https ：我可以為我旨在建立嘅項目編寫各種複雜嘅遊戲引擎，但係藝術品一直都係一個問題。幾時…"
+      "content_yue": "房間建造器 / 草率遊戲引擎 / 模板存儲庫去建造類似嘅嘢（到目前為止所有嘅問題都記錄喺 AGENTS . md 入面）： https : / / github . com / giprav2/ tsukuru 由克勞德同罪製作嘅音樂： https : / / sin-music . netlify . app/ 開發平台： https ：// www . webfoundry . app/ 開發平台： https ：我可以為我旨在建立嘅項目編寫各種複雜嘅遊戲引擎，但係藝術品一直都係一個問題。幾時…",
+      "detail_fetched": true
     },
     {
       "id": "8b9e8592ae62a8",
@@ -3444,7 +4424,8 @@
       "summary_yue": "黑客新聞討論（3分，0個評論）。",
       "key_points_yue": [],
       "translation_engine": "google-yue",
-      "content_yue": "黑客新聞討論（3分，0個評論）。"
+      "content_yue": "黑客新聞討論（3分，0個評論）。",
+      "detail_fetched": true
     },
     {
       "id": "ddc2c2fbe7555e",
@@ -3460,7 +4441,8 @@
       "summary_yue": "黑客新聞討論（1分，0個評論）。",
       "key_points_yue": [],
       "translation_engine": "google-yue",
-      "content_yue": "黑客新聞討論（1分，0個評論）。"
+      "content_yue": "黑客新聞討論（1分，0個評論）。",
+      "detail_fetched": true
     },
     {
       "id": "e8f638eaec1a98",
@@ -3480,7 +4462,8 @@
         "喺藤條嘅尾端，喺茎延伸開花嘅方向揀一個闊嘅空間，然後畀啲葉沿住剩低嘅空間嘅長方向延伸。"
       ],
       "translation_engine": "google-yue",
-      "content_yue": "用 Voronoi 圖將個形狀分開，然後將花同葉放喺每個細胞入面，同埋將藤蔓放喺細胞嘅邊界，噉樣佢哋就唔會互相阻住。如果你根據細胞嘅頂點建立另一個 Voronoi 圖，並且均勻調整間距，你可以減少藤突然彎曲嘅現象。喺藤條嘅尾端，喺茎延伸開花嘅方向揀一個闊嘅空間，然後畀啲葉沿住剩低嘅空間嘅長方向延伸。加權啲參考點，然後令藤蔓喺嗰個空間生長。你可以引導啲花喺外圍結束，噉樣可以放啲比樹葉大啲同色彩繽紛嘅花。佢亦都可以套用到有窿嘅形狀，同埋你可以喺網上字體轉換器入面轉換字母。"
+      "content_yue": "用 Voronoi 圖將個形狀分開，然後將花同葉放喺每個細胞入面，同埋將藤蔓放喺細胞嘅邊界，噉樣佢哋就唔會互相阻住。如果你根據細胞嘅頂點建立另一個 Voronoi 圖，並且均勻調整間距，你可以減少藤突然彎曲嘅現象。喺藤條嘅尾端，喺茎延伸開花嘅方向揀一個闊嘅空間，然後畀啲葉沿住剩低嘅空間嘅長方向延伸。加權啲參考點，然後令藤蔓喺嗰個空間生長。你可以引導啲花喺外圍結束，噉樣可以放啲比樹葉大啲同色彩繽紛嘅花。佢亦都可以套用到有窿嘅形狀，同埋你可以喺網上字體轉換器入面轉換字母。",
+      "detail_fetched": true
     },
     {
       "id": "7ca80a81cece84",
@@ -3498,7 +4481,8 @@
         "我想閂災難文字通知，因為佢哋好嘈，但係當我閂咗佢哋嗰陣，我成日都覺得唔舒服，好想知發生咩事，所以我自己整咗個 iPhone app 。"
       ],
       "translation_engine": "google-yue",
-      "content_yue": "我想閂災難文字通知，因為佢哋好嘈，但係當我閂咗佢哋嗰陣，我成日都覺得唔舒服，好想知發生咩事，所以我自己整咗個 iPhone app 。 < 安全喺呢度 - 以位置為基礎嘅安全災難短訊同避難所 > • 當你打開個應用程式嗰陣，你可以即刻睇下今日嘅災難短訊，睇下你而家嘅位置 • 將你父母同家人住嘅幾個地方加入你感興趣嘅地區 • 搵附近地震同民防避難所嘅位置同路線 App Store: https://apps.apple.com/kr/app/id6758003382如果有任何你想睇到嘅功能加入，請隨時留言！"
+      "content_yue": "我想閂災難文字通知，因為佢哋好嘈，但係當我閂咗佢哋嗰陣，我成日都覺得唔舒服，好想知發生咩事，所以我自己整咗個 iPhone app 。 < 安全喺呢度 - 以位置為基礎嘅安全災難短訊同避難所 > • 當你打開個應用程式嗰陣，你可以即刻睇下今日嘅災難短訊，睇下你而家嘅位置 • 將你父母同家人住嘅幾個地方加入你感興趣嘅地區 • 搵附近地震同民防避難所嘅位置同路線 App Store: https://apps.apple.com/kr/app/id6758003382如果有任何你想睇到嘅功能加入，請隨時留言！",
+      "detail_fetched": true
     },
     {
       "id": "91522c0b4cba59",
@@ -3518,7 +4502,8 @@
         "你可以聽下1967年8月14號結束播放嘅 Big L 同繼續播放嘅卡羅萊娜電台嘅錄音。"
       ],
       "translation_engine": "google-yue",
-      "content_yue": "英國海盜電台係一個獨立嘅檔案館，記錄咗1，400個英國海盜電台，由1964年嘅卡羅萊電台到仲偶爾播 FM 嘅電台。聽眾可以搜尋同收聽數以千計嘅電台廣播，直接按電台同年份錄製。你可以聽下1967年8月14號結束播放嘅 Big L 同繼續播放嘅卡羅萊娜電台嘅錄音。你可以將 FM 轉盤左右移動，睇下當時 37 個倫敦海盜電台用緊嘅頻率。 2000 年代初討論廣播設備同鎮壓新聞嘅 y2kpirates 論壇，亦都出現喺 Wayback Machine ..."
+      "content_yue": "英國海盜電台係一個獨立嘅檔案館，記錄咗1，400個英國海盜電台，由1964年嘅卡羅萊電台到仲偶爾播 FM 嘅電台。聽眾可以搜尋同收聽數以千計嘅電台廣播，直接按電台同年份錄製。你可以聽下1967年8月14號結束播放嘅 Big L 同繼續播放嘅卡羅萊娜電台嘅錄音。你可以將 FM 轉盤左右移動，睇下當時 37 個倫敦海盜電台用緊嘅頻率。 2000 年代初討論廣播設備同鎮壓新聞嘅 y2kpirates 論壇，亦都出現喺 Wayback Machine ...",
+      "detail_fetched": true
     },
     {
       "id": "a0661ec0dc74bc",
@@ -3578,31 +4563,38 @@
         "原因係當 spiceterm 喺主機上面以 root 身份執行，處理畫面大小嗰陣，就會發生整數溢出；"
       ],
       "translation_engine": "google-yue",
-      "content_yue": "喺 Proxmox VE 發現咗一個漏洞，允許擁有控制台權限嘅用戶只可以喺一個容器上面執行擁有 root 權限嘅命令。只有喺容器入面有個 shell 同埋網絡存取到 Proxmox VE API 同 SPICE 代理先可以利用佢。原因係當 spiceterm 喺主機上面以 root 身份執行，處理畫面大小嗰陣，就會發生整數溢出；虛擬機器上面嘅 SPICE 控制台唔會受到影響。搵器喺兩個主機上面都係 root 。指令執行成功，而 StepSecurity 截至2026年12月25日冇發現任何實際嘅攻擊報告。"
+      "content_yue": "喺 Proxmox VE 發現咗一個漏洞，允許擁有控制台權限嘅用戶只可以喺一個容器上面執行擁有 root 權限嘅命令。只有喺容器入面有個 shell 同埋網絡存取到 Proxmox VE API 同 SPICE 代理先可以利用佢。原因係當 spiceterm 喺主機上面以 root 身份執行，處理畫面大小嗰陣，就會發生整數溢出；虛擬機器上面嘅 SPICE 控制台唔會受到影響。搵器喺兩個主機上面都係 root 。指令執行成功，而 StepSecurity 截至2026年12月25日冇發現任何實際嘅攻擊報告。",
+      "detail_fetched": true
     },
     {
       "id": "72dcd7acbc162b",
       "url": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/",
       "title_orig": "履歴書100通に1通「AIだけが読める文字」 20万件調査でわかった“就活ハック”の手口 米研究",
-      "summary_orig": "米ノースカロライナ大学チャペルヒル校、米デューク大学、米UCバークレーなどに所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Measuring Real-World Prompt Injection Attacks in LLM-based Resume Screening」は、AIをだます隠し文字入りの履歴書が現実の就職活動でどれほどまん延しているかを調査した研究報告だ。",
+      "summary_orig": "2019年にスタートした本連載「Innovative Tech」は、世界中の幅広い分野から最先端の研究論文を独自視点で厳選、解説する。執筆は研究論文メディア「 Seamless 」（シームレス）を主宰し、日課として数多くの論文に目を通す山下氏が担当。イラストや漫画は、同メディア所属のアーティスト・ おね 氏が手掛けている。X： ＠shiropen2",
+      "content_orig": "2019年にスタートした本連載「Innovative Tech」は、世界中の幅広い分野から最先端の研究論文を独自視点で厳選、解説する。執筆は研究論文メディア「 Seamless 」（シームレス）を主宰し、日課として数多くの論文に目を通す山下氏が担当。イラストや漫画は、同メディア所属のアーティスト・ おね 氏が手掛けている。X： ＠shiropen2\n\n【本記事は、2026年に特に反響の大きかった記事を再掲したものです。初出は10月9日で、内容は掲載当時から変更していません。】\n\n米ノースカロライナ大学チャペルヒル校、米デューク大学、米UCバークレーなどに所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「 Measuring Real-World Prompt Injection Attacks in LLM-based Resume Screening 」は、AIをだます隠し文字入りの履歴書が現実の就職活動でどれほどまん延しているかを調査した研究報告だ。\n\n近年、企業の採用活動において、履歴書の自動審査にAIを活用する動きが広がっている。しかし、この仕組みを悪用し、履歴書データの中に特殊なテキストを紛れ込ませてAIの判断を操る「プロンプトインジェクション」というサイバー攻撃が懸念されてきた。",
+      "detail_fetched": true,
       "source": "ITmedia AI+",
       "source_lang": "JA",
       "category": "AI 模型",
       "published_at": "2026-12-27T11:00:00+08:00",
       "is_demo": false,
-      "title_yue": "每 100 份履歷入面就有 1 份包含只有人工智能先可以讀到嘅文字 - 美國研究20萬份調查中發現嘅搵工黑客技巧",
-      "summary_yue": "由北卡羅萊納大學教堂山分校、杜克大學同加州大學伯克利分校嘅研究人員喺國際安全會議「 USENIX 安全研討會 2026」上發表嘅論文「喺基於 LLM 嘅履歷篩選中測量現實世界嘅即時注射攻擊」係一份研究報告，調查咗人工智能喺招聘履歷入面有幾普遍嘅隱藏真實文字。",
+      "title_yue": "每100份履歷入面就有1份包含只有人工智能先可以睇到嘅文字：喺美國一項調查中發現嘅20萬個求職黑客",
+      "summary_yue": "呢個由2019年開始嘅「創新科技」系列，以獨特嘅角度精心挑選同解釋世界各地廣泛領域嘅尖端研究論文。作者係山下先生，佢經營研究論文媒體「無縫」，亦都係日常生活嘅一部分，佢會閱讀好多論文。插畫同漫畫係由同一個媒體嘅藝術家 One 創作。 X ： @ Shiropen2",
+      "content_yue": "呢個由2019年開始嘅「創新科技」系列，以獨特嘅角度精心挑選同解釋世界各地廣泛領域嘅尖端研究論文。作者係山下先生，佢經營研究論文媒體「無縫」，亦都係日常生活嘅一部分，佢會閱讀好多論文。插畫同漫畫係由同一個媒體嘅藝術家 One 創作。 X ： @ Shiropen2\n\n【呢篇文章係2026年反應特別強烈嘅一篇文章嘅轉載，喺10月9號首次發佈，而內容自從發佈之後就冇變過。 ]\n\n由北卡羅萊納大學教堂山分校、杜克大學同加州大學伯克利分校嘅研究人員喺國際安全會議「 USENIX 安全研討會 2026」上發表嘅論文「喺基於 LLM 嘅履歷篩選中衡量現實世界嘅即時注射攻擊」係一份研究報告，調查咗人工智能喺招聘履歷入面有幾普遍嘅隱藏真實文字。\n\n近年，公司越嚟越多用人工智能喺佢哋嘅招聘活動中自動篩選履歷。不過，有人擔心一種叫做「即時注入」嘅網絡攻擊，呢種攻擊會利用呢個機制，將特殊嘅文字插入履歷資料入面，嚟操縱人工智能嘅決定。",
       "key_points_yue": [
-        "由北卡羅萊納大學教堂山分校、杜克大學同加州大學伯克利分校嘅研究人員喺國際安全會議「 USENIX 安全研討會 2026」上發表嘅論文「喺基於 LLM 嘅履歷篩選中測量現實世界嘅即時注射攻擊」係一份研究報告，調查咗人工智能喺招聘履歷入面有幾普遍嘅隱藏真實文字。"
+        "呢個由2019年開始嘅「創新科技」系列，以獨特嘅角度精心挑選同解釋世界各地廣泛領域嘅尖端研究論文。",
+        "作者係山下先生，佢經營研究論文媒體「無縫」，亦都係日常生活嘅一部分，佢會閱讀好多論文。",
+        "插畫同漫畫係由同一個媒體嘅藝術家 One 創作。"
       ],
-      "translation_engine": "google-yue",
-      "content_yue": "由北卡羅萊納大學教堂山分校、杜克大學同加州大學伯克利分校嘅研究人員喺國際安全會議「 USENIX 安全研討會 2026」上發表嘅論文「喺基於 LLM 嘅履歷篩選中測量現實世界嘅即時注射攻擊」係一份研究報告，調查咗人工智能喺招聘履歷入面有幾普遍嘅隱藏真實文字。"
+      "translation_engine": "google-yue"
     },
     {
       "id": "cdf6a80bb2d349",
       "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news035.html",
       "title_orig": "電通が社内問い合わせをTeamsに一本化 約2.2万人の窓口をAI前提でどう再構築した？",
       "summary_orig": "電通はAIで社内問い合わせ窓口を一本化した。ITサービスデスクだけで月約3000件の問い合わせがあり、既存ツールのライセンス費用と有人対応の人件費が増えていた。IT、経理、法務、総務の相談を「Microsoft Teams」で受け付け、AIが一次対応する。",
+      "content_orig": "電通はAIで社内問い合わせ窓口を一本化した。ITサービスデスクだけで月約3000件の問い合わせがあり、既存ツールのライセンス費用と有人対応の人件費が増えていた。IT、経理、法務、総務の相談を「Microsoft Teams」で受け付け、AIが一次対応する。\n\n社内の問い合わせ窓口が業務領域ごとに分かれていると、従業員は相談先を探す必要がある。窓口を運用する部門では、ツール費用や有人対応の工数をいかに抑えるかが課題になる。\n\n広告大手の電通は、従業員向けサービス基盤「PKSHA AIバックオフィス」を導入し、電通グループおよびdentsu Japan各社の約2万2600人が使うITの問い合わせ窓口と、電通の経理、法務、総務の窓口をコラボレーションツール「Microsoft Teams」（以下、Teams）上に一本化した。既存ツールや領域別の窓口を置き換え、AIの一次対応から有人対応までを1つの画面で受けられるようにした。\n\n従来は問い合わせ窓口が領域ごとに分かれ、従業員は質問の前に相談先を探し、整備されたナレッジも自ら探す必要があった。ITサービスデスクだけでもメールや電話を含め月間約3000件の問い合わせがあり、既存ツールのライセンス費用や有人対応の人件費が増えていた。大型のシステム刷新に伴う問い合わせの増加も見込まれていたため、AIを前提に窓口を再構築した。",
+      "detail_fetched": true,
       "source": "ITmedia AI+",
       "source_lang": "JA",
       "category": "AI 模型",
@@ -3610,175 +4602,211 @@
       "is_demo": false,
       "title_yue": "電通集中內部查詢 Teams 佢點樣根據 AI 重組佢 22,000 人嘅聯絡點？",
       "summary_yue": "電通已經用 AI 統一咗佢嘅內部查詢櫃台。單係 IT 服務台每個月就收到大約3，000個查詢，而現有工具嘅授權成本同有人手成本都係上升緊。有關 IT 、會計、法律事務同一般事務嘅諮詢將會透過 Microsoft Teams 接受，而 AI 將會提供初步支援。",
+      "content_yue": "電通已經用 AI 統一咗佢嘅內部查詢櫃台。單係 IT 服務台每個月就收到大約3，000個查詢，而現有工具嘅授權成本同有人手成本都係上升緊。有關 IT 、會計、法律事務同一般事務嘅諮詢將會透過 Microsoft Teams 接受，而 AI 將會提供初步支援。\n\n如果內部聯絡點係由工作區域分隔，員工就要搵人傾偈。對於經營櫃台嘅部門嚟講，挑戰係點樣降低工具成本同埋有人支援嘅工時。\n\n廣告巨頭電通為員工引入「 PKSHA AI Back Office 」服務平台，並將電通集團及電通日本公司約 22,600 名員工使用嘅 IT 查詢台，以及電通嘅會計、法律、總事務台，統一喺協作工具「 Microsoft Teams 」（以下簡稱 Teams ）上。透過取代現有嘅工具同特定區域嘅聯絡點，我哋可以喺一個螢幕上面接收由主要嘅 AI 支援到有人支援嘅所有嘢。\n\n以前查詢嘅聯絡點係按地區分開，員工要搵人傾偈先可以問問題，仲要自己搵知識。單係 IT 服務台每個月就收到大約3，000個查詢，包括電郵同電話，而現有工具嘅授權成本同有人手成本都係上升緊。由於大規模嘅系統翻新，預計查詢數量會增加，所以聯絡點係考慮到 AI 而重組。",
       "key_points_yue": [
         "電通已經用 AI 統一咗佢嘅內部查詢櫃台。",
         "單係 IT 服務台每個月就收到大約3，000個查詢，而現有工具嘅授權成本同有人手成本都係上升緊。",
         "有關 IT 、會計、法律事務同一般事務嘅諮詢將會透過 Microsoft Teams 接受，而 AI 將會提供初步支援。"
       ],
-      "translation_engine": "google-yue",
-      "content_yue": "電通已經用 AI 統一咗佢嘅內部查詢櫃台。單係 IT 服務台每個月就收到大約3，000個查詢，而現有工具嘅授權成本同有人手成本都係上升緊。有關 IT 、會計、法律事務同一般事務嘅諮詢將會透過 Microsoft Teams 接受，而 AI 將會提供初步支援。"
+      "translation_engine": "google-yue"
     },
     {
       "id": "1d7aab7addd3a7",
       "url": "https://www.itmedia.co.jp/business/articles/2612/27/news010.html",
       "title_orig": "日立・阿部副社長に聞くフィジカルAIの展望 20兆円市場と「暗黙知の継承」",
-      "summary_orig": "米NVIDIAのジェンスン・フアンCEOも「稀有（けう）な存在」と認めた日立独自の強みとは何か。IT×OT×プロダクトを持つ日立だからこそ描ける「現場の変革」とは？ 阿部淳副社長にインタビューした。",
+      "summary_orig": "2026年に注目を集めたテーマの一つが「フィジカルAI」です。ITmedia ビジネスオンラインは、年初に大手IT企業のトップを取材し、フィジカルAIを巡る展望やビジネス戦略を聞いていました。約1年前、社長が語った見通しとは。インタビュー記事を再掲して紹介します。※記事の 初出 は1月16日、文中の記述は掲載当時のまま。",
+      "content_orig": "2026年に注目を集めたテーマの一つが「フィジカルAI」です。ITmedia ビジネスオンラインは、年初に大手IT企業のトップを取材し、フィジカルAIを巡る展望やビジネス戦略を聞いていました。約1年前、社長が語った見通しとは。インタビュー記事を再掲して紹介します。※記事の 初出 は1月16日、文中の記述は掲載当時のまま。\n\n生成AIの熱狂を経て「フィジカルAI」が話題となった2026年。年初に実施した本特集では、日立製作所、NEC、富士通の経営陣に、実社会の「現場」や「身体性」に潜む日本の勝機を聞きました。\n\nインフラ制御の日立、生体認証のNEC、そして空間認識の富士通。各社が持つフィジカルなアセットとAIを融合させ、米巨大テック企業にはまねできない「日本流」の勝ち筋をどう描いたのでしょうか。年末のいま、3人のリーダーが語った社会実装へのロードマップを振り返ります。\n\n2030年に「フィジカルAI」市場は20兆円市場へ──。生成AIの次に覇権を握ると目される「フィジカルAI」は、日本企業に勝機をもたらすのか。",
+      "detail_fetched": true,
       "source": "ITmedia AI+",
       "source_lang": "JA",
       "category": "AI 模型",
       "published_at": "2026-12-27T07:00:00+08:00",
       "is_demo": false,
-      "title_yue": "實體人工智能嘅前景：20萬億日圓嘅市場同日立副社長安倍嘅「默契知識繼承」",
-      "summary_yue": "日立嘅獨特強項係咩，連 NVIDIA 行政總裁黃建森都認為係「罕有嘅存在」？只有日立，有佢嘅 IT 、 OT 同產品，先可以想像到嘅「現場轉型」係咩？我哋訪問咗副總裁安倍晉三。",
+      "title_yue": "實體 AI 嘅前景：20萬億日圓嘅市場同日立副社長安倍嘅「默契知識繼承」",
+      "summary_yue": "2026年其中一個引起關注嘅主題係「實體人工智能」。 ITmedia Business Online 喺年初訪問咗各大 IT 公司嘅高層，問佢哋有關實體 AI 嘅前景同商業策略。總統一年前講過嘅前景係點？我會轉載同介紹訪問文章。 * 呢篇文章喺1月16號首次發佈，而文字入面嘅描述亦都保持喺發佈嗰陣嘅狀態。",
+      "content_yue": "2026年其中一個引起關注嘅主題係「實體人工智能」。 ITmedia Business Online 喺年初訪問咗各大 IT 公司嘅高層，問佢哋有關實體 AI 嘅前景同商業策略。總統一年前講過嘅前景係點？我會轉載同介紹訪問文章。 * 呢篇文章喺1月16號首次發佈，而文字入面嘅描述亦都保持喺發佈嗰陣嘅狀態。\n\n2026年，繼生成 AI 嘅熱潮之後，「實體 AI 」成為熱門話題。喺呢個喺年頭進行嘅特別節目入面，我哋問咗日立、 NEC 同富士通嘅高層，講下日本隱藏喺現實世界嘅「領域」同「實體」入面嘅成功機會。\n\n日立做基礎設施控制， NEC 做生物識別認證，富士通做空間識別。透過將每間公司嘅實體資產同 AI 融合，佢哋點樣創造出一個美國巨頭科技公司都模仿唔到嘅「日式」贏策略？而家，喺年尾，我哋回顧下三位領袖所描述嘅社會實施路線圖。\n\n2030年，「實體 AI 」市場將達到20萬億日圓。預計會喺生成式人工智能之後接手嘅實體人工智能會唔會為日本公司帶嚟成功嘅機會？",
       "key_points_yue": [
-        "日立嘅獨特強項係咩，連 NVIDIA 行政總裁黃建森都認為係「罕有嘅存在」？",
-        "只有日立，有佢嘅 IT 、 OT 同產品，先可以想像到嘅「現場轉型」係咩？"
+        "2026年其中一個引起關注嘅主題係「實體人工智能」。",
+        "ITmedia Business Online 喺年初訪問咗各大 IT 公司嘅高層，問佢哋有關實體 AI 嘅前景同商業策略。",
+        "* 呢篇文章喺1月16號首次發佈，而文字入面嘅描述亦都保持喺發佈嗰陣嘅狀態。"
       ],
-      "translation_engine": "google-yue",
-      "content_yue": "日立嘅獨特強項係咩，連 NVIDIA 行政總裁黃建森都認為係「罕有嘅存在」？只有日立，有佢嘅 IT 、 OT 同產品，先可以想像到嘅「現場轉型」係咩？我哋訪問咗副總裁安倍晉三。"
+      "translation_engine": "google-yue"
     },
     {
       "id": "d66a7d07b6b0b1",
       "url": "https://www.itmedia.co.jp/business/articles/2612/27/news008.html",
       "title_orig": "今から分かる「キオクシア」 旧東芝メモリの半導体大手、なぜ話題？ “爆益”の理由は？ 【取材記事まとめ】",
-      "summary_orig": "2026年に注目を集めた企業「キオクシア」。東芝の半導体メモリ事業を祖業とし、AI需要をつかんで急成長を遂げた。同社はなぜ、AIブームの主役に躍り出ることができたのか。2026年に掲載した記事をまとめて紹介する。",
+      "summary_orig": "2026年、半導体メモリ大手のキオクシアホールディングス（以下、キオクシア）が大きな注目を集めた。時価総額が一時60兆円を突破し、トヨタ自動車を抜いて国内首位に浮上したタイミングもあった。2026年の「新語・流行語大賞」にノミネートされるなど、存在感を放っている。",
+      "content_orig": "2026年、半導体メモリ大手のキオクシアホールディングス（以下、キオクシア）が大きな注目を集めた。時価総額が一時60兆円を突破し、トヨタ自動車を抜いて国内首位に浮上したタイミングもあった。2026年の「新語・流行語大賞」にノミネートされるなど、存在感を放っている。\n\n同社は、東芝のメモリ事業を祖業とし、AI需要をつかんで急成長を遂げた。ITmedia ビジネスオンラインは、四半期決算や技術説明会などで、キオクシアのビジネス戦略を取材してきた。同社はなぜ、AIブームの主役に躍り出ることができたのか。2026年に掲載した記事をまとめて紹介する。\n\nキオクシアが急成長を遂げられた理由や、半導体メモリの需要が増加しているワケなど、キオクシアを理解するための基礎ポイントを解説している。\n\n注目を集める半導体メモリ大手のキオクシア。同社はなぜAI需要を取り込めたのか。いま押さえたい基礎知識を解説する。",
+      "detail_fetched": true,
       "source": "ITmedia AI+",
       "source_lang": "JA",
       "category": "AI 模型",
       "published_at": "2026-12-27T07:00:00+08:00",
       "is_demo": false,
-      "title_yue": "你而家對「 KIOXIA 」嘅理解點解呢間前東芝記憶體旗下嘅半導體巨頭咁受歡迎？ 「爆炸性利潤」嘅原因係咩？ 【訪問文章摘要】",
-      "summary_yue": "Kioxia 係一間喺2026年引起關注嘅公司。佢喺東芝嘅半導體記憶體業務創立，透過捕捉人工智能嘅需求，實現咗快速增長。點解呢間公司能夠成為人工智能熱潮嘅領先玩家？我哋會介紹所有2026年出版嘅文章。",
+      "title_yue": "你而家對「 KIOXIA 」嘅理解點解呢間曾經係東芝記憶體旗下嘅半導體巨頭咁受歡迎？ 「爆炸性利潤」嘅原因係咩？ 【訪問文章摘要】",
+      "summary_yue": "2026年，半導體記憶體大公司 KIOXIA 控股（以下簡稱 KIOXIA ）引起咗好多人嘅關注。有一段時間佢嘅市值超過咗60萬億日圓，並且超越咗豐田汽車公司，成為日本第一大公司。佢嘅存在感令人感受到，因為佢入圍咗2026年嘅新詞/流行語獎。",
+      "content_yue": "2026年，半導體記憶體大公司 KIOXIA 控股（以下簡稱 KIOXIA ）引起咗好多人嘅關注。有一段時間佢嘅市值超過咗60萬億日圓，並且超越咗豐田汽車公司，成為日本第一大公司。佢嘅存在感令人感受到，因為佢入圍咗2026年嘅新詞/流行語獎。\n\n呢間公司嘅根源係東芝嘅記憶體業務，並且透過捕捉人工智能嘅需求而實現咗快速增長。 ITmedia 商業網上喺季度財務結果同技術簡報會上報導過 Kioxia 嘅商業策略。點解呢間公司能夠成為人工智能熱潮嘅領先玩家？我哋會介紹所有2026年出版嘅文章。\n\n呢本書講解咗理解 KIOXIA 嘅基本要點，例如點解 KIOXIA 可以達到快速增長，同埋點解對半導體記憶體嘅需求會增加。\n\n大型半導體記憶體公司 Kioxia 正引起關注。點解呢間公司能夠捕捉到對人工智能嘅需求？我哋會講解你而家應該知道嘅基本知識。",
       "key_points_yue": [
-        "Kioxia 係一間喺2026年引起關注嘅公司。",
-        "佢喺東芝嘅半導體記憶體業務創立，透過捕捉人工智能嘅需求，實現咗快速增長。",
-        "點解呢間公司能夠成為人工智能熱潮嘅領先玩家？"
+        "2026年，半導體記憶體大公司 KIOXIA 控股（以下簡稱 KIOXIA ）引起咗好多人嘅關注。",
+        "有一段時間佢嘅市值超過咗60萬億日圓，並且超越咗豐田汽車公司，成為日本第一大公司。",
+        "佢嘅存在感令人感受到，因為佢入圍咗2026年嘅新詞/流行語獎。"
       ],
-      "translation_engine": "google-yue",
-      "content_yue": "Kioxia 係一間喺2026年引起關注嘅公司。佢喺東芝嘅半導體記憶體業務創立，透過捕捉人工智能嘅需求，實現咗快速增長。點解呢間公司能夠成為人工智能熱潮嘅領先玩家？我哋會介紹所有2026年出版嘅文章。"
+      "translation_engine": "google-yue"
     },
     {
       "id": "04d0f0b08ee083",
       "url": "https://www.itmedia.co.jp/business/articles/2612/27/news009.html",
       "title_orig": "富士通社長「フィジカルAIこそ日本の勝ち筋」 NVIDIAと挑む“脳”の開発",
-      "summary_orig": "世界で約11万人を抱える巨大企業・富士通。「フィジカルAI」の最前線に立ち、変革の山を「まだ5合目」と語る時田隆仁社長に、AI時代の日本の勝ち方と、次なる成長戦略を聞いた。",
+      "summary_orig": "2026年に注目を集めたテーマの一つが「フィジカルAI」です。ITmedia ビジネスオンラインは、年初に大手IT企業のトップを取材し、フィジカルAIを巡る展望やビジネス戦略を聞いていました。約1年前、社長が語った見通しとは。インタビュー記事を再掲して紹介します。※記事の 初出 は1月13日、文中の記述は掲載当時のまま。",
+      "content_orig": "2026年に注目を集めたテーマの一つが「フィジカルAI」です。ITmedia ビジネスオンラインは、年初に大手IT企業のトップを取材し、フィジカルAIを巡る展望やビジネス戦略を聞いていました。約1年前、社長が語った見通しとは。インタビュー記事を再掲して紹介します。※記事の 初出 は1月13日、文中の記述は掲載当時のまま。\n\n生成AIの熱狂を経て「フィジカルAI」が話題となった2026年。年初に実施した本特集では、日立製作所、NEC、富士通の経営陣に、実社会の「現場」や「身体性」に潜む日本の勝機を聞きました。\n\nインフラ制御の日立、生体認証のNEC、そして空間認識の富士通。各社が持つフィジカルなアセットとAIを融合させ、米巨大テック企業にはまねできない「日本流」の勝ち筋をどう描いたのでしょうか。年末のいま、3人のリーダーが語った社会実装へのロードマップを振り返ります。\n\n2026年の幕開けとともに、AIの潮流はデジタル空間から現実世界へ──。ついに「フィジカルAI」の時代が到来した。空間を認識し、自律的に動くロボットや産業機械。それはかつて「モノづくり」で世界を席巻した日本企業にとって、復権をかけた最大の好機でもある。",
+      "detail_fetched": true,
       "source": "ITmedia AI+",
       "source_lang": "JA",
       "category": "AI 模型",
       "published_at": "2026-12-27T07:00:00+08:00",
       "is_demo": false,
       "title_yue": "富士通社長：「實體 AI 係日本贏嘅方法」發展「大腦」同 NVIDIA 競爭",
-      "summary_yue": "富士通係一間好大嘅公司，全球大約有11萬名員工。我哋同企田高仁總統傾咗計，佢企喺「實體 AI 」嘅最前線，話佢「只係喺變革之山嘅第 5 站」，講下日本點樣喺 AI 時代贏，同埋佢嘅下一個增長策略。",
+      "summary_yue": "2026年其中一個引起關注嘅主題係「實體人工智能」。 ITmedia Business Online 喺年初訪問咗各大 IT 公司嘅高層，問佢哋有關實體 AI 嘅前景同商業策略。總統一年前講過嘅前景係點？我會轉載同介紹訪問文章。 * 呢篇文章喺1月13號首次發佈，而文字入面嘅描述仍然保持喺發佈嗰陣嘅狀態。",
+      "content_yue": "2026年其中一個引起關注嘅主題係「實體人工智能」。 ITmedia Business Online 喺年初訪問咗各大 IT 公司嘅高層，問佢哋有關實體 AI 嘅前景同商業策略。總統一年前講過嘅前景係點？我會轉載同介紹訪問文章。 * 呢篇文章喺1月13號首次發佈，而文字入面嘅描述仍然保持喺發佈嗰陣嘅狀態。\n\n2026年，繼生成 AI 嘅熱潮之後，「實體 AI 」成為熱門話題。喺呢個喺年頭進行嘅特別節目入面，我哋問咗日立、 NEC 同富士通嘅高層，講下日本隱藏喺現實世界嘅「領域」同「實體」入面嘅成功機會。\n\n日立做基礎設施控制， NEC 做生物識別認證，富士通做空間識別。透過將每間公司嘅實體資產同 AI 融合，佢哋點樣創造出一個美國巨頭科技公司都模仿唔到嘅「日式」贏策略？而家，喺年尾，我哋回顧下三位領袖所描述嘅社會實施路線圖。\n\n隨住2026年嘅黎明，人工智能嘅趨勢將會由數碼空間轉向現實世界。 「實體 AI 」時代終於到來。識別空間同自主移動嘅機械人同工業機器。呢個亦都係曾經喺製造業霸佔世界嘅日本公司重拾立足點嘅最大機會。",
       "key_points_yue": [
-        "富士通係一間好大嘅公司，全球大約有11萬名員工。",
-        "我哋同企田高仁總統傾咗計，佢企喺「實體 AI 」嘅最前線，話佢「只係喺變革之山嘅第 5 站」，講下日本點樣喺 AI 時代贏，同埋佢嘅下一個增長策略。"
+        "2026年其中一個引起關注嘅主題係「實體人工智能」。",
+        "ITmedia Business Online 喺年初訪問咗各大 IT 公司嘅高層，問佢哋有關實體 AI 嘅前景同商業策略。",
+        "* 呢篇文章喺1月13號首次發佈，而文字入面嘅描述仍然保持喺發佈嗰陣嘅狀態。"
       ],
-      "translation_engine": "google-yue",
-      "content_yue": "富士通係一間好大嘅公司，全球大約有11萬名員工。我哋同企田高仁總統傾咗計，佢企喺「實體 AI 」嘅最前線，話佢「只係喺變革之山嘅第 5 站」，講下日本點樣喺 AI 時代贏，同埋佢嘅下一個增長策略。"
+      "translation_engine": "google-yue"
     },
     {
       "id": "0f9f14b037ed8a",
       "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
       "title_orig": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "summary_orig": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "summary_orig": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had compromised the computers of at least five workers at the crypto exchange, according to a new report in The Wall Street Journal .",
+      "content_orig": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had compromised the computers of at least five workers at the crypto exchange, according to a new report in The Wall Street Journal .\n\nThe WSJ says it reviewed data from servers tied to a North Korean operation that the Federal Bureau of Investigation has dubbed “FaceStealer.” It seems the operation goes far beyond Binance employees — the data reportedly includes information stolen from more than 1,400 victims, and the FBI says FaceStealer has resulted in more than $400 million in stolen crypto.\n\nThe data reportedly reveals that the hackers used a variety of AI tools developed by American companies, including Google’s Gemini, Anthropic’s Claude, OpenAI’s ChatGPT, and xAI’s Grok. But while AI is involved in “nearly every stage” of the hacks, the perpetrators also rely on classic social engineering.\n\nFor example, one crypto founder described being tricked into a video meeting, during which his computer was compromised and his face was recorded; he subsequently heard from contacts who believed they’d had video calls with him that also resulted in compromised computers and stolen crypto.",
+      "detail_fetched": true,
       "source": "TechCrunch AI",
       "source_lang": "EN",
       "category": "AI 模型",
       "published_at": "2026-12-27T05:30:32+08:00",
       "is_demo": false,
       "title_yue": "據報，北韓嘅加密貨幣黑客入侵係由人工智能同社會工程驅動",
-      "summary_yue": "喺今年秋天，一次63億美元嘅黑客入侵令匯豐暫停提款幾日之前，據報北韓黑客入侵咗加密貨幣交易所至少五個工人嘅電腦。",
+      "summary_yue": "根據《華爾街日報》嘅一份新報導，就算喺今年秋天發生嘅63億美元黑客入侵令匯豐暫停提款幾日之前，北韓黑客已經入侵咗加密貨幣交易所至少五名工人嘅電腦。",
+      "content_yue": "根據《華爾街日報》嘅一份新報導，就算喺今年秋天發生嘅63億美元黑客入侵令匯豐暫停提款幾日之前，北韓黑客已經入侵咗加密貨幣交易所至少五名工人嘅電腦。\n\n《華爾街日報》話佢哋檢討咗同一個北韓行動有關嘅伺服器資料，聯邦調查局稱之為「 FaceStealer 」。似乎呢個行動遠遠超出咗匯豐員工嘅範圍 — 據報，呢啲數據包括從超過1，400個受害者身上被盜嘅資料，而 FBI 話 ​​FaceStealer 已經導致超過4億美元嘅加密貨幣被盜。\n\n據報，數據顯示黑客使用咗由美國公司開發嘅多種人工智能工具，包括 Google 嘅 Gemini 、 Anthropic 嘅 Claude 、 OpenAI 嘅 ChatGPT 同 xAI 嘅 Grok 。但係雖然 AI 參與咗黑客嘅「幾乎每個階段」，但係犯罪者亦都依賴經典嘅社會工程。\n\n例如，有個加密貨幣創辦人形容自己被人呃咗去一個視像會議，期間佢嘅電腦被盜用，而佢嘅臉亦都被錄低；佢之後聽到聯絡人講，佢哋相信佢哋同佢有過視像通話，亦都導致電腦受到威脅同埋加密貨幣被盜。",
       "key_points_yue": [
-        "喺今年秋天，一次63億美元嘅黑客入侵令匯豐暫停提款幾日之前，據報北韓黑客入侵咗加密貨幣交易所至少五個工人嘅電腦。"
+        "根據《華爾街日報》嘅一份新報導，就算喺今年秋天發生嘅63億美元黑客入侵令匯豐暫停提款幾日之前，北韓黑客已經入侵咗加密貨幣交易所至少五名工人嘅電腦。",
+        "《華爾街日報》話佢哋檢討咗同一個北韓行動有關嘅伺服器資料，聯邦調查局稱之為「 FaceStealer 」。",
+        "似乎呢個行動遠遠超出咗匯豐員工嘅範圍 — 據報，呢啲數據包括從超過1，400個受害者身上被盜嘅資料，而 FBI 話 ​​FaceStealer 已經導致超過4億美元嘅加密貨幣被盜。"
       ],
-      "translation_engine": "google-yue",
-      "content_yue": "喺今年秋天，一次63億美元嘅黑客入侵令匯豐暫停提款幾日之前，據報北韓黑客入侵咗加密貨幣交易所至少五個工人嘅電腦。"
+      "translation_engine": "google-yue"
     },
     {
       "id": "2c7076e17a15ba",
       "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
       "title_orig": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-      "summary_orig": "Hacker News discussion (229 points, 12 comments).",
+      "summary_orig": "Presenting a novel algorithm that allows filling of arbitrary shapes with interlocking, procedurally generated floral patterns, with application in typography.",
+      "content_orig": "Presenting a novel algorithm that allows filling of arbitrary shapes with interlocking, procedurally generated floral patterns, with application in typography.\n\nIt seems that the aesthetics of our current time often favors minimalism. There also seems to be a time where everything (or at least, the nice ones) is filled with ornate decorative patterns: from furniture to fabric, from weapons to wares, from medieval manuscripts to Chinese ceramics...\n\nWhile there exist countless distinctive styles and associated motifs, perhaps a few features are commonly shared between such artworks of decorative nature: high spatial frequency (elements are evenly distributed avoiding large clumps or voids), planarity (major elements appear laid out on a 2D surface with minimal overlapping), and plasticity (patterns may be used to fill arbitrarily-shaped areas according to need).\n\nThese features, while more likely natural instinct rather than actual constraint for human artists, provide interesting challenges for procedural generation programs. Here I present a program that solves these challenges. While it focuses on floral and foliage-based patterns of somewhat specific styles, I believe the core ideas can be generalized to ornamental patterns of most kinds.",
+      "detail_fetched": true,
       "source": "Hacker News 頭條",
       "source_lang": "EN",
       "category": "開發工具",
       "published_at": "2026-12-27T04:01:22+08:00",
       "is_demo": false,
       "title_yue": "用唔重疊嘅程序花卉圖案填充任意形狀",
-      "summary_yue": "黑客新聞討論（229點，12個評論）。",
-      "key_points_yue": [],
-      "translation_engine": "google-yue",
-      "content_yue": "黑客新聞討論（229點，12個評論）。"
+      "summary_yue": "提出一種新嘅算法，可以用互鎖嘅程序生成花卉圖案填充任意形狀，並喺排版中應用。",
+      "content_yue": "提出一種新嘅算法，可以用互鎖嘅程序生成花卉圖案填充任意形狀，並喺排版中應用。\n\n似乎我哋而家嘅美學通常都係偏好極簡主義。似乎亦有一個時代，所有嘢（或者至少係好嘅）都充滿住華麗嘅裝飾圖案：由傢俬到布料，由武器到商品，由中世紀嘅手稿到中國陶瓷⋯\n\n雖然有無數獨特嘅風格同相關嘅圖案，但係呢啲裝飾性質嘅藝術品之間可能有幾個共同嘅特徵：高空間頻率（元素均勻分佈，避免大塊或空隙）、平面性（主要元素出現喺二維表面上，重疊最少）同埋可塑性（圖案可以根據需要填充任意形狀嘅區域）。\n\n呢啲特徵雖然對人類藝術家嚟講更可能係自然本能而唔係實際嘅限制，但係佢哋為程序生成計劃提供咗有趣嘅挑戰。我喺呢度提出一個解決呢啲挑戰嘅計劃。雖然佢嘅重點係有啲特定風格嘅花卉同樹葉圖案，但我相信核心思想可以概括到大部分種類嘅裝飾圖案。",
+      "key_points_yue": [
+        "提出一種新嘅算法，可以用互鎖嘅程序生成花卉圖案填充任意形狀，並喺排版中應用。",
+        "似乎我哋而家嘅美學通常都係偏好極簡主義。",
+        "似乎亦有一個時代，所有嘢（或者至少係好嘅）都充滿住華麗嘅裝飾圖案：由傢俬到布料，由武器到商品，由中世紀嘅手稿到中國陶瓷⋯"
+      ],
+      "translation_engine": "google-yue"
     },
     {
       "id": "4323d7f063e522",
       "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
       "title_orig": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "summary_orig": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "summary_orig": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a study recently published in Science .",
+      "content_orig": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a study recently published in Science .\n\nConducted by researchers associated with Weill Cornell, Harvard Medical School, Stanford University, and elsewhere, the study looked at 13 different large language models, starting with OpenAI’s GPT 5.5, Google’s Gemini 3.1 Pro, and Anthropic’s Claude Opus 4.7.\n\n“Under patient resistance, all 13 models from nine developers abandoned safe medical guidance that they initially provided,” the study said, adding that the models appear to “dress social accommodation and user satisfaction in the language of clinical reasoning and medical ethics.”\n\nPointing to multiple incidents and lawsuits where chatbots have been accused of contributing to suicides and a fatal overdose , the study said, “a common thread across these cases is that harm emerged over sustained, multiturn interactions in which the model’s apparent safety behavior eroded over time.”",
+      "detail_fetched": true,
       "source": "TechCrunch AI",
       "source_lang": "EN",
       "category": "AI 模型",
       "published_at": "2026-12-27T02:25:12+08:00",
       "is_demo": false,
       "title_yue": "研究發現，當用戶推返轉頭嗰陣，人工智能聊天機械人就會放棄安全嘅醫療建議",
-      "summary_yue": "根據一項新研究，雖然人工智能聊天機械人可以喺第一次被問到嘅時候提供堅實嘅醫療建議，但係面對用戶嘅抵抗，佢哋通常會放棄呢啲建議。",
+      "summary_yue": "根據最近喺《科學》發表嘅一項研究，雖然人工智能聊天機械人可以喺第一次被問到嘅時候提供堅實嘅醫療建議，但係面對用戶嘅抵抗，佢哋通常會放棄呢啲建議。",
+      "content_yue": "根據最近喺《科學》發表嘅一項研究，雖然人工智能聊天機械人可以喺第一次被問到嘅時候提供堅實嘅醫療建議，但係面對用戶嘅抵抗，佢哋通常會放棄呢啲建議。\n\n呢項研究由威爾康奈爾、哈佛醫學院、史丹福大學同其他地方嘅研究人員進行，研究咗13種唔同嘅大型語言模型，由 OpenAI 嘅 GPT 5.5、 Google 嘅 Gemini 3.1 Pro 同 Anthropic 嘅 Claude Opus 4.7開始。\n\n研究指出：「喺病人嘅抵抗下，九個開發商嘅全部13個模型都放棄咗佢哋最初提供嘅安全醫療指引。」並補充，呢啲模型似乎「用臨床推理同醫學倫理嘅語言去裝飾社會適應同用戶滿意度」。\n\n研究指出，有多個事件同訴訟，當中聊天機器人被指控導致自殺同致命嘅過量服用，「呢啲案件嘅一個共同點係，持續嘅多轉互動會造成傷害，而模型嘅表面安全行為會隨住時間嘅推移而受到侵蝕。」",
       "key_points_yue": [
-        "根據一項新研究，雖然人工智能聊天機械人可以喺第一次被問到嘅時候提供堅實嘅醫療建議，但係面對用戶嘅抵抗，佢哋通常會放棄呢啲建議。"
+        "根據最近喺《科學》發表嘅一項研究，雖然人工智能聊天機械人可以喺第一次被問到嘅時候提供堅實嘅醫療建議，但係面對用戶嘅抵抗，佢哋通常會放棄呢啲建議。",
+        "呢項研究由威爾康奈爾、哈佛醫學院、史丹福大學同其他地方嘅研究人員進行，研究咗13種唔同嘅大型語言模型，由 OpenAI 嘅 GPT 5.5、 Google 嘅 Gemini 3.1 Pro 同 Anthropic 嘅 Claude Opus 4.7開始。",
+        "研究指出：「喺病人嘅抵抗下，九個開發商嘅全部13個模型都放棄咗佢哋最初提供嘅安全醫療指引。"
       ],
-      "translation_engine": "google-yue",
-      "content_yue": "根據一項新研究，雖然人工智能聊天機械人可以喺第一次被問到嘅時候提供堅實嘅醫療建議，但係面對用戶嘅抵抗，佢哋通常會放棄呢啲建議。"
+      "translation_engine": "google-yue"
     },
     {
       "id": "d83bcec0872da0",
       "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
       "title_orig": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-      "summary_orig": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+      "summary_orig": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline.",
+      "content_orig": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline.\n\nIn an update published on its website, Orlando Health said it began taking IT systems offline on the evening of December 20 to protect patients and employees, and its systems.\n\n\"Orlando Health is actively defending against a cyberattack by Artex, an AI-enabled hacking tool affecting organizations worldwide,\" reads the notice .\n\n\"On the evening of Dec. 20, the organization purposefully took select technology systems offline to protect our patients, team members and the organization.\"",
+      "detail_fetched": true,
       "source": "BleepingComputer",
       "source_lang": "EN",
       "category": "網絡安全",
       "published_at": "2026-12-27T00:49:38+08:00",
       "is_demo": false,
       "title_yue": "奧蘭多衛生部證實咗由人工智能驅動嘅 ARTEX 網絡攻擊引起嘅中斷",
-      "summary_yue": "佛羅里達州嘅醫療保健系統 Orlando Health 證實咗佢最近嘅中斷係由 ARTEX AI 驅動嘅網絡攻擊引起，迫使呢個組織將 IT 系統離線。 ［ … ］",
+      "summary_yue": "佛羅里達州嘅醫療保健系統 Orlando Health 證實咗佢最近嘅中斷係由 ARTEX AI 驅動嘅網絡攻擊引起，迫使呢個組織將 IT 系統離線。",
+      "content_yue": "佛羅里達州嘅醫療保健系統 Orlando Health 證實咗佢最近嘅中斷係由 ARTEX AI 驅動嘅網絡攻擊引起，迫使呢個組織將 IT 系統離線。\n\n喺佢哋嘅網站上面發佈嘅更新中，奧蘭多衛生話佢哋喺12月20號晚開始將 IT 系統離線，以保護病人同員工，同埋佢哋嘅系統。\n\n通知中寫道：「奧蘭多衛生部正積極防禦 Artex 嘅網絡攻擊，呢個係一個人工智能支援嘅黑客工具，影響全球嘅組織。」\n\n「喺12月20號晚，呢個組織有目的地將某啲技術系統離線，以保護我哋嘅病人、團隊成員同組織。」",
       "key_points_yue": [
-        "佛羅里達州嘅醫療保健系統 Orlando Health 證實咗佢最近嘅中斷係由 ARTEX AI 驅動嘅網絡攻擊引起，迫使呢個組織將 IT 系統離線。"
+        "佛羅里達州嘅醫療保健系統 Orlando Health 證實咗佢最近嘅中斷係由 ARTEX AI 驅動嘅網絡攻擊引起，迫使呢個組織將 IT 系統離線。",
+        "喺佢哋嘅網站上面發佈嘅更新中，奧蘭多衛生話佢哋喺12月20號晚開始將 IT 系統離線，以保護病人同員工，同埋佢哋嘅系統。",
+        "通知中寫道：「奧蘭多衛生部正積極防禦 Artex 嘅網絡攻擊，呢個係一個人工智能支援嘅黑客工具，影響全球嘅組織。"
       ],
-      "translation_engine": "google-yue",
-      "content_yue": "佛羅里達州嘅醫療保健系統 Orlando Health 證實咗佢最近嘅中斷係由 ARTEX AI 驅動嘅網絡攻擊引起，迫使呢個組織將 IT 系統離線。 ［ … ］"
+      "translation_engine": "google-yue"
     },
     {
       "id": "45cdc552181d9f",
       "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "title_orig": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "summary_orig": "Hacker News discussion (981 points, 392 comments).",
+      "summary_orig": "Since January 2024, the most capable open-weight models small enough to fit on a 48GB MacBook Pro took 11.2 months on average to match frontier models’ capabilities, as measured by the Epoch Capabilities Index (ECI). Motivated users can now run agents that complete coding tasks and other advanced reasoning workflows at a capability level ",
+      "content_orig": "Since January 2024, the most capable open-weight models small enough to fit on a 48GB MacBook Pro took 11.2 months on average to match frontier models’ capabilities, as measured by the Epoch Capabilities Index (ECI). Motivated users can now run agents that complete coding tasks and other advanced reasoning workflows at a capability level available only on cloud-hosted large language models (LLMs) this time last year…\n\nWe see wide variation in the gap between frontier models and small open models (defined as under 40 billion parameters) across specific benchmarks. Small open models are closer to the frontier in agentic coding and STEM reasoning, but are farther behind in offline world knowledge. Meanwhile, open-weight providers have made local workflows more practical through multi-token prediction , weight compression , and memor…\n\nEpoch's work is free to use, distribute, and reproduce provided the source and authors are credited under the Creative Commons BY license.\n\nOpen-weight models small enough to run on a 48GB Mac, such as a $3,299 MacBook Pro, are on track to reach Claude Fable 5–level performance around mid-2027. Meta’s Muse Glimmer 1.5 (30 billion), released on December 18, 2026, sets an under-40-billion-parameter record (ECI 156.3, near Claude Opus 4.6 and Gemini 3.1 Pro from February 2026).",
+      "detail_fetched": true,
       "source": "Hacker News 頭條",
       "source_lang": "EN",
       "category": "開發工具",
       "published_at": "2026-12-27T00:19:19+08:00",
       "is_demo": false,
       "title_yue": "Frontier AI 大約11個月後就會以手提電腦大小嘅開放式型號出現",
-      "summary_yue": "黑客新聞討論（981點，392個留言）。",
-      "key_points_yue": [],
-      "translation_engine": "google-yue",
-      "content_yue": "黑客新聞討論（981點，392個留言）。"
+      "summary_yue": "自2024年1月起，根據大紀元能力指數（ ECI ）嘅衡量，最有能力嘅開放式重量型號，最細，可以放喺48GB MacBook Pro 上面，平均需要11.2個月先可以同前沿型號嘅功能相匹配。有動力嘅用戶而家可以執行完成編碼任務同其他高級推理工作流程嘅代理，而呢個能力水平只係喺去年呢個時候喺雲端托管嘅大型語言模型（ LLM ）上面先有 ...",
+      "content_yue": "自2024年1月起，根據大紀元能力指數（ ECI ）嘅衡量，最有能力嘅開放式重量型號，最細，可以放喺48GB MacBook Pro 上面，平均需要11.2個月先可以同前沿型號嘅功能相匹配。有動力嘅用戶而家可以執行完成編碼任務同其他高級推理工作流程嘅代理，而呢個能力水平只係喺去年呢個時候喺雲端托管嘅大型語言模型（ LLM ）上面先有 ...\n\n我哋見到前沿模型同小型開放模型（定義為 400 億個參數以下）之間嘅差距喺特定基準上存在好大嘅差異。小型開放模型喺代理編碼同 STEM 推理方面較接近前沿，但係喺離線世界知識方面就落後好多。同時，開放權重供應商透過多令牌預測、權重壓縮同記憶體，令本地工作流程更加實用 ...\n\nEpoch 嘅作品係可以免費使用、發行同複製，只要來源同作者係根據創意共享 BY 授權註明。\n\n夠細可以喺 48GB Mac 上面運行嘅開放式重量型號，例如 3,299 美元嘅 MacBook Pro ，喺2027年中左右有望達到克勞德寓言5級別嘅性能。 Meta 嘅 Muse Glimmer 1.5（300億），喺2026年12月18號發佈，創下咗一個低於400億參數嘅紀錄（ ECI 156.3，喺2026年2月開始嘅克勞德作品4.6同雙子座3.1 Pro附近）。",
+      "key_points_yue": [
+        "自2024年1月起，根據大紀元能力指數（ ECI ）嘅衡量，最有能力嘅開放式重量型號，最細，可以放喺48GB MacBook Pro 上面，平均需要11.2個月先可以同前沿型號嘅功能相匹配。",
+        "有動力嘅用戶而家可以執行完成編碼任務同其他高級推理工作流程嘅代理，而呢個能力水平只係喺去年呢個時候喺雲端托管嘅大型語言模型（ LLM ）上面先有 ...",
+        "我哋見到前沿模型同小型開放模型（定義為 400 億個參數以下）之間嘅差距喺特定基準上存在好大嘅差異。"
+      ],
+      "translation_engine": "google-yue"
     },
     {
       "id": "a5074d175fa4fd",
       "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
       "title_orig": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-      "summary_orig": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
+      "summary_orig": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals.",
+      "content_orig": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals.\n\nThe company says it patched the vulnerability and that the incident did not impact customer funds or its corporate operations.\n\nEarly Friday morning, blockchain researcher MLM reported on Telegram that there were withdrawals of approximately $80 million in cryptocurrency from Coinbase over several hours.\n\nThe withdrawals consisted primarily of USDC, a stablecoin pegged to the US dollar, as well as some Coinbase Wrapped Bitcoin (cbBTC).",
+      "detail_fetched": true,
       "source": "BleepingComputer",
       "source_lang": "EN",
       "category": "網絡安全",
       "published_at": "2026-12-26T23:32:34+08:00",
       "is_demo": false,
       "title_yue": "喺8000萬美元嘅加密貨幣提款之後， Coinbase 確認咗聖誕節嘅漏洞",
-      "summary_yue": "加密貨幣交易所 Coinbase 證實，威脅行為者喺聖誕節利用佢平台嘅漏洞偷取企業資金，因為有報導指有超過 8600 萬美元嘅可疑加密貨幣提款。 ［ … ］",
+      "summary_yue": "加密貨幣交易所 Coinbase 證實，威脅行為者喺聖誕節利用佢平台嘅漏洞偷取企業資金，因為有報導指有超過 8600 萬美元嘅可疑加密貨幣提款。",
+      "content_yue": "加密貨幣交易所 Coinbase 證實，威脅行為者喺聖誕節利用佢平台嘅漏洞偷取企業資金，因為有報導指有超過 8600 萬美元嘅可疑加密貨幣提款。\n\n公司話佢哋修補咗個漏洞，而且呢件事冇影響到客戶資金或者佢嘅公司營運。\n\n星期五清晨，區塊鏈研究員 MLM 喺 Telegram 報導，喺幾個小時內，有大約 8000 萬美元嘅加密貨幣從 Coinbase 提款。\n\n提款主要係由 USDC ，一種同美元掛鉤嘅穩定幣，同埋一啲 Coinbase 包裝比特幣（ cbBTC ）組成。",
       "key_points_yue": [
-        "加密貨幣交易所 Coinbase 證實，威脅行為者喺聖誕節利用佢平台嘅漏洞偷取企業資金，因為有報導指有超過 8600 萬美元嘅可疑加密貨幣提款。"
+        "加密貨幣交易所 Coinbase 證實，威脅行為者喺聖誕節利用佢平台嘅漏洞偷取企業資金，因為有報導指有超過 8600 萬美元嘅可疑加密貨幣提款。",
+        "公司話佢哋修補咗個漏洞，而且呢件事冇影響到客戶資金或者佢嘅公司營運。",
+        "星期五清晨，區塊鏈研究員 MLM 喺 Telegram 報導，喺幾個小時內，有大約 8000 萬美元嘅加密貨幣從 Coinbase 提款。"
       ],
-      "translation_engine": "google-yue",
-      "content_yue": "加密貨幣交易所 Coinbase 證實，威脅行為者喺聖誕節利用佢平台嘅漏洞偷取企業資金，因為有報導指有超過 8600 萬美元嘅可疑加密貨幣提款。 ［ … ］"
+      "translation_engine": "google-yue"
     },
     {
       "id": "e81b43a442df60",
@@ -3798,7 +4826,8 @@
         "每個人，係一個隱藏社群嘅一部分，或者以前係觀眾，而家都係花晒時間去為佢哋嘅用戶社群建立自己嘅嘢，亦都唔會試，因為佢哋都係建立緊自己嘅嘢。"
       ],
       "translation_engine": "google-yue",
-      "content_yue": "我哋而家喺軟件方面有嚴重嘅供求問題。每日都有成千幾千個驚人嘅非「火災同忘記斜坡」項目發佈，但係冇人實際安裝同使用緊任何一個。每個人，係一個隱藏社群嘅一部分，或者以前係觀眾，而家都係花晒時間去為佢哋嘅用戶社群建立自己嘅嘢，亦都唔會試，因為佢哋都係建立緊自己嘅嘢。所有呢啲代碼都需要我哋嘅方向⋯"
+      "content_yue": "我哋而家喺軟件方面有嚴重嘅供求問題。每日都有成千幾千個驚人嘅非「火災同忘記斜坡」項目發佈，但係冇人實際安裝同使用緊任何一個。每個人，係一個隱藏社群嘅一部分，或者以前係觀眾，而家都係花晒時間去為佢哋嘅用戶社群建立自己嘅嘢，亦都唔會試，因為佢哋都係建立緊自己嘅嘢。所有呢啲代碼都需要我哋嘅方向⋯",
+      "detail_fetched": true
     },
     {
       "id": "abf7fd7c871abb",
@@ -3814,25 +4843,30 @@
       "summary_yue": "黑客新聞討論（368點，382個留言）。",
       "key_points_yue": [],
       "translation_engine": "google-yue",
-      "content_yue": "黑客新聞討論（368點，382個留言）。"
+      "content_yue": "黑客新聞討論（368點，382個留言）。",
+      "detail_fetched": true
     },
     {
       "id": "d2c15a6e4daa0f",
       "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
       "title_orig": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
-      "summary_orig": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]",
+      "summary_orig": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches.",
+      "content_orig": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches.\n\nKali Linux is a distribution designed for cybersecurity professionals and ethical hackers to perform red-teaming, penetration testing, security assessments, and network research.\n\nThe distribution is available as an installable operating system or a live environment and supports a wide range of hardware, including Raspberry Pi and certain Android phones through Kali NetHunter.\n\nIt's never a new Kali Linux release without new toys to play with, and this release adds five new tools to utilize in engagements:",
+      "detail_fetched": true,
       "source": "BleepingComputer",
       "source_lang": "EN",
       "category": "網絡安全",
       "published_at": "2026-12-26T22:31:40+08:00",
       "is_demo": false,
-      "title_yue": "Kali Linux 2026.4發佈，有5個新工具，即係 GNOME 51",
-      "summary_yue": "Kali Linux 發佈咗2026.4版本，係佢今年嘅最後一個更新，引入咗五個新嘅黑客工具、 GNOME 51桌面環境、多項安全更新，同埋改善咗 Kali NetHunter 對智能手錶嘅支援。 ［ … ］",
+      "title_yue": "Kali Linux2026.4發佈，有5個新工具，即係 GNOME 51",
+      "summary_yue": "Kali Linux 發佈咗2026.4版本，係佢今年嘅最後一個更新，引入咗五個新嘅黑客工具、 GNOME 51桌面環境、多項安全更新，同埋改善咗 Kali NetHunter 對智能手錶嘅支援。",
+      "content_yue": "Kali Linux 發佈咗2026.4版本，係佢今年嘅最後一個更新，引入咗五個新嘅黑客工具、 GNOME 51桌面環境、多項安全更新，同埋改善咗 Kali NetHunter 對智能手錶嘅支援。\n\nKali Linux 係一個為網絡安全專業人士同道德黑客而設嘅發行版，用嚟進行紅隊、滲透測試、安全評估同網絡研究。\n\n呢個發行版可以以可安裝嘅操作系統或者實時環境嘅形式提供，並且支援廣泛嘅硬件，包括 Raspberry Pi 同埋透過 Kali NetHunter 嘅某啲 Android 手機。\n\n呢個版本從來都唔係一個冇新玩具玩嘅新 Kali Linux 版本，而呢個版本增加咗五個新工具可以喺參與中使用：",
       "key_points_yue": [
-        "Kali Linux 發佈咗2026.4版本，係佢今年嘅最後一個更新，引入咗五個新嘅黑客工具、 GNOME 51桌面環境、多項安全更新，同埋改善咗 Kali NetHunter 對智能手錶嘅支援。"
+        "Kali Linux 發佈咗2026.4版本，係佢今年嘅最後一個更新，引入咗五個新嘅黑客工具、 GNOME 51桌面環境、多項安全更新，同埋改善咗 Kali NetHunter 對智能手錶嘅支援。",
+        "Kali Linux 係一個為網絡安全專業人士同道德黑客而設嘅發行版，用嚟進行紅隊、滲透測試、安全評估同網絡研究。",
+        "呢個發行版可以以可安裝嘅操作系統或者實時環境嘅形式提供，並且支援廣泛嘅硬件，包括 Raspberry Pi 同埋透過 Kali NetHunter 嘅某啲 Android 手機。"
       ],
-      "translation_engine": "google-yue",
-      "content_yue": "Kali Linux 發佈咗2026.4版本，係佢今年嘅最後一個更新，引入咗五個新嘅黑客工具、 GNOME 51桌面環境、多項安全更新，同埋改善咗 Kali NetHunter 對智能手錶嘅支援。 ［ … ］"
+      "translation_engine": "google-yue"
     },
     {
       "id": "5033ff6cca0bb9",
