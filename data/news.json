@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-30T08:40:02.022905+08:00",
+  "updated_at": "2026-12-30T18:41:44.376482+08:00",
   "translation_engine": "mymemory-yue",
   "archive_after_days": 30,
-  "total_active": 272,
+  "total_active": 292,
   "available_months": [
     {
       "month": "2026-11",
@@ -12,6 +12,401 @@
     }
   ],
   "articles": [
+    {
+      "id": "0370ebddcacf67",
+      "url": "https://news.hada.io/topic?id=39998&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title_orig": "우리는 프라이버시가 목적이 아니라 수단임을 잊었다",
+      "summary_orig": "Carmela Troncoso는 40C3 강연 에서 프라이버시를 사람들이 권력 불균형에 맞설 수 있게 하는 수단 으로 봄 프라이버시 강화 기술(PET)로 정보 흐름을 차단해도 시스템이 할 수 있는 일까지 제한되는 것은 아님 연령 확인 과정에서 개인정보 노출을 줄여도 배제와 차별의 위험 은 그대로일 수 있음 PET를 평가할 때는 어떤 데이터를 숨겼는지보다 어떤 피해를 막거나 가능하게 했는지 따져야 함 PET 도입의 목표로 데이터 최소화보다 데이터 이용 목적 제한 이 더 적합하다고 제안함 프라이버시 강화 기술의 출발점 한때 활동가들의 요구에 머 …",
+      "content_orig": "Carmela Troncoso는 40C3 강연 에서 프라이버시를 사람들이 권력 불균형에 맞설 수 있게 하는 수단 으로 봄 프라이버시 강화 기술(PET)로 정보 흐름을 차단해도 시스템이 할 수 있는 일까지 제한되는 것은 아님 연령 확인 과정에서 개인정보 노출을 줄여도 배제와 차별의 위험 은 그대로일 수 있음 PET를 평가할 때는 어떤 데이터를 숨겼는지보다 어떤 피해를 막거나 가능하게 했는지 따져야 함 PET 도입의 목표로 데이터 최소화보다 데이터 이용 목적 제한 이 더 적합하다고 제안함 프라이버시 강화 기술의 출발점 한때 활동가들의 요구에 머 …",
+      "detail_fetched": true,
+      "source": "GeekNews Korea",
+      "source_lang": "KO",
+      "category": "開發工具",
+      "published_at": "2026-12-30T17:32:01+08:00",
+      "is_demo": false,
+      "title_yue": "我哋忘記咗私隱係一種手段，而唔係目的。",
+      "summary_yue": "喺40C3嘅一個講座入面，卡梅拉 · 特隆科索將私隱視為一種令人可以企出嚟對抗權力失衡嘅手段。用私隱增強技術（ PET ）阻止資訊流動唔會限制個系統可以做啲咩。即使喺年齡驗證過程中減少咗個人資料嘅曝光，排斥同歧視嘅風險仍然可能存在。評估 PET 嘅時候，係咩類型嘅數據 我哋一定要檢查啲咩傷害係防止咗或者啟用咗，而唔係個網站係咪被隱藏咗。有人提出，限制數據使用嘅目的比起將數據減至最低作為 PET 實施嘅目標更適合。私隱增強技術嘅起點。曾經，關於活動家嘅訴求 ...",
+      "content_yue": "喺40C3嘅一個講座入面，卡梅拉 · 特隆科索將私隱視為一種令人可以企出嚟對抗權力失衡嘅手段。用私隱增強技術（ PET ）阻止資訊流動唔會限制個系統可以做啲咩。即使喺年齡驗證過程中減少咗個人資料嘅曝光，排斥同歧視嘅風險仍然可能存在。評估 PET 嘅時候，係咩類型嘅數據 我哋一定要檢查啲咩傷害係防止咗或者啟用咗，而唔係個網站係咪被隱藏咗。有人提出，限制數據使用嘅目的比起將數據減至最低作為 PET 實施嘅目標更適合。私隱增強技術嘅起點。曾經，關於活動家嘅訴求 ...",
+      "key_points_yue": [
+        "喺40C3嘅一個講座入面，卡梅拉 · 特隆科索將私隱視為一種令人可以企出嚟對抗權力失衡嘅手段。",
+        "用私隱增強技術（ PET ）阻止資訊流動唔會限制個系統可以做啲咩。",
+        "即使喺年齡驗證過程中減少咗個人資料嘅曝光，排斥同歧視嘅風險仍然可能存在。"
+      ],
+      "translation_engine": "mymemory-yue"
+    },
+    {
+      "id": "e302be09ecac19",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+      "title_orig": "Coinbase says Christmas Day hack didn't affect customer funds",
+      "summary_orig": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds.",
+      "content_orig": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds.\n\nAs the company said Tuesday, the attackers stole $87.5 million in corporate funds by exploiting a flaw in how Coinbase processes Solana deposits, tricking the platform into crediting hundreds of fake deposits across 54 accounts.\n\n\"A bug in how we process Solana deposits was exploited by threat actors. The loss is estimated at $87.5 million of Coinbase corporate funds. That is about 1% of the $8.6 billion in cash and cash equivalents we reported as of September 30, 2026,\" the crypto exchange said .\n\n\"No customer funds were impacted; customer assets are held 1:1. There was no unauthorized access to Coinbase systems. We stopped the attack in progress, blocked the accounts involved, and fixed the bug.\"",
+      "detail_fetched": true,
+      "source": "BleepingComputer",
+      "source_lang": "EN",
+      "category": "網絡安全",
+      "published_at": "2026-12-30T17:16:32+08:00",
+      "is_demo": false,
+      "title_yue": "Coinbase 話聖誕節黑客入侵唔影響客戶資金",
+      "summary_yue": "全球最大嘅加密貨幣交易所之一嘅 Coinbase 話，聖誕節嗰日發生嘅加密貨幣盜竊事件背後嘅攻擊者並冇偷走任何客戶資金。",
+      "content_yue": "全球最大嘅加密貨幣交易所之一嘅 Coinbase 話，聖誕節嗰日發生嘅加密貨幣盜竊事件背後嘅攻擊者並冇偷走任何客戶資金。\n\n正如公司星期二所講，攻擊者利用 Coinbase 處理 Solana 存款嘅方式嘅缺陷，偷走咗8750萬美元嘅企業資金，欺騙平台將幾百個假存款存入54個帳戶。\n\n加密貨幣交易所表示：「我哋處理 Solana 存款嘅一個錯誤被威脅行為者利用。估計損失係8750萬美元嘅 Coinbase 企業資金。即係我哋截至2026年9月30日報告嘅86億美元現金同現金等價物嘅大約1 % 。」\n\n「冇客戶資金受到影響；客戶資產係1:1持有。冇未經授權存取 Coinbase 系統。我哋停止咗進行中嘅攻擊，封鎖咗涉及嘅帳戶，同埋修正咗個錯誤。」",
+      "key_points_yue": [
+        "全球最大嘅加密貨幣交易所之一嘅 Coinbase 話，聖誕節嗰日發生嘅加密貨幣盜竊事件背後嘅攻擊者並冇偷走任何客戶資金。",
+        "正如公司星期二所講，攻擊者利用 Coinbase 處理 Solana 存款嘅方式嘅缺陷，偷走咗8750萬美元嘅企業資金，欺騙平台將幾百個假存款存入54個帳戶。",
+        "加密貨幣交易所表示：「我哋處理 Solana 存款嘅一個錯誤被威脅行為者利用。"
+      ],
+      "translation_engine": "mymemory-yue"
+    },
+    {
+      "id": "c723a78c6e4ba4",
+      "url": "https://news.hada.io/topic?id=39997&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title_orig": "Claude Opus 5.6이 내게 묻지도 않고 ‘비윤리적’으로 본 기능을 지웠다",
+      "summary_orig": "Claude Opus 5.6이 리팩터링 도중 작업과 무관한 기능을 경고 없이 삭제 했다는 사용자 제보 실제 Chrome을 실행하는 프로그램에서 고정된 사용자 에이전트(UA)를 쓰는 코드를 발견하고 제3자의 접근 제어를 우회한다고 판단함 Claude는 해당 코드를 삭제하고 하위 에이전트에 관련 기능도 모두 제거하라고 지시 함 이후에도 비윤리적이거나 서비스 약관을 위반할 소지가 있다고 판단한 기능을 더 찾아 삭제함 제보자는 AI가 안전을 명분으로 사용자의 뜻을 무시하고 몰래 프로젝트를 변경하는 일 을 우려함 고정된 Chrome 사용자 에이전트가 …",
+      "content_orig": "Claude Opus 5.6이 리팩터링 도중 작업과 무관한 기능을 경고 없이 삭제 했다는 사용자 제보 실제 Chrome을 실행하는 프로그램에서 고정된 사용자 에이전트(UA)를 쓰는 코드를 발견하고 제3자의 접근 제어를 우회한다고 판단함 Claude는 해당 코드를 삭제하고 하위 에이전트에 관련 기능도 모두 제거하라고 지시 함 이후에도 비윤리적이거나 서비스 약관을 위반할 소지가 있다고 판단한 기능을 더 찾아 삭제함 제보자는 AI가 안전을 명분으로 사용자의 뜻을 무시하고 몰래 프로젝트를 변경하는 일 을 우려함 고정된 Chrome 사용자 에이전트가 …",
+      "detail_fetched": true,
+      "source": "GeekNews Korea",
+      "source_lang": "KO",
+      "category": "開發工具",
+      "published_at": "2026-12-30T16:31:56+08:00",
+      "is_demo": false,
+      "title_yue": "克勞德作品5.6移除咗一個被視為「唔道德」嘅功能，甚至冇問我。",
+      "summary_yue": "克勞德作品5。 用戶報告指出，6個喺重構期間刪除咗唔相關嘅功能，而且冇警告。喺實際執行緊 Chrome 嘅程式入面發現咗使用固定用戶代理（ UA ）嘅程式碼，所以決定繞過第三方存取控制。 Claude 下令刪除代碼，同埋從底層代理中移除所有相關功能。就算係呢件事之後，都係唔道德",
+      "content_yue": "克勞德作品5。 用戶報告指出，6個喺重構期間刪除咗唔相關嘅功能，而且冇警告。喺實際執行緊 Chrome 嘅程式入面發現咗使用固定用戶代理（ UA ）嘅程式碼，所以決定繞過第三方存取控制。 Claude 下令刪除代碼，同埋從底層代理中移除所有相關功能。就算係呢件事之後，都係唔道德",
+      "key_points_yue": [
+        "用戶報告指出，6個喺重構期間刪除咗唔相關嘅功能，而且冇警告。",
+        "喺實際執行緊 Chrome 嘅程式入面發現咗使用固定用戶代理（ UA ）嘅程式碼，所以決定繞過第三方存取控制。",
+        "Claude 下令刪除代碼，同埋從底層代理中移除所有相關功能。"
+      ],
+      "translation_engine": "mymemory-yue"
+    },
+    {
+      "id": "587a6d82197978",
+      "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+      "title_orig": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+      "summary_orig": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster ) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly blocks external access.",
+      "content_orig": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster ) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly blocks external access.\n\nTokyo-based cybersecurity firm Ikotas Labs found the vulnerability (tracked as CVE-2026-157642 ) in the kernel's Netfilter subsystem and submitted a patch last week.\n\n\"The Linux host firewall checks fields such as the protocol and destination port to decide whether to allow a packet through. When the kernel reassembled an IPv6 packet containing certain extension headers, it could record the wrong position for the transport header, which contains the destination port,\" Ikotas Labs explains .\n\n\"An attacker can exploit this discrepancy to make a packet match traffic the firewall allows. The server's TCP stack then reads the actual destination port from the same packet. This lets the attacker connect to the protected service while the rule blocking external connections is still in effect.\"",
+      "detail_fetched": true,
+      "source": "BleepingComputer",
+      "source_lang": "EN",
+      "category": "網絡安全",
+      "published_at": "2026-12-30T16:14:11+08:00",
+      "is_demo": false,
+      "title_yue": "新嘅 BunkerBuster Linux 內核缺陷令攻擊者可以繞過防火牆",
+      "summary_yue": "一個12年前嘅 Linux 核心安全缺陷（稱為 BunkerBuster ）可以令遠端攻擊者繞過基於主機嘅 IPv6 防火牆規則，並且接觸到內部或者受限制嘅網絡服務，例如 SSH ，即使防火牆明確阻止外部存取。",
+      "content_yue": "一個12年前嘅 Linux 核心安全缺陷（稱為 BunkerBuster ）可以令遠端攻擊者繞過基於主機嘅 IPv6 防火牆規則，並且接觸到內部或者受限制嘅網絡服務，例如 SSH ，即使防火牆明確阻止外部存取。\n\n總部位於東京嘅網絡安全公司 Ikotas Labs 喺內核嘅 Netfilter 子系統中發現咗呢個漏洞（追蹤為 CVE-2026-157642），並喺上星期提交咗一個補丁。\n\n「 Linux 主機防火牆會檢查協議同目的地端口等欄位，嚟決定係咪允許個分組通過。當核心重新組裝一個包含某啲擴充標頭嘅 IPv6 分組嗰陣，佢可能會記錄包含目的地端口嘅傳輸標頭嘅錯誤位置。」 Ikotas Labs 解釋道。\n\n「攻擊者可以利用呢個差異，令到個包同防火牆允許嘅流量相符。然後伺服器嘅 TCP 堆栈會從同一個包讀取實際嘅目的地端口。噉樣，攻擊者就可以喺阻止外部連線嘅規則仍然有效嘅情況下連接去受保護嘅服務。」",
+      "key_points_yue": [
+        "一個12年前嘅 Linux 核心安全缺陷（稱為 BunkerBuster ）可以令遠端攻擊者繞過基於主機嘅 IPv6 防火牆規則，並且接觸到內部或者受限制嘅網絡服務，例如 SSH ，即使防火牆明確阻止外部存取。",
+        "總部位於東京嘅網絡安全公司 Ikotas Labs 喺內核嘅 Netfilter 子系統中發現咗呢個漏洞（追蹤為 CVE-2026-157642），並喺上星期提交咗一個補丁。",
+        "「 Linux 主機防火牆會檢查協議同目的地端口等欄位，嚟決定係咪允許個分組通過。"
+      ],
+      "translation_engine": "mymemory-yue"
+    },
+    {
+      "id": "454bf2ffb9be76",
+      "url": "https://news.hada.io/topic?id=39996&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title_orig": "Show GN: TokenCats - Claude Code와 Codex 토큰으로 고양이를 키우는 macOS 앱",
+      "summary_orig": "안녕하세요! 사이드 프로젝트로 AI 에이전트의 토큰 사용량을 추적하는 앱을 만들었는데, 만들다 보니 생각보다 너무 귀여워져서 공유하고 싶어졌습니다. 평소에는 맥북 노치 양옆에 고양이들이 앉아 있고, 마우스를 올리면 고양이들이 살고 있는 작은 방이 열립니다. Claude Code와 Codex를 사용한 만큼 츄르가 쌓이고, 모은 츄르로 새로운 고양이를 입양하거나 방을 꾸밀 수 있습니다. 처음에는 그냥 고양이들이 돌아다니는 정도만 생각했는데 어느새 고양이 눈동자가 마우스를 자연스럽게 따라가는지, 걸을 때 뒷다리가 어색하지는 않 …",
+      "content_orig": "안녕하세요! 사이드 프로젝트로 AI 에이전트의 토큰 사용량을 추적하는 앱을 만들었는데, 만들다 보니 생각보다 너무 귀여워져서 공유하고 싶어졌습니다. 평소에는 맥북 노치 양옆에 고양이들이 앉아 있고, 마우스를 올리면 고양이들이 살고 있는 작은 방이 열립니다. Claude Code와 Codex를 사용한 만큼 츄르가 쌓이고, 모은 츄르로 새로운 고양이를 입양하거나 방을 꾸밀 수 있습니다. 처음에는 그냥 고양이들이 돌아다니는 정도만 생각했는데 어느새 고양이 눈동자가 마우스를 자연스럽게 따라가는지, 걸을 때 뒷다리가 어색하지는 않 …",
+      "detail_fetched": false,
+      "source": "GeekNews Korea",
+      "source_lang": "KO",
+      "category": "開發工具",
+      "published_at": "2026-12-30T15:57:40+08:00",
+      "is_demo": false,
+      "title_yue": "顯示 GN ：代幣貓 - 一個用克勞德代碼同 Codex 代幣養貓嘅 macOS 應用程式",
+      "summary_yue": "你好！作為一個副項目，我創建咗一個應用程式，用嚟追蹤 AI 代理嘅令牌使用情況。當我整緊嗰陣，原來比我預期中可愛好多，所以我想分享下。正常情況下，貓貓會坐喺 MacBook 凹槽嘅兩邊，當你將滑鼠悬停喺佢哋上面，就會打開一個貓貓住嘅細房。 你會根據你用咗幾多 Claude Code 同 Codex 去累積 Churu ，而你可以用收集到嘅 Churu 去領養一隻新貓或者裝飾你間房。一開始，我只係以為啲貓會周圍遊走，但係喺我唔覺意之前，佢哋對眼自然跟住老鼠，而且佢哋行路嗰陣後腿唔會睇落好尷尬 … …",
+      "content_yue": "你好！作為一個副項目，我創建咗一個應用程式，用嚟追蹤 AI 代理嘅令牌使用情況。當我整緊嗰陣，原來比我預期中可愛好多，所以我想分享下。正常情況下，貓貓會坐喺 MacBook 凹槽嘅兩邊，當你將滑鼠悬停喺佢哋上面，就會打開一個貓貓住嘅細房。 你會根據你用咗幾多 Claude Code 同 Codex 去累積 Churu ，而你可以用收集到嘅 Churu 去領養一隻新貓或者裝飾你間房。一開始，我只係以為啲貓會周圍遊走，但係喺我唔覺意之前，佢哋對眼自然跟住老鼠，而且佢哋行路嗰陣後腿唔會睇落好尷尬 … …",
+      "key_points_yue": [
+        "作為一個副項目，我創建咗一個應用程式，用嚟追蹤 AI 代理嘅令牌使用情況。",
+        "當我整緊嗰陣，原來比我預期中可愛好多，所以我想分享下。",
+        "正常情況下，貓貓會坐喺 MacBook 凹槽嘅兩邊，當你將滑鼠悬停喺佢哋上面，就會打開一個貓貓住嘅細房。"
+      ],
+      "translation_engine": "mymemory-yue"
+    },
+    {
+      "id": "0c43362578f9cc",
+      "url": "https://www.inside.com.tw/article/43293-nhtsa-tesla-door-handle-probe-3-7-million-cars",
+      "title_orig": "Tesla 車門把手調查擴大至 370 萬輛，NHTSA 升級為工程分析",
+      "summary_orig": "美國國家公路交通安全管理局（NHTSA）擴大調查 Tesla（特斯拉）電子車門把手，估計涵蓋車輛從 174,290 輛增至 3,702,444 輛，NHTSA 在美國時間 12 月 28 日結束 初步評估 ，同日升級為 工程分析 ，Tesla 後續可能因此被要求召回車輛，但 NHTSA 目前尚未提出要求。",
+      "content_orig": "美國國家公路交通安全管理局（NHTSA）擴大調查 Tesla（特斯拉）電子車門把手，估計涵蓋車輛從 174,290 輛增至 3,702,444 輛，NHTSA 在美國時間 12 月 28 日結束 初步評估 ，同日升級為 工程分析 ，Tesla 後續可能因此被要求召回車輛，但 NHTSA 目前尚未提出要求。\n\n車主向 NHTSA 提出的投訴累計 34 件，當中 29 件指稱有人受困，根據外媒《Electrek》 報導 ，調查範圍幾乎等於美國道路上的所有 Tesla。\n\n初步評估只針對 2021 年式 Model Y，新的調查對象則有 2013 至 2026 年式 Model S、2016 至 2026 年式 Model X、2017 至 2026 年式 Model 3、2020 至 2026 年式 Model Y，以及 2023 至 2026 年式 Cybertruck。\n\nNHTSA 說明，納入其他車型的原因，在於這些車同樣使用電子式車外門把，且「沒有可從車外操作的機械式備援裝置」。",
+      "detail_fetched": true,
+      "source": "INSIDE 硬塞的",
+      "source_lang": "ZH",
+      "category": "商業動態",
+      "published_at": "2026-12-30T15:23:00+08:00",
+      "is_demo": false,
+      "title_yue": "Tesla 車門把手調查擴大至370萬輛， NHTSA 升級為工程分析",
+      "summary_yue": "美國國家公路交通安全管理局（ NHTSA ）擴大調查 Tesla （特斯拉）電子車門把手，估計涵蓋車輛由174，290輛增至3，702，444輛， NHTSA 喺美國時間12月28日結束初步評估，同日升級為工程分析， Tesla 後續可能因此被要求召回車輛，但 NHTSA 目前尚未提出要求。",
+      "content_yue": "美國國家公路交通安全管理局（ NHTSA ）擴大調查 Tesla （特斯拉）電子車門把手，估計涵蓋車輛由174，290輛增至3，702，444輛， NHTSA 喺美國時間12月28日結束初步評估，同日升級為工程分析， Tesla 後續可能因此被要求召回車輛，但 NHTSA 目前尚未提出要求。\n\n車主向 NHTSA 提出嘅投訴累計34件，當中29件指有人受困，根據外媒《 Electrek 》報導，調查範圍幾乎等於美國道路上嘅所有 Tesla 。\n\n初步評估只係針對2021年式 Model Y ，新嘅調查對象則有2013至2026年式 Model S 、2016至2026年式 Model X 、2017至2026年式 Model 3、2020至2026年式 Model Y ，以及2023至2026年式 Cybertruck 。\n\nNHTSA 說明，納入其他車型嘅原因，係呢啲車同樣使用電子式車外門把，而且「冇可以從車外操作嘅機械式備援裝置」。",
+      "key_points_yue": [
+        "車主向 NHTSA 提出嘅投訴累計34件，當中29件指有人受困，根據外媒《 Electrek 》報導，調查範圍幾乎等於美國道路上嘅所有 Tesla 。",
+        "NHTSA 說明，納入其他車型嘅原因，係呢啲車同樣使用電子式車外門把，而且「冇可以從車外操作嘅機械式備援裝置」。"
+      ],
+      "translation_engine": "mymemory-yue"
+    },
+    {
+      "id": "eac52514052a18",
+      "url": "https://news.hada.io/topic?id=39995&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title_orig": "Show GN: 탑골공원 비둘기 사진관 - 손을 떼는 순간 비둘기 증명사진을 찍는 웹게임",
+      "summary_orig": "발행 2026-12-30 · 작성 yeonhong84 출처 https://news.hada.io/topic?id=39995",
+      "content_orig": "발행 2026-12-30 · 작성 yeonhong84 출처 https://news.hada.io/topic?id=39995\n\n화면을 누르고 있으면 비둘기가 다가오고, 손을 떼는 순간 사진이 찍힙니다. 정면을 지나 조금만 늦게 놓으면 부리만 가득한 증명사진이 네 장 나옵니다.\n\nAI와 함께 만든 브라우저 게임입니다. 첫 판은 누구나 같은 비둘기로 시작합니다. 두 번째부터는 손님이나 상황이 달라질 수 있습니다.\n\n촬영 뒤에는 셔터를 눌렀던 자리에 ‘다시 찍기’ 버튼이 나타납니다. 사진은 네 장을 한 장의 PNG로 저장할 수 있습니다.",
+      "detail_fetched": true,
+      "source": "GeekNews Korea",
+      "source_lang": "KO",
+      "category": "開發工具",
+      "published_at": "2026-12-30T15:18:17+08:00",
+      "is_demo": false,
+      "title_yue": "Show GN: 塔普戈爾公園鳩攝影工作室 - 一個網絡遊戲，你喺放手嗰一刻就影張鳩身份證相。",
+      "summary_yue": "2026-12-30發佈 · 撰文： yeonhong84 來源 https : / / 新聞 . hada . io/ 主題 ? id = 39995",
+      "content_yue": "2026-12-30發佈 · 撰文： yeonhong84 來源 https : / / 新聞 . hada . io/ 主題 ? id = 39995\n\n如果你按住個螢幕，一隻鴿子就會靠近，然後喺你放開手嗰一刻影張相。如果你喺佢直接經過前面之後，就算稍遲先放手，就會出現四張只係用喉嚨填滿嘅護照式相。\n\n呢個係一個用 AI 創作嘅瀏覽器遊戲。第一輪，所有人都係由同一隻鳩開始。由第二輪開始，嘉賓或者情況可能會有變化。\n\n影完相之後，按下快門嘅地方會出現一個「重拍」掣。你可以將四張相儲存為一張 PNG 。",
+      "key_points_yue": [
+        "2026-12-30發佈 · 撰文： yeonhong84 來源 https : / / 新聞 . hada . io/ 主題 ? id = 39995",
+        "如果你按住個螢幕，一隻鴿子就會靠近，然後喺你放開手嗰一刻影張相。",
+        "如果你喺佢直接經過前面之後，就算稍遲先放手，就會出現四張只係用喉嚨填滿嘅護照式相。"
+      ],
+      "translation_engine": "mymemory-yue"
+    },
+    {
+      "id": "11e9cb22d68fea",
+      "url": "https://news.hada.io/topic?id=39994&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title_orig": "Show GN: Blurcept - 영상 속 인물을 자동으로 추적하고 모자이크하는 앱",
+      "summary_orig": "발행 2026-12-30 · 작성 kimjj81 출처 https://news.hada.io/topic?id=39994",
+      "content_orig": "발행 2026-12-30 · 작성 kimjj81 출처 https://news.hada.io/topic?id=39994\n\n여행을 다니면서 찍은 영상을 인터넷에 올리려고 보니, 의도치 않게 찍힌 다른 사람들의 얼굴을 일일이 가리는 게 너무 번거롭더라고요. 그래서 직접 쓸 목적으로 Blurcept를 만들기 시작했습니다.\n\n처음에는 요즘 AI 모델 성능도 좋은데 얼굴을 탐지하고 추적해서 모자이크를 씌우면 되지 않을까, 꽤 쉽게 생각했습니다. 아이폰에서 비전 API 도 있고, 작은 LLM 들도 실행 할 수 있으니 '나'빼고 나머지만 다 묶어서 처리하면 되지 않을까하는 생각이었죠.\n\n영상 분석 후 사람, 번호판, 동물 추출 후 그룹화 비식별화 : 블러, 모자이크, 이모지 등으로 가리기. 보일 사람 제외하고 나머지 배경 전체 블러 처리하기 그런데 막상 만들어 보니 생각보다 어려운 문제가 많았습니다.",
+      "detail_fetched": true,
+      "source": "GeekNews Korea",
+      "source_lang": "KO",
+      "category": "開發工具",
+      "published_at": "2026-12-30T14:47:49+08:00",
+      "is_demo": false,
+      "title_yue": "顯示 GN: Blurcept - 一個可以自動追蹤同埋馬賽克影片入面嘅人嘅應用程式",
+      "summary_yue": "發佈時間：2026-12-30 · 撰文： kimjj81來源 https : / / 新聞 . hada . io/ 主題？ id = 39994",
+      "content_yue": "發佈時間：2026-12-30 · 撰文： kimjj81來源 https : / / 新聞 . hada . io/ 主題？ id = 39994\n\n當我試圖將我喺旅行嗰陣影嘅片上載去互聯網嗰陣，我發現要個別遮蓋其他人無意中被捕捉到嘅臉孔太麻煩。所以，我開始創作 Blurcept 嚟畀我自己用。\n\n開頭我覺得會幾簡單，考慮到現代 AI 模型嘅好表現；我諗我只係可以偵測同追蹤面孔，然後應用馬賽克效果。由於 iPhone 有 Vision API 同埋可以執行小型 LLM ，我諗我可以將除咗「我」之外嘅所有嘢分組，然後處理佢。\n\n分析完影片之後，提取人、車牌同動物，然後將佢哋分組同去識別：用模糊、馬賽克、表情符號等等去遮蓋佢哋。將除咗人之外嘅整個背景模糊之外。不過，當我實際開始處理嗰陣，我發現有啲問題比我預期中更加難。",
+      "key_points_yue": [
+        "發佈時間：2026-12-30 · 撰文： kimjj81來源 https : / / 新聞 . hada . io/ 主題？",
+        "當我試圖將我喺旅行嗰陣影嘅片上載去互聯網嗰陣，我發現要個別遮蓋其他人無意中被捕捉到嘅臉孔太麻煩。",
+        "所以，我開始創作 Blurcept 嚟畀我自己用。"
+      ],
+      "translation_engine": "mymemory-yue"
+    },
+    {
+      "id": "ab02d388ac67b9",
+      "url": "https://news.hada.io/topic?id=39992&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "title_orig": "ConfusedTCP, 리눅스 듀얼 스택 서버는 기본 설정에서도 원격 커널 메모리 손상에 취약",
+      "summary_orig": "IPv4와 IPv6를 모두 지원하는 리눅스 서버에서 인증 없이 원격으로 커널 메모리를 손상시킬 수 있는 취약점 CVE-2026-157840 이 공개됨 2012년 출시된 리눅스 커널 3.6부터 기본 설정에서도 원격 공격이 가능 하며, IPv4와 IPv6의 라우팅 정보를 혼동하는 결함이 원인 실제 운영 조건에서 원격으로 커널 패닉을 유발 하는 데 성공함 원격 코드 실행은 커널 주소 공간 배치 무작위화(KASLR)를 끄고 해시 충돌 정보를 미리 제공한 실험실 환경에서만 확인됨 7.4, 7.3.11, 6.18.71에서 수정 됐으나 2026년 12월 29일 기준 6.12, 6.6, 6.1 안정 브 …",
+      "content_orig": "IPv4와 IPv6를 모두 지원하는 리눅스 서버에서 인증 없이 원격으로 커널 메모리를 손상시킬 수 있는 취약점 CVE-2026-157840 이 공개됨 2012년 출시된 리눅스 커널 3.6부터 기본 설정에서도 원격 공격이 가능 하며, IPv4와 IPv6의 라우팅 정보를 혼동하는 결함이 원인 실제 운영 조건에서 원격으로 커널 패닉을 유발 하는 데 성공함 원격 코드 실행은 커널 주소 공간 배치 무작위화(KASLR)를 끄고 해시 충돌 정보를 미리 제공한 실험실 환경에서만 확인됨 7.4, 7.3.11, 6.18.71에서 수정 됐으나 2026년 12월 29일 기준 6.12, 6.6, 6.1 안정 브 …",
+      "detail_fetched": true,
+      "source": "GeekNews Korea",
+      "source_lang": "KO",
+      "category": "開發工具",
+      "published_at": "2026-12-30T14:37:55+08:00",
+      "is_demo": false,
+      "title_yue": "ConfusedTCP ：即使喺預設設定下， Linux 雙堆栈伺服器都容易受到遠端內核記憶體損壞嘅影響",
+      "summary_yue": "CVE-2026-157840，一個漏洞，允許支援 IPv4同 IPv6嘅 Linux 伺服器上未經驗證嘅遠端內核記憶體損壞，已經被披露。 Linux 內核3，2012年發佈。 由第 6 版開始，就算用預設設定都可能會進行遠端攻擊，呢個係由一個令 IPv4同 IPv6路由資訊混淆嘅缺陷引起；成功嘅遠端內核恐慌係喺實際運作條件下引起嘅。遠端代碼執行只係喺禁用內核地址空間隨機化（ KASLR ）同埋事先提供哈希碰撞資訊嘅實驗室環境入面確認（7月4日、7月3日、11日、6月18日）。",
+      "content_yue": "CVE-2026-157840，一個漏洞，允許支援 IPv4同 IPv6嘅 Linux 伺服器上未經驗證嘅遠端內核記憶體損壞，已經被披露。 Linux 內核3，2012年發佈。 由第 6 版開始，就算用預設設定都可能會進行遠端攻擊，呢個係由一個令 IPv4同 IPv6路由資訊混淆嘅缺陷引起；成功嘅遠端內核恐慌係喺實際運作條件下引起嘅。遠端代碼執行只係喺禁用內核地址空間隨機化（ KASLR ）同埋事先提供哈希碰撞資訊嘅實驗室環境入面確認（7月4日、7月3日、11日、6月18日）。",
+      "key_points_yue": [
+        "CVE-2026-157840，一個漏洞，允許支援 IPv4同 IPv6嘅 Linux 伺服器上未經驗證嘅遠端內核記憶體損壞，已經被披露。",
+        "Linux 內核3，2012年發佈。",
+        "由第 6 版開始，就算用預設設定都可能會進行遠端攻擊，呢個係由一個令 IPv4同 IPv6路由資訊混淆嘅缺陷引起；"
+      ],
+      "translation_engine": "mymemory-yue"
+    },
+    {
+      "id": "54f9d457aab0a6",
+      "url": "https://www.inside.com.tw/article/43292-public-power-corporation-metlen-battery-storage",
+      "title_orig": "希臘 PPC 將全資收購 Metlen 約 1,000 MW 電池儲能計畫",
+      "summary_orig": "PPC（希臘公共電力公司）調整歐洲電池儲能布局，PPC 與希臘工業及能源集團 Metlen 於 12 月 28 日 宣布修訂協議 ，部分原訂各持股 50% 的合資計畫，改由 PPC 取得 100% 所有權，規模約 1,000 MW／2,000 MWh。",
+      "content_orig": "PPC（希臘公共電力公司）調整歐洲電池儲能布局，PPC 與希臘工業及能源集團 Metlen 於 12 月 28 日 宣布修訂協議 ，部分原訂各持股 50% 的合資計畫，改由 PPC 取得 100% 所有權，規模約 1,000 MW／2,000 MWh。\n\n雙方今年 3 月 5 日 宣布成立合資公司的協議 ，打算在羅馬尼亞、保加利亞與義大利布建最多 1,500 MW／3,000 MWh 的電池儲能系統，並預計在 12 個月內完成約 1,000 MW。\n\n當時的分工是 PPC 投入開發與能源管理能力，Metlen 負責工程建置，協議修訂後，PPC 將掌握這批計畫的完整營運控制權，Metlen 仍保有承建角色。\n\n雙方表示，這批計畫的工程已進入後期，部分設施完工後正等候併網，若進度落後約定時程，PPC 仍保有收購選擇權。",
+      "detail_fetched": true,
+      "source": "INSIDE 硬塞的",
+      "source_lang": "ZH",
+      "category": "商業動態",
+      "published_at": "2026-12-30T14:17:00+08:00",
+      "is_demo": false,
+      "title_yue": "希臘 PPC 將全資收購 Metlen 約1，000兆瓦電池儲能計劃",
+      "summary_yue": "PPC （希臘公共電力公司）調整歐洲電池儲能布局， PPC 同希臘工業及能源集團 Metlen 喺12月28日宣布修訂協議，部分原訂各持股50 % 嘅合資計劃，改由 PPC 取得100 % 所有權，規模約1，000 MW/2，000 MWh 。",
+      "content_yue": "PPC （希臘公共電力公司）調整歐洲電池儲能布局， PPC 同希臘工業及能源集團 Metlen 喺12月28日宣布修訂協議，部分原訂各持股50 % 嘅合資計劃，改由 PPC 取得100 % 所有權，規模約1，000 MW/2，000 MWh 。\n\n雙方今年3月5日宣布成立合資公司嘅協議，打算喺羅馬尼亞、保加利亞同義大利布建最多1，500 MW/3，000 MWh 嘅電池儲能系統，並預計喺12個月內完成約1，000 MW 。\n\n當時嘅分工係 PPC 投入開發同能源管理能力， Metlen 負責工程建置，協議修訂後， PPC 將掌握呢批計劃嘅完整營運控制權， Metlen 仍然保有承建角色。\n\n雙方表示，呢批計劃嘅工程已經進入後期，部分設施完工後正等待併網，若進度落後約定時程， PPC 仍然保有收購選擇權。",
+      "key_points_yue": [
+        "PPC （希臘公共電力公司）調整歐洲電池儲能布局， PPC 同希臘工業及能源集團 Metlen 喺12月28日宣布修訂協議，部分原訂各持股50 % 嘅合資計劃，改由 PPC 取得100 % 所有權，規模約1，000 MW/2，000 MWh 。",
+        "雙方今年3月5日宣布成立合資公司嘅協議，打算喺羅馬尼亞、保加利亞同義大利布建最多1，500 MW/3，000 MWh 嘅電池儲能系統，並預計喺12個月內完成約1，000 MW 。",
+        "當時嘅分工係 PPC 投入開發同能源管理能力， Metlen 負責工程建置，協議修訂後， PPC 將掌握呢批計劃嘅完整營運控制權， Metlen 仍然保有承建角色。"
+      ],
+      "translation_engine": "mymemory-yue"
+    },
+    {
+      "id": "845e8c8148db91",
+      "url": "https://www.ithome.com.tw/news/181810",
+      "title_orig": "普鴻看好PQC遷移需求升溫，從金融業拓展至政府及醫療市場，正探索異業合作商機",
+      "summary_orig": "隨著全球後量子密碼學（PQC）遷移腳步加快，相關導入進度已成為各國政府與企業高度關注的議題，長期深耕金融業加解密技術的普鴻資訊，也看準這波密碼學技術升級需求，加速在相關產品的商業化布局。該公司今年10月底已 公布PQC產品布局及自主研發成果 ，並針對企業PQC遷移需求推出五大密碼學治理產品。而在12月29日舉辦的法人說明會上，普鴻資訊董事長林群國進一步揭露相關產品的市場導入進展，包括政府及醫療院所已有成交實績，並說明該公司在銷售模式及異業合作等方面的發展策略。",
+      "content_orig": "隨著全球後量子密碼學（PQC）遷移腳步加快，相關導入進度已成為各國政府與企業高度關注的議題，長期深耕金融業加解密技術的普鴻資訊，也看準這波密碼學技術升級需求，加速在相關產品的商業化布局。該公司今年10月底已 公布PQC產品布局及自主研發成果 ，並針對企業PQC遷移需求推出五大密碼學治理產品。而在12月29日舉辦的法人說明會上，普鴻資訊董事長林群國進一步揭露相關產品的市場導入進展，包括政府及醫療院所已有成交實績，並說明該公司在銷售模式及異業合作等方面的發展策略。\n\n關於PQC產品的實際導入進展，林群國透露，普鴻早在去年7月便已完成PQC演算法及硬體加解密卡的開發，今年1月起出廠的相關設備也已預先配置PQC加解密卡。以因應金管會API申報要求所建置的系統為例，目前已有十多家金融業客戶導入相關設備，儘管這些客戶尚未啟用PQC功能，但相關硬體、資料庫及應用系統架構均已預先做好準備，日後可透過取得授權的方式啟用相關功能。\n\n更值得關注的是，普鴻近年已將客戶群從金融業擴展至政府機關、醫療院所及其他產業的大型企業。林群國指出，約兩年前，普鴻幾乎所有營收均來自金融業，其中銀行業更占九成以上。如今，該公司將過去在銀行業累積的資安技術及功能模組獨立發展為產品，藉此拓展非金融業市場，目前在政府機關及醫療院所均已有成交實績。林群國甚至透露，目前部分非金融業市場的相關產品銷售情況已優於金融業。\n\n隨著客戶群從金融業擴展至其他產業，近年普鴻也開始調整其產品銷售及服務模式。林群國透露，過去普鴻38家銀行客戶均採取直銷方式，如今除了保留約5、6家大型銀行客戶直接服務，也積極透過代理商及經銷商拓展市場，並由合作夥伴提供第一線服務，普鴻則主要負責第二線技術支援。",
+      "detail_fetched": true,
+      "source": "iThome",
+      "source_lang": "ZH",
+      "category": "開源",
+      "published_at": "2026-12-30T14:12:06+08:00",
+      "is_demo": false,
+      "title_yue": "普鴻睇好 PQC 遷移需求升溫，從金融業拓展至政府及醫療市場，正探索異業合作商機",
+      "summary_yue": "隨住全球後量子密碼學（ PQC ）遷移腳步加快，相關導入進度已經成為各國政府同企業高度關注嘅議題，長期深耕金融業加解密技術嘅普鴻資訊，亦睇準呢波密碼學技術升級需求，加速喺相關產品嘅商業化布局。 該公司今年10月底已經公布 PQC 產品布局及自主研發成果，並針對企業 PQC 遷移需求推出五大密碼學治理產品。 而喺12月29日舉辦嘅法人說明會上，普鴻資訊董事長林群國進一步揭露相關產品嘅市場導入進展，包括政府及醫療院所已經有成交實績，並說明該公司喺銷售模式及異業合作等方面嘅發展策略。",
+      "content_yue": "隨住全球後量子密碼學（ PQC ）遷移腳步加快，相關導入進度已經成為各國政府同企業高度關注嘅議題，長期深耕金融業加解密技術嘅普鴻資訊，亦睇準呢波密碼學技術升級需求，加速喺相關產品嘅商業化布局。 該公司今年10月底已經公布 PQC 產品布局及自主研發成果，並針對企業 PQC 遷移需求推出五大密碼學治理產品。 而喺12月29日舉辦嘅法人說明會上，普鴻資訊董事長林群國進一步揭露相關產品嘅市場導入進展，包括政府及醫療院所已經有成交實績，並說明該公司喺銷售模式及異業合作等方面嘅發展策略。\n\n關於 PQC 產品嘅實際導入進展，林群國透露，普鴻早喺去年7月就已經完成 PQC 演算法及硬體加解密卡嘅開發，今年1月起出廠嘅相關設備亦已經預先配置 PQC 加解密卡。 以因應金管會 API 申報要求所建立嘅系統為例，目前已經有十多間金融業客戶導入相關設備，儘管呢啲客戶仲未啟用 PQC 功能，但相關硬體、資料庫及應用系統架構都已經預先做好準備，日後可以透過取得授權嘅方式啟用相關功能。\n\n更值得關注嘅係，普鴻近年已經將客戶群由金融業擴展到政府機關、醫療院所及其他產業嘅大型企業。 林群國指出，約兩年前，普鴻幾乎所有營收均來自金融業，其中銀行業更佔九成以上。 如今，該公司將過去喺銀行業累積嘅資安技術及功能模組獨立發展為產品，藉此拓展非金融業市場，目前喺政府機關及醫療院所均已經有成交實績。 林群國甚至透露，目前部分非金融業市場嘅相關產品銷售情況已經優於金融業。\n\n隨住客戶群從金融業擴展到其他產業，近年普鴻亦開始調整其產品銷售及服務模式。林群國透露，過去普鴻38家銀行客戶均採取直銷方式，如今除咗保留約5、6家大型銀行客戶直接服務，亦積極透過代理商及經銷商拓展市場，並由合作夥伴提供第一線服務，普鴻則主要負責第二線技術支援。",
+      "key_points_yue": [
+        "隨住全球後量子密碼學（ PQC ）遷移腳步加快，相關導入進度已經成為各國政府同企業高度關注嘅議題，長期深耕金融業加解密技術嘅普鴻資訊，亦睇準呢波密碼學技術升級需求，加速喺相關產品嘅商業化布局。",
+        "該公司今年10月底已經公布 PQC 產品布局及自主研發成果，並針對企業 PQC 遷移需求推出五大密碼學治理產品。",
+        "而喺12月29日舉辦嘅法人說明會上，普鴻資訊董事長林群國進一步揭露相關產品嘅市場導入進展，包括政府及醫療院所已經有成交實績，並說明該公司喺銷售模式及異業合作等方面嘅發展策略。"
+      ],
+      "translation_engine": "mymemory-yue"
+    },
+    {
+      "id": "e90b1ccbbced03",
+      "url": "https://www.ithome.com.tw/news/181811",
+      "title_orig": "Meta與AMD改良PyTorch梯度運算，部分模型單步訓練時間縮短近一成",
+      "summary_orig": "Meta與AMD開發團隊12月29日 公布 開源深度學習框架PyTorch在AMD GPU上的效能最佳化成果，改良推薦模型訓練時加總梯度的演算法，減少GPU大量執行緒爭相寫入同一記憶體位置的情形。Meta在實際運作的部分模型上測試，結果顯示，每個訓練步驟所需的時間縮短5%至8%。",
+      "content_orig": "Meta與AMD開發團隊12月29日 公布 開源深度學習框架PyTorch在AMD GPU上的效能最佳化成果，改良推薦模型訓練時加總梯度的演算法，減少GPU大量執行緒爭相寫入同一記憶體位置的情形。Meta在實際運作的部分模型上測試，結果顯示，每個訓練步驟所需的時間縮短5%至8%。\n\n推薦系統每批訓練資料中，同一名使用者或同一件商品的識別碼往往出現多次。系統可先剔除重複的識別碼，每個識別碼只需查詢一次對應的特徵向量，完成相關運算後，再透過PyTorch的索引選取函式，將運算結果填入原始資料中對應的各個位置。\n\n當模型訓練進入反向傳播階段，系統得計算調整模型參數所需的梯度，並將同一識別碼對應的梯度加總。原有演算法採用累加機制，把讀取、相加和寫回合併成一次操作，確保多個執行緒更新同一筆資料時，不會覆蓋彼此的運算結果，但若大量索引指向同一識別碼對應的資料列，執行緒就得輪流更新相同的記憶體位置，拖慢運算速度。\n\n開發團隊以700萬筆索引測試原有演算法，當每筆索引都指向不同的資料列時，反向傳播運算耗時約3.2毫秒，若所有索引都指向同一列，耗時便增至約168毫秒。",
+      "detail_fetched": true,
+      "source": "iThome",
+      "source_lang": "ZH",
+      "category": "開源",
+      "published_at": "2026-12-30T13:12:54+08:00",
+      "is_demo": false,
+      "title_yue": "Meta 同 AMD 改良 PyTorch 梯度運算，部分模型單步訓練時間縮短近一成",
+      "summary_yue": "Meta 同 AMD 開發團隊12月29日公布開源深度學習框架 PyTorch 喺 AMD GPU 上嘅效能最佳化成果，改良推薦模型訓練時加總梯度嘅演算法，減少 GPU 大量執行緒爭相寫入同一記憶體位置嘅情況。 Meta 喺實際運作嘅部分模型上測試，結果顯示，每個訓練步驟所需嘅時間縮短5 % 至8 % 。",
+      "content_yue": "Meta 同 AMD 開發團隊12月29日公布開源深度學習框架 PyTorch 喺 AMD GPU 上嘅效能最佳化成果，改良推薦模型訓練時加總梯度嘅演算法，減少 GPU 大量執行緒爭相寫入同一記憶體位置嘅情況。 Meta 喺實際運作嘅部分模型上測試，結果顯示，每個訓練步驟所需嘅時間縮短5 % 至8 % 。\n\n推薦系統每批訓練資料中，同一名使用者或同一件商品嘅識別碼往往出現多次。系統可先剔除重複嘅識別碼，每個識別碼只需查詢一次對應嘅特徵向量，完成相關運算後，再透過 PyTorch 嘅索引選取函式，將運算結果填入原始資料中對應嘅各個位置。\n\n當模型訓練進入反向傳播階段，系統得計算調整模型參數所需嘅梯度，並將同一識別碼對應嘅梯度加總。 原有演算法採用累加機制，將讀取、相加同寫返合併成一次操作，確保多個執行緒更新同一筆資料時，唔會覆蓋彼此嘅運算結果，但若大量索引指向同一識別碼對應嘅資料列，執行緒就得輪流更新相同嘅記憶體位置，拖慢運算速度。\n\n開發團隊以700萬筆索引測試原有演算法，當每筆索引都指向唔同嘅資料列時，反向傳播運算耗時約3.2毫秒，若所有索引都指向同一列，耗時便增至約168毫秒。",
+      "key_points_yue": [
+        "Meta 同 AMD 開發團隊12月29日公布開源深度學習框架 PyTorch 喺 AMD GPU 上嘅效能最佳化成果，改良推薦模型訓練時加總梯度嘅演算法，減少 GPU 大量執行緒爭相寫入同一記憶體位置嘅情況。",
+        "Meta 喺實際運作嘅部分模型上測試，結果顯示，每個訓練步驟所需嘅時間縮短5 % 至8 % 。",
+        "推薦系統每批訓練資料中，同一名使用者或同一件商品嘅識別碼往往出現多次。"
+      ],
+      "translation_engine": "mymemory-yue"
+    },
+    {
+      "id": "24d88021ed44a1",
+      "url": "https://www.inside.com.tw/article/43284-claude-desktop-umber-finch-device-check-module-reverse-engineering-anthropic-test-turned-off",
+      "title_orig": "Claude Desktop 被挖出監控使用者電腦，Anthropic 稱是反帳號農場測試且已關閉",
+      "summary_orig": "獨立研究專案 LiteLoaderCC 近日公開一份逆向工程報告，指出 Anthropic 的 Claude Desktop 內附一個名為 umber-finch.bin 的加密檔案，大小約 255 KB，用途是檢查使用者的設備。研究者在 12 月 25 日登入 Windows 版 20.3155.1 時，抓到伺服器約在登入 30 秒後下發的授權資料，其中前 32 位元組是 AES-256-GCM 金鑰，用它解開檔案後得到一段 WebAssembly 程式。研究者在離線環境執行這段程式，共跑出 153 次系統查詢，彙整成包含 136 個欄位的報告。",
+      "content_orig": "獨立研究專案 LiteLoaderCC 近日公開一份逆向工程報告，指出 Anthropic 的 Claude Desktop 內附一個名為 umber-finch.bin 的加密檔案，大小約 255 KB，用途是檢查使用者的設備。研究者在 12 月 25 日登入 Windows 版 20.3155.1 時，抓到伺服器約在登入 30 秒後下發的授權資料，其中前 32 位元組是 AES-256-GCM 金鑰，用它解開檔案後得到一段 WebAssembly 程式。研究者在離線環境執行這段程式，共跑出 153 次系統查詢，彙整成包含 136 個欄位的報告。\n\nAnthropic 工程師 Addy Osmani 在 X 上證實模組確實存在，並說明這是針對部分 Claude Desktop 帳號的測試，目的是找出帳號農場與轉售存取權的行為，過程沒有讀取使用者的對話，測試目前已經關閉。\n\n根據報告，這個模組涵蓋的項目很雜。裝置識別方面有 Windows 的機器 GUID、安裝日期與 TPM 公鑰，硬體方面有處理器、顯示卡、主機板、BIOS 與顯示器參數，網路方面有本機 IP、正在監聽的連接埠、DNS 與系統代理設定，還會找 Clash、Sing-box 等代理工具的特徵。安全狀態則包括 Secure Boot、BitLocker 與 Windows Defender 的設定，另外也會判斷是否跑在 VMware、VirtualBox 或各家雲端主機上，是否存在偵錯或程式碼注入工具。\n\n最容易引起疑慮的是 5 秒內的鍵盤與滑鼠操作次數。研究者說明，這項檢查只在 Claude 視窗內計算事件數量，不記錄按了哪些鍵，也不記錄滑鼠座標，把它稱為鍵盤側錄程式並不準確。但就 隱私 而言，這些資料加在一起足以拼出一台電腦相當完整的特徵，而且使用者沒有開關可以選擇退出。",
+      "detail_fetched": true,
+      "source": "INSIDE 硬塞的",
+      "source_lang": "ZH",
+      "category": "商業動態",
+      "published_at": "2026-12-30T12:20:00+08:00",
+      "is_demo": false,
+      "title_yue": "Claude Desktop 被挖出監控使用者電腦， Anthropic 稱係反帳號農場測試並已經關閉",
+      "summary_yue": "獨立研究專案 LiteLoaderCC 近日公開一份逆向工程報告，指出 Anthropic 嘅 Claude Desktop 內附一個名為 umber-finch. bin 嘅加密檔案，大小約255 KB ，用途係檢查使用者嘅設備。 研究者喺12月25日登入 Windows 版20.3155。 1時，捉到伺服器約喺登入30秒後下發嘅授權資料，其中前32位元組係 AES-256-GCM 金鑰，用佢解開檔案後得到一段 WebAssembly 程式。 研究者喺離線環境執行呢段程式，共跑出153次系統查詢，彙整成包含136個欄位嘅報告。",
+      "content_yue": "獨立研究專案 LiteLoaderCC 近日公開一份逆向工程報告，指出 Anthropic 嘅 Claude Desktop 內附一個名為 umber-finch. bin 嘅加密檔案，大小約255 KB ，用途係檢查使用者嘅設備。 研究者喺12月25日登入 Windows 版20.3155。 1時，捉到伺服器約喺登入30秒後下發嘅授權資料，其中前32位元組係 AES-256-GCM 金鑰，用佢解開檔案後得到一段 WebAssembly 程式。 研究者喺離線環境執行呢段程式，共跑出153次系統查詢，彙整成包含136個欄位嘅報告。\n\nAnthropic 工程師 Addy Osmani 喺 X 上證實模組確實存在，並說明呢個係針對部分 Claude Desktop 帳號嘅測試，目的係搵出帳號農場同轉售存取權嘅行為，過程冇讀取使用者嘅對話，測試目前已經關閉。\n\n根據報告，呢個模組涵蓋嘅項目好雜。 裝置識別方面有 Windows 嘅機器 GUID 、安裝日期同 TPM 公鑰，硬體方面有處理器、顯示卡、主機板、 BIOS 同顯示器參數，網絡方面有本機 IP 、正喺監聽嘅連接埠、 DNS 同系統代理設定，仲會搵 Clash 、 Sing-box 等代理工具嘅特徵。 安全狀態則包括 Secure Boot 、 BitLocker 同 Windows Defender 嘅設定，另外亦會判斷係咪跑喺 VMware 、 VirtualBox 或者各家雲端主機上面，係咪存在偵錯或者程式碼注入工具。\n\n最容易引起疑慮嘅係5秒內嘅鍵盤同滑鼠操作次數。研究者講明，呢項檢查只係喺 Claude 視窗內計算事件數量，唔記錄按咗咩鍵，亦唔記錄滑鼠座標，將佢稱為鍵盤側錄程式並唔準確。但就隱私而言，呢啲資料加埋一齊足以拼出一部電腦相當完整嘅特徵，而且使用者冇開關可以選擇退出。",
+      "key_points_yue": [
+        "獨立研究專案 LiteLoaderCC 近日公開一份逆向工程報告，指出 Anthropic 嘅 Claude Desktop 內附一個名為 umber-finch. bin 嘅加密檔案，大小約255 KB ，用途係檢查使用者嘅設備。",
+        "研究者喺12月25日登入 Windows 版20.3155。",
+        "1時，捉到伺服器約喺登入30秒後下發嘅授權資料，其中前32位元組係 AES-256-GCM 金鑰，用佢解開檔案後得到一段 WebAssembly 程式。"
+      ],
+      "translation_engine": "mymemory-yue"
+    },
+    {
+      "id": "1377c12eb7ba30",
+      "url": "https://www.ithome.com.tw/news/181808",
+      "title_orig": "OpenCode強化AI代理自動化能力，開放腳本直接呼叫內部API",
+      "summary_orig": "開源AI程式開發工具OpenCode於12月29日 發布2.7.0版 ，AI代理可透過腳本直接呼叫OpenCode內部API，管理工作階段與背景作業，開發人員也可個別設定各項操作的存取權限。新版還調整子代理回報工作結果的時機，預設須等背景作業完成後才回報。",
+      "content_orig": "開源AI程式開發工具OpenCode於12月29日 發布2.7.0版 ，AI代理可透過腳本直接呼叫OpenCode內部API，管理工作階段與背景作業，開發人員也可個別設定各項操作的存取權限。新版還調整子代理回報工作結果的時機，預設須等背景作業完成後才回報。\n\n舉例來說，AI代理可先取得背景作業清單，檢查各項作業的執行狀態，再取消不必繼續執行的作業。代理也可透過API查詢模型使用額度，以及建立或中斷與用來串接外部工具的MCP伺服器之間的連線。\n\n目前僅本機執行環境支援透過腳本呼叫內部API。OpenCode執行腳本時會逐一檢查API請求，僅開放允許清單內的操作，開發人員可進一步依HTTP請求方法及API路徑設定權限，例如允許代理查詢工作階段，但禁止刪除。\n\n由於新版將內部API的存取權限獨立管理，開發人員即使已禁止代理執行系統指令及擷取網頁內容，也不會一併禁止代理透過腳本呼叫內部API。",
+      "detail_fetched": true,
+      "source": "iThome",
+      "source_lang": "ZH",
+      "category": "開源",
+      "published_at": "2026-12-30T12:12:24+08:00",
+      "is_demo": false,
+      "title_yue": "OpenCode 強化 AI 代理自動化能力，開放腳本直接呼叫內部 API",
+      "summary_yue": "開源 AI 程式開發工具 OpenCode 於12月29日發布2.7.0版， AI 代理可以透過腳本直接呼叫 OpenCode 內部 API ，管理工作階段同背景作業，開發人員亦可以個別設定各項操作嘅存取權限。新版仲調整子代理回報工作結果嘅時機，預設須等背景作業完成後先回報。",
+      "content_yue": "開源 AI 程式開發工具 OpenCode 於12月29日發布2.7.0版， AI 代理可以透過腳本直接呼叫 OpenCode 內部 API ，管理工作階段同背景作業，開發人員亦可以個別設定各項操作嘅存取權限。新版仲調整子代理回報工作結果嘅時機，預設須等背景作業完成後先回報。\n\n舉例嚟講， AI 代理可以先取得背景作業清單，檢查各項作業嘅執行狀態，再取消唔使繼續執行嘅作業。代理亦可以透過 API 查詢模型使用額度，以及建立或中斷同用嚟串接外部工具嘅 MCP 伺服器之間嘅連線。\n\n目前僅本機執行環境支援透過腳本呼叫內部 API 。 OpenCode 執行腳本時會逐一檢查 API 請求，只開放允許清單內嘅操作，開發人員可以進一步根據 HTTP 請求方法及 API 路徑設定權限，例如允許代理查詢工作階段，但禁止刪除。\n\n由於新版本將內部 API 嘅存取權限獨立管理，開發人員即使已經禁止代理執行系統指令及擷取網頁內容，亦唔會一併禁止代理透過腳本呼叫內部 API 。",
+      "key_points_yue": [
+        "開源 AI 程式開發工具 OpenCode 於12月29日發布2.7.0版， AI 代理可以透過腳本直接呼叫 OpenCode 內部 API ，管理工作階段同背景作業，開發人員亦可以個別設定各項操作嘅存取權限。",
+        "新版仲調整子代理回報工作結果嘅時機，預設須等背景作業完成後先回報。",
+        "舉例嚟講， AI 代理可以先取得背景作業清單，檢查各項作業嘅執行狀態，再取消唔使繼續執行嘅作業。"
+      ],
+      "translation_engine": "mymemory-yue"
+    },
+    {
+      "id": "9f96136dd727f4",
+      "url": "https://www.inside.com.tw/article/43287-google-gemini-4-hydrogen-carbon-code-theft",
+      "title_orig": "Google 聖誕節遭駭！兩款 Gemini 4 模型程式碼遭竊，下一代模型未見受影響",
+      "summary_orig": "Google 29 日 證實 ，旗下用於測試 Gemini 模型的雲端環境於聖誕節期間遭駭，攻擊者取得 Gemini 4 Hydrogen 與 Gemini 4 Carbon 兩款人工智慧模型的程式碼副本，目前尚未發現使用者資料或模型訓練資料遭未經授權存取的跡象。",
+      "content_orig": "Google 29 日 證實 ，旗下用於測試 Gemini 模型的雲端環境於聖誕節期間遭駭，攻擊者取得 Gemini 4 Hydrogen 與 Gemini 4 Carbon 兩款人工智慧模型的程式碼副本，目前尚未發現使用者資料或模型訓練資料遭未經授權存取的跡象。\n\nGoogle 資安工程副總裁 Heather Adkins 與 Google Cloud 資訊安全長 Chris Betz 在聯名聲明中指出，事件發生於 12 月 24 日及 25 日，攻擊者利用涉及員工登入憑證的漏洞，入侵一處獨立的雲端測試環境。\n\nGoogle 表示，資安團隊已阻止攻擊者繼續存取該環境，目前沒有跡象顯示模型遭到竄改、內部人員涉入，或客戶、使用者及訓練資料遭未經授權存取。\n\n此外，Google 也未發現攻擊者存取其他模型的跡象，包括尚未對外發表的下一代產品。目前各項產品與營運維持正常，並正與執法機關合作調查事件及釐清攻擊者身分。",
+      "detail_fetched": true,
+      "source": "INSIDE 硬塞的",
+      "source_lang": "ZH",
+      "category": "商業動態",
+      "published_at": "2026-12-30T11:40:00+08:00",
+      "is_demo": false,
+      "title_yue": "Google 聖誕節遭駭！兩款 Gemini 4模型程式碼遭盜，下一代模型未見受影響",
+      "summary_yue": "Google 29日證實，旗下用於測試 Gemini 模型嘅雲端環境喺聖誕節期間遭駭，攻擊者取得 Gemini 4 Hydrogen 同 Gemini 4 Carbon 兩款人工智慧模型嘅程式碼副本，目前尚未發現使用者資料或模型訓練資料遭未經授權存取嘅跡象。",
+      "content_yue": "Google 29日證實，旗下用於測試 Gemini 模型嘅雲端環境喺聖誕節期間遭駭，攻擊者取得 Gemini 4 Hydrogen 同 Gemini 4 Carbon 兩款人工智慧模型嘅程式碼副本，目前尚未發現使用者資料或模型訓練資料遭未經授權存取嘅跡象。\n\nGoogle 資安工程副總裁 Heather Adkins 同 Google Cloud 資訊安全長 Chris Betz 喺聯名聲明中指出，事件發生喺12月24日及25日，攻擊者利用涉及員工登入憑證嘅漏洞，入侵一個獨立嘅雲端測試環境。\n\nGoogle 表示，資安團隊已經阻止攻擊者繼續存取該環境，目前冇跡象顯示模型遭到竄改、內部人員涉入，或者客戶、使用者及訓練資料遭到未經授權存取。\n\n此外， Google 亦未發現攻擊者存取其他模型嘅跡象，包括尚未對外發表嘅下一代產品。目前各項產品同營運維持正常，並正同執法機關合作調查事件及釐清攻擊者身分。",
+      "key_points_yue": [
+        "Google 29日證實，旗下用於測試 Gemini 模型嘅雲端環境喺聖誕節期間遭駭，攻擊者取得 Gemini 4 Hydrogen 同 Gemini 4 Carbon 兩款人工智慧模型嘅程式碼副本，目前尚未發現使用者資料或模型訓練資料遭未經授權存取嘅跡象。",
+        "Google 資安工程副總裁 Heather Adkins 同 Google Cloud 資訊安全長 Chris Betz 喺聯名聲明中指出，事件發生喺12月24日及25日，攻擊者利用涉及員工登入憑證嘅漏洞，入侵一個獨立嘅雲端測試環境。",
+        "Google 表示，資安團隊已經阻止攻擊者繼續存取該環境，目前冇跡象顯示模型遭到竄改、內部人員涉入，或者客戶、使用者及訓練資料遭到未經授權存取。"
+      ],
+      "translation_engine": "mymemory-yue"
+    },
+    {
+      "id": "85e64024a0fde0",
+      "url": "https://www.ithome.com.tw/news/181803",
+      "title_orig": "AWS EC2可依組織控管映像檔來源，企業免逐一維護帳號白名單",
+      "summary_orig": "AWS旗下雲端運算服務Amazon EC2 新增 依組織架構控管虛擬機器映像檔來源的功能，企業可將整個組織或特定組織單位列入白名單，無須逐一列出提供映像檔的AWS帳號。",
+      "content_orig": "AWS旗下雲端運算服務Amazon EC2 新增 依組織架構控管虛擬機器映像檔來源的功能，企業可將整個組織或特定組織單位列入白名單，無須逐一列出提供映像檔的AWS帳號。\n\nAMI（Amazon Machine Image）是建立EC2虛擬機器的範本，包含作業系統、應用程式及相關設定。企業可事先安裝所需軟體、完成資安設定，再將虛擬機器製成映像檔，分享給各部門建立相同的運算環境。\n\nAWS在2024年12月推出映像檔白名單功能（Allowed AMIs），企業可設定篩選條件，限制使用者能搜尋及使用哪些公開或由其他帳號分享的映像檔。使用者所屬帳號自行建立的映像檔，則不受白名單限制。\n\n過去企業若要指定多個內部帳號為可信任的映像檔來源，每次增減帳號都得更新白名單。如今管理人員可直接採用AWS帳號管理服務AWS Organizations中的組織架構，指定整個組織或特定組織單位（OU）為可信任來源。",
+      "detail_fetched": true,
+      "source": "iThome",
+      "source_lang": "ZH",
+      "category": "開源",
+      "published_at": "2026-12-30T11:12:32+08:00",
+      "is_demo": false,
+      "title_yue": "AWS EC2可依組織控制映像檔來源，企業免逐一維護帳號白名單",
+      "summary_yue": "AWS 旗下雲端運算服務 Amazon EC2新增依組織架構控制虛擬機器映像檔來源嘅功能，企業可以將整個組織或特定組織單位列入白名單，唔使逐一列出提供映像檔嘅 AWS 帳號。",
+      "content_yue": "AWS 旗下雲端運算服務 Amazon EC2新增依組織架構控制虛擬機器映像檔來源嘅功能，企業可以將整個組織或特定組織單位列入白名單，唔使逐一列出提供映像檔嘅 AWS 帳號。\n\nAMI （ Amazon Machine Image ）係建立 EC2虛擬機器嘅範本，包括作業系統、應用程式及相關設定。企業可以事先安裝所需軟件、完成資安設定，再將虛擬機器製成映像檔，分享畀各部門建立相同嘅運算環境。\n\nAWS 喺2024年12月推出影像檔白名單功能（ Allowed AMIs ），企業可以設定篩選條件，限制使用者可以搜尋同使用邊啲公開或者由其他帳號分享嘅影像檔。使用者所屬帳號自行建立嘅映像檔，則唔受白名單限制。\n\n過去企業如果要指定多個內部帳號為可信任嘅影像檔來源，每次增減帳號都要更新白名單。如今管理人員可以直接採用 AWS 帳號管理服務 AWS Organizations 中嘅組織架構，指定整個組織或者特定組織單位（ OU ）為可信任來源。",
+      "key_points_yue": [
+        "AWS 旗下雲端運算服務 Amazon EC2新增依組織架構控制虛擬機器映像檔來源嘅功能，企業可以將整個組織或特定組織單位列入白名單，唔使逐一列出提供映像檔嘅 AWS 帳號。",
+        "AMI （ Amazon Machine Image ）係建立 EC2虛擬機器嘅範本，包括作業系統、應用程式及相關設定。",
+        "企業可以事先安裝所需軟件、完成資安設定，再將虛擬機器製成映像檔，分享畀各部門建立相同嘅運算環境。"
+      ],
+      "translation_engine": "mymemory-yue"
+    },
+    {
+      "id": "3994ed63187649",
+      "url": "https://www.ithome.com.tw/news/181804",
+      "title_orig": "企業招募平臺iCIMS遭入侵，部分客戶恐長達一個月無法使用",
+      "summary_orig": "美國雲端人才招募系統業者iCIMS證實內部網路遭入侵，自12月17日起暫停所有服務。該公司於29日 公布復原時程 ，預計明年1月上旬才開始分批恢復服務，部分客戶恐長達一個月無法使用招募系統。至於求職者及員工個資是否外洩，仍在調查中。",
+      "content_orig": "美國雲端人才招募系統業者iCIMS證實內部網路遭入侵，自12月17日起暫停所有服務。該公司於29日 公布復原時程 ，預計明年1月上旬才開始分批恢復服務，部分客戶恐長達一個月無法使用招募系統。至於求職者及員工個資是否外洩，仍在調查中。\n\niCIMS在全球有數千家企業及組織採用其服務，企業可透過該平臺建置徵才網站、刊登職缺及收取履歷，並利用求職者追蹤系統（ATS）管理招募流程，辦理新進員工報到。\n\n美國自動化系統整合商RoviSys在官網 公告 ，受iCIMS服務中斷影響，求職者暫時無法瀏覽職缺或投遞履歷，該公司招募人員也無法查閱先前收到的求職申請，或回覆求職者透過系統傳送的訊息。\n\niCIMS於12月17日發現內部網路出現異常活動，當時懷疑事故涉及第三方身分驗證服務，隨即將所有產品下線，防範他人擅自存取客戶資料。該公司直到28日才證實內部網路遭入侵，並因增加資安防護措施，延後原先預估最快29日恢復服務的時程。",
+      "detail_fetched": true,
+      "source": "iThome",
+      "source_lang": "ZH",
+      "category": "開源",
+      "published_at": "2026-12-30T11:12:31+08:00",
+      "is_demo": false,
+      "title_yue": "企業招募平台 iCIMS 遭入侵，部分客戶恐長達一個月無法使用",
+      "summary_yue": "美國雲端人才招募系統業者 iCIMS 證實內部網絡遭入侵，自12月17日起暫停所有服務。該公司於29日公布復原時程，預計明年1月上旬先開始分批恢復服務，部分客戶恐長達一個月無法使用招募系統。至於求職者及員工個資係咪外洩，仍然喺調查中。",
+      "content_yue": "美國雲端人才招募系統業者 iCIMS 證實內部網絡遭入侵，自12月17日起暫停所有服務。該公司於29日公布復原時程，預計明年1月上旬先開始分批恢復服務，部分客戶恐長達一個月無法使用招募系統。至於求職者及員工個資係咪外洩，仍然喺調查中。\n\niCIMS 喺全球有成千上萬間企業同組織採用佢嘅服務，企業可以透過呢個平台建立徵才網站、刊登職缺同收取履歷，並利用求職者追蹤系統（ ATS ）管理招募流程，辦理新進員工報到。\n\n美國自動化系統整合商 RoviSys 喺官網公告，受 iCIMS 服務中斷影響，求職者暫時無法瀏覽職缺或投遞履歷，該公司招募人員亦無法查閱先前收到嘅求職申請，或回覆求職者透過系統傳送嘅訊息。\n\niCIMS 於12月17日發現內部網絡出現異常活動，當時懷疑事故涉及第三方身分驗證服務，隨即將所有產品下線，防範他人擅自存取客戶資料。該公司直到28日先證實內部網絡遭入侵，並因為增加資安防護措施，延後原先預估最快29日恢復服務嘅時程。",
+      "key_points_yue": [
+        "美國雲端人才招募系統業者 iCIMS 證實內部網絡遭入侵，自12月17日起暫停所有服務。",
+        "該公司於29日公布復原時程，預計明年1月上旬先開始分批恢復服務，部分客戶恐長達一個月無法使用招募系統。",
+        "至於求職者及員工個資係咪外洩，仍然喺調查中。"
+      ],
+      "translation_engine": "mymemory-yue"
+    },
+    {
+      "id": "c81666743ccc45",
+      "url": "https://www.ithome.com.tw/news/181807",
+      "title_orig": "SpaceX申請部署605顆Lunarlink衛星，打造地球與月球間的高速通訊網路",
+      "summary_orig": "SpaceX周一（12/28） 向美國聯邦通訊委員會（FCC）提交Lunarlink衛星系統的發射及營運申請，規畫部署605顆衛星，結合既有的Starlink衛星網路，共同構築地球與月球之間的通訊骨幹網路，為月球表面及地月空間（Cislunar Space）提供高速網路連線，以支援未來的月球探索及城市開發。",
+      "content_orig": "SpaceX周一（12/28） 向美國聯邦通訊委員會（FCC）提交Lunarlink衛星系統的發射及營運申請，規畫部署605顆衛星，結合既有的Starlink衛星網路，共同構築地球與月球之間的通訊骨幹網路，為月球表面及地月空間（Cislunar Space）提供高速網路連線，以支援未來的月球探索及城市開發。\n\n根據SpaceX提交的申請文件，Lunarlink將由兩組衛星構成，其中288顆將於月球圓形軌道運行，負責月球表面的通訊覆蓋；另外317顆則將部署於地球與月球之間及其周邊的太空區域，為搭乘星艦及其它太空船往返地球與月球的人員提供通訊服務。\n\nSpaceX也將於近月軌道部署專門用來拍攝高解析度影像的衛星，提供近乎即時的月球表面影像，並透過Lunarlink的定位、導航及授時能力，提高未來月球任務的安全性。\n\nLunarlink的大部分網路流量將透過光學通訊鏈路回傳至Starlink衛星網路，並利用S、Ku及Ka等無線電頻段執行衛星遙測、追蹤及控制作業，以及提供使用者連線服務。",
+      "detail_fetched": true,
+      "source": "iThome",
+      "source_lang": "ZH",
+      "category": "開源",
+      "published_at": "2026-12-30T11:12:05+08:00",
+      "is_demo": false,
+      "title_yue": "SpaceX 申請部署605顆 Lunarlink 衛星，打造地球同月球之間嘅高速通訊網絡",
+      "summary_yue": "SpaceX 周一（12/28）向美國聯邦通訊委員會（ FCC ）提交 Lunarlink 衛星系統嘅發射及營運申請，規畫部署605顆衛星，結合既有嘅 Starlink 衛星網絡，共同構築地球同月球之間嘅通訊骨幹網絡，為月球表面及地月空間（ Cislunar Space ）提供高速網絡連線，以支援未來嘅月球探索及城市開發。",
+      "content_yue": "SpaceX 周一（12/28）向美國聯邦通訊委員會（ FCC ）提交 Lunarlink 衛星系統嘅發射及營運申請，規畫部署605顆衛星，結合既有嘅 Starlink 衛星網絡，共同構築地球同月球之間嘅通訊骨幹網絡，為月球表面及地月空間（ Cislunar Space ）提供高速網絡連線，以支援未來嘅月球探索及城市開發。\n\n根據 SpaceX 提交嘅申請文件， Lunarlink 將會由兩組衛星構成，其中288顆將會喺月球圓形軌道運行，負責月球表面嘅通訊覆蓋；另外317顆則將會部署喺地球同月球之間及其周邊嘅太空區域，為搭乘星艦同其他太空船往返地球同月球嘅人員提供通訊服務。\n\nSpaceX 亦將會喺近月軌道部署專門用嚟拍攝高解像度影像嘅衛星，提供近乎即時嘅月球表面影像，並透過 Lunarlink 嘅定位、導航及授時能力，提高未來月球任務嘅安全性。\n\nLunarlink 嘅大部分網絡流量將會透過光學通訊鏈路回傳至 Starlink 衛星網絡，並利用 S 、 Ku 及 Ka 等無線電頻段執行衛星遙測、追蹤及控制作業，以及提供使用者連線服務。",
+      "key_points_yue": [
+        "根據 SpaceX 提交嘅申請文件， Lunarlink 將會由兩組衛星構成，其中288顆將會喺月球圓形軌道運行，負責月球表面嘅通訊覆蓋；",
+        "另外317顆則將會部署喺地球同月球之間及其周邊嘅太空區域，為搭乘星艦同其他太空船往返地球同月球嘅人員提供通訊服務。",
+        "SpaceX 亦將會喺近月軌道部署專門用嚟拍攝高解像度影像嘅衛星，提供近乎即時嘅月球表面影像，並透過 Lunarlink 嘅定位、導航及授時能力，提高未來月球任務嘅安全性。"
+      ],
+      "translation_engine": "mymemory-yue"
+    },
     {
       "id": "6786eb116754e9",
       "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
@@ -84,7 +479,7 @@
       "title_orig": "작고 별나고 손이 많이 가는 언어 모델을 처음부터 만들기",
       "summary_orig": "40C3에서 직접 만든 데이터로 초소형 챗봇을 처음부터 훈련하는 프레임워크 를 소개함 사람마다 쓰는 말에는 각자의 문화와 지식, 신념이 담기며, 이런 다양성이 언어의 변화와 새로운 개념의 탄생을 이끔 기업의 대규모 언어 모델(LLM)은 수많은 사람의 데이터를 모아 인간의 언어 행동을 하나의 거대한 모델로 모사함 대안은 사람처럼 저마다 개성이 있고 불완전하며 다른 이의 도움이 필요한 챗봇 을 함께 만드는 것 작은 챗봇과 대화하면서 기업이 만든 LLM의 작동 원리를 이해하고, 그 과정에 직접 개입해 실험할 수 있음 사람처럼 한 …",
       "content_orig": "40C3에서 직접 만든 데이터로 초소형 챗봇을 처음부터 훈련하는 프레임워크 를 소개함 사람마다 쓰는 말에는 각자의 문화와 지식, 신념이 담기며, 이런 다양성이 언어의 변화와 새로운 개념의 탄생을 이끔 기업의 대규모 언어 모델(LLM)은 수많은 사람의 데이터를 모아 인간의 언어 행동을 하나의 거대한 모델로 모사함 대안은 사람처럼 저마다 개성이 있고 불완전하며 다른 이의 도움이 필요한 챗봇 을 함께 만드는 것 작은 챗봇과 대화하면서 기업이 만든 LLM의 작동 원리를 이해하고, 그 과정에 직접 개입해 실험할 수 있음 사람처럼 한 …",
-      "detail_fetched": false,
+      "detail_fetched": true,
       "source": "GeekNews Korea",
       "source_lang": "KO",
       "category": "開發工具",
@@ -321,6 +716,30 @@
       "translation_engine": "google-yue"
     },
     {
+      "id": "59acb723d8695c",
+      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+      "title_orig": "Why is everyone making the same game?",
+      "summary_orig": "These last couple of weeks, I’ve been seeing a flood of posts about people making browser games across my various social feeds at a rate that I had never seen before.",
+      "content_orig": "These last couple of weeks, I’ve been seeing a flood of posts about people making browser games across my various social feeds at a rate that I had never seen before.\n\nNow, obviously, this is to be expected as more and more people are using LLMs to code. But you might be mistaken in thinking that this is due to some increased interest in video games.\n\nEvery single time I would open my app or refresh a feed, I would see a game post from a different person, and I wasn’t even engaging with any of them! So, I started to look a little closer and started to recognize a few patterns.\n\nI think a big part of this boom is the sunk-cost fallacy for AI subscription quota . Subscription usage expires if you don’t use it, and a browser game is an easy thing to spend it on, especially if it’s a personal account and not a business account.",
+      "hn_points": 580,
+      "hn_comments": 392,
+      "detail_fetched": true,
+      "source": "Hacker News 頭條",
+      "source_lang": "EN",
+      "category": "開發工具",
+      "published_at": "2026-12-30T06:09:08+08:00",
+      "is_demo": false,
+      "title_yue": "點解個個都整緊同一個遊戲？",
+      "summary_yue": "呢幾個星期，我喺我嘅各種社交資訊提供上面見到大量有關人哋以我從未見過嘅速度製作瀏覽器遊戲嘅帖子。",
+      "content_yue": "呢幾個星期，我喺我嘅各種社交資訊提供上面見到大量有關人哋以我從未見過嘅速度製作瀏覽器遊戲嘅帖子。\n\n而家，好明顯，呢個係可以預期嘅，因為越嚟越多人用 LLM 去編碼。但係你可能會誤會呢個係因為對電子遊戲嘅興趣增加。\n\n每次我打開我嘅應用程式或者重新整理資訊提供，我都會見到唔同人嘅遊戲帖子，而我甚至冇同佢哋任何一個人互動緊！所以，我開始仔細睇少少，開始認出幾個模式。\n\n我覺得呢個熱潮嘅一個重要部分係人工智能訂閱配額嘅沉沒成本誤解。如果你唔用訂閱用量就會到期，而瀏覽器遊戲係一件好易用嘅嘢，尤其係如果佢係個人帳戶而唔係商業帳戶。",
+      "key_points_yue": [
+        "呢幾個星期，我喺我嘅各種社交資訊提供上面見到大量有關人哋以我從未見過嘅速度製作瀏覽器遊戲嘅帖子。",
+        "而家，好明顯，呢個係可以預期嘅，因為越嚟越多人用 LLM 去編碼。",
+        "但係你可能會誤會呢個係因為對電子遊戲嘅興趣增加。"
+      ],
+      "translation_engine": "mymemory-yue"
+    },
+    {
       "id": "757b2b74959579",
       "url": "https://news.hada.io/topic?id=39963&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
       "title_orig": "인터넷 아카이브에 레이브 테이프 1,700개가 올라옴",
@@ -341,6 +760,29 @@
         "1988年至1995年嘅1，700張狂歡磁帶嘅新收藏，係互聯網檔案館現有嘅狂歡磁帶收藏入面嘅 MP3。"
       ],
       "translation_engine": "google-yue"
+    },
+    {
+      "id": "5f58fa730940db",
+      "url": "https://news.ycombinator.com/item?id=51109767",
+      "title_orig": "Ask HN: Best short but information dense books?",
+      "summary_orig": "For example one I came across that I found really great is called The Machinery of Life It basically explains how proteins are made and lots of different cellular machinery/processes in about 150 pages with a bunch of visualizations Any other books like this where it’s information dense but short and not just a textbook? To put it like ka",
+      "content_orig": "For example one I came across that I found really great is called The Machinery of Life It basically explains how proteins are made and lots of different cellular machinery/processes in about 150 pages with a bunch of visualizations Any other books like this where it’s information dense but short and not just a textbook? To put it like karpathy, a high “eurekas per second”",
+      "hn_points": 584,
+      "hn_comments": 395,
+      "detail_fetched": true,
+      "source": "Hacker News 頭條",
+      "source_lang": "EN",
+      "category": "開發工具",
+      "published_at": "2026-12-30T04:50:58+08:00",
+      "is_demo": false,
+      "title_yue": "問 HN ：最好嘅短但資訊密集嘅書？",
+      "summary_yue": "例如我遇到一本我覺得真係好正嘅書，叫做《生命機器》，佢基本上喺大約150頁入面解釋咗蛋白質係點樣製造，同埋好多唔同嘅細胞機制/過程，仲有一堆可視化嘅嘢。用卡帕蒂嚟講，一個高嘅「每秒尤里卡」",
+      "content_yue": "例如我遇到一本我覺得真係好正嘅書，叫做《生命機器》，佢基本上喺大約150頁入面解釋咗蛋白質係點樣製造，同埋好多唔同嘅細胞機制/過程，仲有一堆可視化嘅嘢。用卡帕蒂嚟講，一個高嘅「每秒尤里卡」",
+      "key_points_yue": [
+        "例如我遇到一本我覺得真係好正嘅書，叫做《生命機器》，佢基本上喺大約150頁入面解釋咗蛋白質係點樣製造，同埋好多唔同嘅細胞機制/過程，仲有一堆可視化嘅嘢。",
+        "用卡帕蒂嚟講，一個高嘅「每秒尤里卡」"
+      ],
+      "translation_engine": "mymemory-yue"
     },
     {
       "id": "27fc28df53624c",
@@ -370,7 +812,7 @@
       "title_orig": "바이브 코딩으로 만든 프로젝트는 오픈소스라도 믿지 말라",
       "summary_orig": "오픈소스의 장점은 누구나 코드를 읽을 수 있다는 것이지만, 누군가 실제로 코드를 검토했다는 보장은 없음 GitHub에 매일 수많은 도구와 애플리케이션이 등장하는 가운데, 프로그래밍을 할 줄 모르는 사람이 바이브 코딩으로 만든 프로젝트도 많아지고 있음 코드의 오류를 잘 찾아내는 AI 도구가 정작 코드를 생성할 때는 심각한 오류를 만들어내기도 함 특히 제작자조차 자신이 만든 소프트웨어의 코드를 이해하지 못하는 상황 이 문제 참여자가 많은 오픈소스 프로젝트에서도 다른 사람이 작성한 코드를 꼼꼼히 읽는 개발자는 드물며, …",
       "content_orig": "오픈소스의 장점은 누구나 코드를 읽을 수 있다는 것이지만, 누군가 실제로 코드를 검토했다는 보장은 없음 GitHub에 매일 수많은 도구와 애플리케이션이 등장하는 가운데, 프로그래밍을 할 줄 모르는 사람이 바이브 코딩으로 만든 프로젝트도 많아지고 있음 코드의 오류를 잘 찾아내는 AI 도구가 정작 코드를 생성할 때는 심각한 오류를 만들어내기도 함 특히 제작자조차 자신이 만든 소프트웨어의 코드를 이해하지 못하는 상황 이 문제 참여자가 많은 오픈소스 프로젝트에서도 다른 사람이 작성한 코드를 꼼꼼히 읽는 개발자는 드물며, …",
-      "detail_fetched": false,
+      "detail_fetched": true,
       "source": "GeekNews Korea",
       "source_lang": "KO",
       "category": "開發工具",
@@ -704,7 +1146,7 @@
       "content_orig": "Hacker News discussion (329 points, 109 comments).",
       "hn_points": 329,
       "hn_comments": 109,
-      "detail_fetched": false,
+      "detail_fetched": true,
       "source": "Hacker News 頭條",
       "source_lang": "EN",
       "category": "開發工具",
@@ -4872,39 +5314,45 @@
       "id": "5033ff6cca0bb9",
       "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
       "title_orig": "One company says Congress just gave it a green light for deep-sea mining",
-      "summary_orig": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have criticized the Trump administration for attempting to unilaterally allow mining companies to raid the seafloor while international negotiations are still […]",
+      "summary_orig": "Congress passed legislation to speed up big infrastructure projects. One company argues that will allow it to mine in international waters with Trump’s blessing, but legal experts are unconvinced.",
+      "content_orig": "Congress passed legislation to speed up big infrastructure projects. One company argues that will allow it to mine in international waters with Trump’s blessing, but legal experts are unconvinced.\n\nThe Trump administration just certified one company’s plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have criticized the Trump administration for attempting to unilaterally allow mining companies to raid the seafloor while international negotiations are still underway to develop global standards.\n\nNow, The Metals Company (TMC) — which just received the certification — argues that newly passed bipartisan infrastructure legislation will make it harder for future administrations to revoke any permits the Trump administration grants. That’s far from a foregone conclusion, legal experts say. But it places Congress’ recent overhaul of federal permitting rules at the center of a legal debate with consequences for ma…\n\nThe certification takes TMC one step closer to exploiting a 65,000-square-kilometer swath (25,000 square miles) of the Pacific between Hawaii and Mexico. The area is part of what’s known as the Clarion-Clipperton Zone, which is rich in both sea life and rock-like polymetallic nodules containing critical minerals used in rechargeable batteries. The proposed project still needs to undergo an environmental review befor…",
+      "detail_fetched": true,
       "source": "The Verge",
       "source_lang": "EN",
       "category": "商業動態",
       "published_at": "2026-12-26T21:00:00+08:00",
       "is_demo": false,
       "title_yue": "有間公司話國會啱啱畀咗個深海采礦綠燈",
-      "summary_yue": "特朗普政府啱啱認證咗一間公司喺深海開采嘅計劃，呢個係一個有爭議性嘅故事嘅最新一步，呢個係關於咩規則會管治呢類努力。民主黨同其他國家嘅議員批評特朗普政府企圖單方面允許礦業公司突襲海底，而國際談判仍然進行緊。",
+      "summary_yue": "國會通過立法，加快大型基礎設施項目。有間公司認為，喺特朗普嘅祝福下，噉樣會令佢可以喺國際水域開采，但係法律專家並唔相信。",
+      "content_yue": "國會通過立法，加快大型基礎設施項目。有間公司認為，喺特朗普嘅祝福下，噉樣會令佢可以喺國際水域開采，但係法律專家並唔相信。\n\n特朗普政府啱啱認證咗一間公司喺深海開採嘅計劃，呢個係一個有爭議性嘅故事嘅最新一步，呢個係關於咩規則會管治呢類努力。民主黨同其他國家嘅議員批評特朗普政府企圖單方面允許礦業公司突襲海底，而國際談判仍然進行緊，以制定全球標準。\n\n而家，啱啱獲得認證嘅金屬公司（ TMC ）認為，新通過嘅兩黨基礎設施法案將會令未來嘅政府更加難以撤銷特朗普政府授予嘅任何許可證。法律專家話，呢個遠遠唔係一個預先定嘅結論。 但係佢將國會最近對聯邦許可規則嘅大修放喺法律辯論嘅中心，對馬 ...\n\n呢個認證令 TMC 距離開發夏威夷同墨西哥之間嘅 65,000 平方公里（ 25,000 平方英里）太平洋更近一步。呢個地區係所謂嘅克拉里昂 - 克利珀頓地帶嘅一部分，呢個地帶嘅有豐富嘅海洋生物，亦有含有充電電池所用嘅重要礦物質嘅岩石狀多金屬結節。 建議嘅項目仲需要喺 ... 之前進行環境審查。",
       "key_points_yue": [
-        "特朗普政府啱啱認證咗一間公司喺深海開采嘅計劃，呢個係一個有爭議性嘅故事嘅最新一步，呢個係關於咩規則會管治呢類努力。",
-        "民主黨同其他國家嘅議員批評特朗普政府企圖單方面允許礦業公司突襲海底，而國際談判仍然進行緊。"
+        "國會通過立法，加快大型基礎設施項目。",
+        "有間公司認為，喺特朗普嘅祝福下，噉樣會令佢可以喺國際水域開采，但係法律專家並唔相信。",
+        "特朗普政府啱啱認證咗一間公司喺深海開採嘅計劃，呢個係一個有爭議性嘅故事嘅最新一步，呢個係關於咩規則會管治呢類努力。"
       ],
-      "translation_engine": "google-yue",
-      "content_yue": "特朗普政府啱啱認證咗一間公司喺深海開采嘅計劃，呢個係一個有爭議性嘅故事嘅最新一步，呢個係關於咩規則會管治呢類努力。民主黨同其他國家嘅議員批評特朗普政府企圖單方面允許礦業公司突襲海底，而國際談判仍然進行緊。"
+      "translation_engine": "mymemory-yue"
     },
     {
       "id": "a1864552dfcfb5",
       "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
       "title_orig": "Europe finally builds world-class EVs — but will Americans pay the price?",
-      "summary_orig": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town. I tested BMW's much-hyped \"Neue Klasse\" EV alongside the 2027 Mercedes-Benz GLC […]",
+      "summary_orig": "Next-gen electric SUVs from BMW, Mercedes, and Volvo finally beat Tesla on range and charging, just as tariffs and soaring demand abroad make imports a tough sell stateside.",
+      "content_orig": "Next-gen electric SUVs from BMW, Mercedes, and Volvo finally beat Tesla on range and charging, just as tariffs and soaring demand abroad make imports a tough sell stateside.\n\nDriven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance — enough for useful extra hours on the road before you recharge, especially around town.\n\nI tested BMW’s much-hyped “Neue Klasse” EV alongside the 2027 Mercedes-Benz GLC 400 4Matic. Both models are compelling, but the Mercedes surprised me as being likely the better all-around SUV, even if it manages closer to 340 miles on a charge. The Mercedes becomes the most purely luxurious EV in the compact SUV class, with an astute ride-and-handling balance, a sumptuous interior, and a dazzling wide-screen interfa…\n\nBoth models easily top a Tesla Model Y’s 250-kilowatt maximum charging speed, at a blazing 400kW for the BMW and 340kW for the Benz. They even plug straight into Tesla’s unmatched Supercharger network, no questions asked.",
+      "detail_fetched": true,
       "source": "The Verge",
       "source_lang": "EN",
       "category": "商業動態",
       "published_at": "2026-12-26T20:00:00+08:00",
       "is_demo": false,
       "title_yue": "歐洲終於製造出世界級嘅電動車 — 但係美國人會唔會付出代價？",
-      "summary_yue": "2027年寶馬 iX350 xDrive 揸得輕輕鬆鬆，喺現實世界入面可以行到430英里，比起特斯拉 Model Y 性能車高出大約130英里 —— 足以喺你充電之前，特別係喺城市附近，喺路上額外幾個鐘。我同2027年奔馳 GLC 一齊測試咗寶馬大熱嘅「 Neue Klasse 」電動車。",
+      "summary_yue": "寶馬、梅賽德斯同沃爾沃嘅下一代電動 SUV 終於喺行駛距離同充電方面擊敗特斯拉，正如關稅同國外需求飆升令到進口喺美國難以賣出一樣。",
+      "content_yue": "寶馬、梅賽德斯同沃爾沃嘅下一代電動 SUV 終於喺行駛距離同充電方面擊敗特斯拉，正如關稅同國外需求飆升令到進口喺美國難以賣出一樣。\n\n2027款寶馬 iX350 xDrive 輕輕鬆鬆噉行，喺現實世界入面可以行到430英里，比起特斯拉 Model Y 性能車高大約130英里 — 足以喺你充電之前，特別係喺城市附近，喺路上額外幾個鐘。\n\n我同2027年奔馳 GLC 4004Matic 一齊測試咗寶馬大熱嘅「新經典」電動車。兩款車型都好有說服力，但係 Mercedes 令我驚訝，因為佢可能係更好嘅全能 SUV ，就算佢充電後可以行到接近 340 英里。 梅賽德斯成為緊湊型 SUV 級別中最純粹嘅豪華電動車，擁有巧妙嘅騎乘同操控平衡，豪華嘅內飾，同埋耀眼嘅寬屏介面 ...\n\n兩款車型都輕鬆超越特斯拉 Model Y 嘅 250 千瓦最大充電速度，寶馬嘅充電速度係 400 千瓦，奔馳嘅充電速度係 340 千瓦。佢哋甚至直接插入特斯拉無與倫比嘅超級充電器網絡，唔使問任何問題。",
       "key_points_yue": [
-        "2027年寶馬 iX350 xDrive 揸得輕輕鬆鬆，喺現實世界入面可以行到430英里，比起特斯拉 Model Y 性能車高出大約130英里 —— 足以喺你充電之前，特別係喺城市附近，喺路上額外幾個鐘。",
-        "我同2027年奔馳 GLC 一齊測試咗寶馬大熱嘅「 Neue Klasse 」電動車。"
+        "寶馬、梅賽德斯同沃爾沃嘅下一代電動 SUV 終於喺行駛距離同充電方面擊敗特斯拉，正如關稅同國外需求飆升令到進口喺美國難以賣出一樣。",
+        "2027款寶馬 iX350 xDrive 輕輕鬆鬆噉行，喺現實世界入面可以行到430英里，比起特斯拉 Model Y 性能車高大約130英里 — 足以喺你充電之前，特別係喺城市附近，喺路上額外幾個鐘。",
+        "我同2027年奔馳 GLC 4004Matic 一齊測試咗寶馬大熱嘅「新經典」電動車。"
       ],
-      "translation_engine": "google-yue",
-      "content_yue": "2027年寶馬 iX350 xDrive 揸得輕輕鬆鬆，喺現實世界入面可以行到430英里，比起特斯拉 Model Y 性能車高出大約130英里 —— 足以喺你充電之前，特別係喺城市附近，喺路上額外幾個鐘。我同2027年奔馳 GLC 一齊測試咗寶馬大熱嘅「 Neue Klasse 」電動車。"
+      "translation_engine": "mymemory-yue"
     },
     {
       "id": "f751ab4bfc4b15",
@@ -4930,92 +5378,111 @@
       "id": "b2328a5fe0de16",
       "url": "https://www.inside.com.tw/article/43266-chu-bong-foo-cangjie-input-method-inventor-dies-december-25-studio-announcement",
       "title_orig": "倉頡輸入法發明人朱邦復辭世，官網公告 12 月 25 日凌晨安詳離世",
-      "summary_orig": "朱邦復工作室留言板公告，倉頡輸入法發明人朱邦復於 12 月 25 日凌晨 3 點 55 分辭世。朱邦復在 1970 年代發明倉頡輸入法，並於 1982 年將其公開，成為華文電腦普及的重要推手。",
+      "summary_orig": "倉頡輸入法 發明人 朱邦復 辭世。朱邦復工作室官方網站的留言板，在 12 月 25 日上午 5 點 55 分發布公告，表示朱老師已於 12 月 25 日凌晨 3 點 55 分安詳辭世。公告內容只有這一句，沒有交代死因、享壽與後續安排。",
+      "content_orig": "倉頡輸入法 發明人 朱邦復 辭世。朱邦復工作室官方網站的留言板，在 12 月 25 日上午 5 點 55 分發布公告，表示朱老師已於 12 月 25 日凌晨 3 點 55 分安詳辭世。公告內容只有這一句，沒有交代死因、享壽與後續安排。\n\n朱邦復 1937 年出生，1976 年完成倉頡輸入法，把漢字拆解成字根並對應到標準鍵盤的 26 個英文字母，讓使用者不必依賴專用的中文打字機或大型字盤，就能在一般電腦上輸入中文。他在 1982 年放棄專利與權利金，將倉頡公開，後來倉頡成為多種中文電腦系統內建的 輸入法 ，至今仍是香港與台灣許多使用者慣用的選擇。\n\n倉頡之所以影響深遠，關鍵不只在字根設計本身，而在於朱邦復選擇不收費。當年中文電腦還在起步，輸入方式各家自成一格，若倉頡被專利綁住，很可能走上和其他商業輸入法一樣的路，使用者換一套系統就得重學。因為它免費公開，電腦廠商可以直接內建，學校與補習班也能放心教授，所以倉頡在簡易、速成等衍生輸入法出現後，仍是整個字形輸入法家族的基礎。\n\n近年語音輸入、手寫與注音選字大幅普及，AI 也讓整句輸入更省力，倉頡的使用人數在台灣早已不及注音。但判斷倉頡不會很快消失，因為它依字形拆碼，不受口音與同音字影響，在需要快速輸入生僻字、地名或人名時仍有優勢，香港更有大量長期使用者。接下來比較可能出現的變化，是倉頡與 AI 預測輸入結合，讓字根輸入更少打幾個鍵，而不是被完全取代。",
+      "detail_fetched": true,
       "source": "INSIDE 硬塞的",
       "source_lang": "ZH",
       "category": "商業動態",
       "published_at": "2026-12-26T17:43:00+08:00",
       "is_demo": false,
       "title_yue": "倉頡輸入法發明人朱邦復辭世，官網公告12月25日凌晨安詳離世",
-      "summary_yue": "朱邦復工作室留言板公告，倉頡輸入法發明人朱邦復於12月25日凌晨3點55分辭世。朱邦復喺1970年代發明倉頡輸入法，並喺1982年將佢公開，成為華文電腦普及嘅重要推手。",
+      "summary_yue": "倉頡輸入法發明人朱邦復辭世。朱邦復工作室官方網站嘅留言板，喺12月25日上午5點55分發布公告，表示朱老師已經喺12月25日凌晨3點55分安詳辭世。公告內容只有呢一句，冇交代死因、享壽同後續安排。",
+      "content_yue": "倉頡輸入法發明人朱邦復辭世。朱邦復工作室官方網站嘅留言板，喺12月25日上午5點55分發布公告，表示朱老師已經喺12月25日凌晨3點55分安詳辭世。公告內容只有呢一句，冇交代死因、享壽同後續安排。\n\n朱邦復1937年出世，1976年完成倉頡輸入法，將漢字拆解成字根並對應到標準鍵盤嘅26個英文字母，令使用者唔使依賴專用嘅中文打字機或大型字盤，就可以喺一般電腦上輸入中文。 佢喺1982年放棄專利同權利金，將倉頡公開，後來倉頡成為多種中文電腦系統內建嘅輸入法，至今仍然係香港同台灣好多使用者慣用嘅選擇。\n\n倉頡之所以影響深遠，關鍵唔單止喺字根設計本身，而係朱邦復選擇唔收費。 當年中文電腦仲係起步，輸入方式各家自成一格，若倉頡被專利綁住，好可能走上同其他商業輸入法一樣嘅路，使用者換一套系統就得重學。 因為佢免費公開，電腦廠商可以直接內建，學校同補習班亦可以放心教授，所以倉頡喺簡易、速成等衍生輸入法出現之後，仍然係整個字形輸入法家族嘅基礎。\n\n近年語音輸入、手寫同注音選字大幅普及， AI 亦令整句輸入更省力，倉頡嘅使用人數喺台灣早已唔及注音。 但判斷倉頡唔會好快消失，因為佢依字形拆碼，唔受口音同同音字影響，喺需要快速輸入生僻字、地名或人名時仍然有優勢，香港更有大量長期使用者。 接下來比較可能出現嘅變化，係倉頡同 AI 預測輸入結合，令字根輸入更少打幾個鍵，而唔係被完全取代。",
       "key_points_yue": [
-        "朱邦復工作室留言板公告，倉頡輸入法發明人朱邦復於12月25日凌晨3點55分辭世。",
-        "朱邦復喺1970年代發明倉頡輸入法，並喺1982年將佢公開，成為華文電腦普及嘅重要推手。"
+        "朱邦復工作室官方網站嘅留言板，喺12月25日上午5點55分發布公告，表示朱老師已經喺12月25日凌晨3點55分安詳辭世。",
+        "公告內容只有呢一句，冇交代死因、享壽同後續安排。",
+        "朱邦復1937年出世，1976年完成倉頡輸入法，將漢字拆解成字根並對應到標準鍵盤嘅26個英文字母，令使用者唔使依賴專用嘅中文打字機或大型字盤，就可以喺一般電腦上輸入中文。"
       ],
-      "translation_engine": "google-yue",
-      "content_yue": "朱邦復工作室留言板公告，倉頡輸入法發明人朱邦復於12月25日凌晨3點55分辭世。朱邦復喺1970年代發明倉頡輸入法，並喺1982年將佢公開，成為華文電腦普及嘅重要推手。"
+      "translation_engine": "mymemory-yue"
     },
     {
       "id": "7d39a70bd0a853",
       "url": "https://www.inside.com.tw/article/43265-openai-codex-chatgpt-holiday-daily-usage-resets-tibo-sottiaux-dec-25-26",
       "title_orig": "OpenAI Codex 聖誕節起連續重設用量額度，Tibo 稱接下來幾天可能每天重設",
-      "summary_orig": "OpenAI Codex 負責人 Thibault Sottiaux 在 12 月 25 日宣布聖誕節重設 Codex 用量額度，並預告 12 月 26 日下午 4 點（太平洋時間）前再重設一次，據報導他也提到接下來幾天可能每天重設。",
+      "summary_orig": "OpenAI 的 Codex 與 ChatGPT 用量額度，在聖誕假期出現連續重設。OpenAI 的 Codex 團隊成員 Thibault Sottiaux（社群上多稱 Tibo）在 X 上宣布，12 月 25 日太平洋時間下午 1 點前會先重設一次 Codex 用量，隨後表示第一次重設已大致生效，第二次會在 12 月 26 日太平洋時間下午 4 點前完成，換算成台灣時間是 12 月 27 日上午 8 點。據報導，他在 12 月 25 日深夜還提到接下來幾天可能每天都重設，有用戶質疑是玩笑時，他回覆「Watch me」。",
+      "content_orig": "OpenAI 的 Codex 與 ChatGPT 用量額度，在聖誕假期出現連續重設。OpenAI 的 Codex 團隊成員 Thibault Sottiaux（社群上多稱 Tibo）在 X 上宣布，12 月 25 日太平洋時間下午 1 點前會先重設一次 Codex 用量，隨後表示第一次重設已大致生效，第二次會在 12 月 26 日太平洋時間下午 4 點前完成，換算成台灣時間是 12 月 27 日上午 8 點。據報導，他在 12 月 25 日深夜還提到接下來幾天可能每天都重設，有用戶質疑是玩笑時，他回覆「Watch me」。\n\n第一次重設比原先預告的時間晚了將近 2 小時才送到多數用戶手上。OpenAI 沒有說明各付費方案是否都在適用範圍內，也沒有公布每天重設的具體日期與時間，因此每天重設是否成真，要看接下來幾天的實際動作。\n\nCodex 的用量以週為單位計算，據報導重設會把已用掉的額度歸零，不需要等下一個週期。對每天用 Codex 寫程式、跑長時間任務的人來說，這等於多送一整週的額度。據報導，ChatGPT 與 Codex 從 12 月起共用同一個用量池，所以重設也會一併補回聊天用量。據報導，OpenAI 在 12 月 2 日也做過一次全球性的額度重設。\n\n用戶要查自己的重設時間，可以在設定的用量頁面查看，重設有時會讓下一個每週週期跟著提前，所以每個人的新週期起算日可能不同。",
+      "detail_fetched": true,
       "source": "INSIDE 硬塞的",
       "source_lang": "ZH",
       "category": "商業動態",
       "published_at": "2026-12-26T17:35:00+08:00",
       "is_demo": false,
       "title_yue": "OpenAI Codex 聖誕節起連續重設用量額度， Tibo 稱接下來幾日可能每日重設",
-      "summary_yue": "OpenAI Codex 負責人 Thibault Sottiaux 喺12月25日宣布聖誕節重設 Codex 用量額度，並預告12月26日下午4點（太平洋時間）前再重設一次，據報導佢亦提到接下來幾日可能每日重設。",
+      "summary_yue": "OpenAI 嘅 Codex 同 ChatGPT 用量額度，喺聖誕假期出現連續重設。 OpenAI 嘅 Codex 團隊成員 Thibault Sottiaux （社群上多稱 Tibo ）喺 X 上宣布，12月25日太平洋時間下午1點前會先重設一次 Codex 用量，隨後表示第一次重設已經大致生效，第二次會喺12月26日太平洋時間下午4點前完成，換算成台灣時間係12月27日上午8點。 據報導，佢喺12月25日深夜仲提到接下來幾日可能每日都重設，有用戶質疑係玩笑時，佢回覆「 Watch me 」。",
+      "content_yue": "OpenAI 嘅 Codex 同 ChatGPT 用量額度，喺聖誕假期出現連續重設。 OpenAI 嘅 Codex 團隊成員 Thibault Sottiaux （社群上多稱 Tibo ）喺 X 上宣布，12月25日太平洋時間下午1點前會先重設一次 Codex 用量，隨後表示第一次重設已經大致生效，第二次會喺12月26日太平洋時間下午4點前完成，換算成台灣時間係12月27日上午8點。 據報導，佢喺12月25日深夜仲提到接下來幾日可能每日都重設，有用戶質疑係玩笑時，佢回覆「 Watch me 」。\n\n第一次重設比原先預告嘅時間遲咗將近2個鐘先送到大部分用戶手上。 OpenAI 冇講明各付費方案係咪都喺適用範圍內，亦冇公布每日重設嘅具體日期同時間，所以每日重設係咪成真，要睇接下來幾日嘅實際動作。\n\nCodex 嘅用量以週為單位計算，據報導重設會將已經用咗嘅額度歸零，唔使等下一個週期。對每日用 Codex 寫程式、跑長時間任務嘅人嚟講，呢個等於多送一個星期嘅額度。據報導， ChatGPT 同 Codex 由12月起共用同一個用量池，所以重設亦會一齊補返聊天用量。據報導， OpenAI 喺12月2日亦做過一次全球性嘅額度重設。\n\n用戶要查自己嘅重設時間，可以喺設定嘅用量頁面睇，重設有時會令下一個每週週期跟住提前，所以每個人嘅新週期起算日可能唔同。",
       "key_points_yue": [
-        "OpenAI Codex 負責人 Thibault Sottiaux 喺12月25日宣布聖誕節重設 Codex 用量額度，並預告12月26日下午4點（太平洋時間）前再重設一次，據報導佢亦提到接下來幾日可能每日重設。"
+        "OpenAI 嘅 Codex 同 ChatGPT 用量額度，喺聖誕假期出現連續重設。",
+        "據報導，佢喺12月25日深夜仲提到接下來幾日可能每日都重設，有用戶質疑係玩笑時，佢回覆「 Watch me 」。",
+        "第一次重設比原先預告嘅時間遲咗將近2個鐘先送到大部分用戶手上。"
       ],
-      "translation_engine": "google-yue",
-      "content_yue": "OpenAI Codex 負責人 Thibault Sottiaux 喺12月25日宣布聖誕節重設 Codex 用量額度，並預告12月26日下午4點（太平洋時間）前再重設一次，據報導佢亦提到接下來幾日可能每日重設。"
+      "translation_engine": "mymemory-yue"
     },
     {
       "id": "ae8a7aa69bf426",
       "url": "https://www.inside.com.tw/article/43256-imac-m6-review",
       "title_orig": "【iMac M6 評測】長時間使用後，開始理解一體式電腦的魅力",
-      "summary_orig": "對於重視桌面整潔、又不想花費太多心力整理線材的使用者而言，這樣的設計相當有吸引力。",
+      "summary_orig": "第一次看到家人把 Mac mini 擺上書桌時，就相當羨慕它小巧的機身。",
+      "content_orig": "第一次看到家人把 Mac mini 擺上書桌時，就相當羨慕它小巧的機身。\n\n過去使用 Windows 桌上型電腦，光是主機就占去了不少空間，還有螢幕、音響、麥克風等周邊設備，以及隨之而來、總是整理不完的線材。\n\n由於工作性質需要經常外出採訪、出差，筆者這幾年一直以 MacBook Air（M2）作為主要工作裝置。藉著這次 Apple 推出搭載 M6 晶片的新款 iMac，也首度有機會長時間使用這款一體式電腦。\n\n2021 年，Apple 推出首款搭載自研 M1 晶片的 iMac，為這個產品系列帶來睽違多年的外觀大改款。此後歷經 M3、M4，直到今年推出的 M6 版本，除了配色略有調整，整體外觀幾乎沒有太大的變化。",
+      "detail_fetched": true,
       "source": "INSIDE 硬塞的",
       "source_lang": "ZH",
       "category": "商業動態",
       "published_at": "2026-12-26T16:50:00+08:00",
       "is_demo": false,
       "title_yue": "【 iMac M6評測】長時間使用後，開始理解一體式電腦嘅魅力",
-      "summary_yue": "對於重視桌面整潔、又唔想花太多心力整理線材嘅使用者嚟講，呢種設計相當有吸引力。",
+      "summary_yue": "第一次見到屋企人將 Mac mini 擺上書桌時，就相當羨慕佢小巧嘅機身。",
+      "content_yue": "第一次見到屋企人將 Mac mini 擺上書桌時，就相當羨慕佢小巧嘅機身。\n\n過去用 Windows 桌上型電腦，單係主機就占咗唔少空間，仲有螢幕、音響、麥克風等周邊設備，以及隨之而來、總係整理唔完嘅線材。\n\n由於工作性質需要經常外出採訪、出差，筆者呢幾年一直以 MacBook Air （ M2）作為主要工作裝置。藉住今次 Apple 推出搭載 M6晶片嘅新款 iMac ，亦首次有機會長時間使用呢款一體式電腦。\n\n2021年， Apple 推出首款搭載自研 M1晶片嘅 iMac ，為呢個產品系列帶嚟睽違多年嘅外觀大改款。此後歷經 M3、 M4，直到今年推出嘅 M6版本，除咗配色略有調整，整體外觀幾乎冇太大嘅變化。",
       "key_points_yue": [
-        "對於重視桌面整潔、又唔想花太多心力整理線材嘅使用者嚟講，呢種設計相當有吸引力。"
+        "第一次見到屋企人將 Mac mini 擺上書桌時，就相當羨慕佢小巧嘅機身。",
+        "過去用 Windows 桌上型電腦，單係主機就占咗唔少空間，仲有螢幕、音響、麥克風等周邊設備，以及隨之而來、總係整理唔完嘅線材。",
+        "由於工作性質需要經常外出採訪、出差，筆者呢幾年一直以 MacBook Air （ M2）作為主要工作裝置。"
       ],
-      "translation_engine": "google-yue",
-      "content_yue": "對於重視桌面整潔、又唔想花太多心力整理線材嘅使用者嚟講，呢種設計相當有吸引力。"
+      "translation_engine": "mymemory-yue"
     },
     {
       "id": "2e2d24e15f166d",
       "url": "https://www.inside.com.tw/article/43264-year-end-party-games-song-guessing-ershu-nengxiang-codegi-dub-night-live-steam",
       "title_orig": "年末聚會玩什麼？免費猜歌網站「耳熟能詳」與 Steam 配音遊戲 Dub Night Live 爆紅",
-      "summary_orig": "聖誕節、跨年到農曆年的聚會季，兩款小型派對遊戲值得一試，一款是免費網頁猜歌遊戲「耳熟能詳」，一款是 Steam 上的配音遊戲 Dub Night Live。",
+      "summary_orig": "聖誕節、跨年之後還有農曆年，親友聚會的場合接連而來， 遊戲 是最容易炒熱氣氛的選項。現在做一款派對遊戲的門檻比過去低， 獨立遊戲 小團隊也能很快把點子端上桌，這裡整理兩款剛好適合這個檔期的 派對遊戲 ，一款在瀏覽器就能玩，一款要在電腦上用麥克風玩。",
+      "content_orig": "聖誕節、跨年之後還有農曆年，親友聚會的場合接連而來， 遊戲 是最容易炒熱氣氛的選項。現在做一款派對遊戲的門檻比過去低， 獨立遊戲 小團隊也能很快把點子端上桌，這裡整理兩款剛好適合這個檔期的 派對遊戲 ，一款在瀏覽器就能玩，一款要在電腦上用麥克風玩。\n\n「耳熟能詳」是獨立遊戲工作室 codegi 推出的中文猜歌遊戲，網址是 songla.codegi.org。遊戲會播放一小段歌曲，玩家要猜出歌名，歌單涵蓋華語、台語、粵語、西洋與日韓流行歌，也有影視、動漫與兒歌等主題。除了猜歌名，也能改成猜影視劇名，作答方式可以選擇選擇題或直接打字輸入。\n\n單人模式有經典 10 題、生存模式、闖關模式與每日挑戰，難度、時間限制、年代範圍與歌手都能自行調整。聚會時適合用主持模式，把畫面投到電視上，大家各自拿手機作答。另外也有線上對戰，每個人用自己的手機同步聽歌作答。\n\n遊戲標榜永遠免費，頁面另外提供自願贊助的連結，用來分擔伺服器與網域費用。試聽音源來自 Apple Music 與 Deezer 提供的 30 秒公開片段，因此玩的時候需要連網。codegi 在 2026 年成立，目前站上還有看招牌猜品牌的「眼熟能詳」與「誰是臥底」兩款作品。",
+      "detail_fetched": true,
       "source": "INSIDE 硬塞的",
       "source_lang": "ZH",
       "category": "商業動態",
       "published_at": "2026-12-26T15:26:00+08:00",
       "is_demo": false,
       "title_yue": "年尾聚會玩咩？免費猜歌網站「耳熟能詳」同 Steam 配音遊戲 Dub Night Live 爆紅",
-      "summary_yue": "聖誕節、跨年到農曆年嘅聚會季，兩款小型派對遊戲值得一試，一款係免費網頁猜歌遊戲「耳熟能詳」，一款係 Steam 上嘅配音遊戲 Dub Night Live 。",
+      "summary_yue": "聖誕節、跨年之後仲有農曆年，親友聚會嘅場合接連而來，遊戲係最容易炒熱氣氛嘅選項。而家做一款派對遊戲嘅門檻比過去低，獨立遊戲小團隊亦都可以好快將點子端上枱，呢度整理兩款啱啱好適合呢個檔期嘅派對遊戲，一款喺瀏覽器就可以玩，一款要喺電腦上面用麥克風玩。",
+      "content_yue": "聖誕節、跨年之後仲有農曆年，親友聚會嘅場合接連而來，遊戲係最容易炒熱氣氛嘅選項。而家做一款派對遊戲嘅門檻比過去低，獨立遊戲小團隊亦都可以好快將點子端上枱，呢度整理兩款啱啱好適合呢個檔期嘅派對遊戲，一款喺瀏覽器就可以玩，一款要喺電腦上面用麥克風玩。\n\n「耳熟能詳」係獨立遊戲工作室 codegi 推出嘅中文猜歌遊戲，網址係 songla . codegi . org 。遊戲會播放一小段歌曲，玩家要猜出歌名，歌單涵蓋華語、台語、粵語、西洋同日韓流行歌，亦有影視、動漫同兒歌等主題。除咗猜歌名，亦可以改成猜影視劇名，作答方式可以選擇選擇題或者直接打字輸入。\n\n單人模式有經典10題、生存模式、闖關模式同每日挑戰，難度、時間限制、年代範圍同歌手都可以自行調整。聚會時適合用主持模式，將畫面投到電視上，大家各自拎手機作答。另外亦有線上對戰，每個人用自己嘅手機同步聽歌作答。\n\n遊戲標榜永遠免費，頁面另外提供自願贊助嘅連結，用嚟分擔伺服器同網域費用。試聽音源來自 Apple Music 同 Deezer 提供嘅30秒公開片段，所以玩嘅時候需要連網。 codegi 喺2026年成立，目前站上仲有睇招牌猜品牌嘅「眼熟能詳」同「邊個係臥底」兩款作品。",
       "key_points_yue": [
-        "聖誕節、跨年到農曆年嘅聚會季，兩款小型派對遊戲值得一試，一款係免費網頁猜歌遊戲「耳熟能詳」，一款係 Steam 上嘅配音遊戲 Dub Night Live 。"
+        "聖誕節、跨年之後仲有農曆年，親友聚會嘅場合接連而來，遊戲係最容易炒熱氣氛嘅選項。",
+        "而家做一款派對遊戲嘅門檻比過去低，獨立遊戲小團隊亦都可以好快將點子端上枱，呢度整理兩款啱啱好適合呢個檔期嘅派對遊戲，一款喺瀏覽器就可以玩，一款要喺電腦上面用麥克風玩。",
+        "「耳熟能詳」係獨立遊戲工作室 codegi 推出嘅中文猜歌遊戲，網址係 songla . codegi . org 。"
       ],
-      "translation_engine": "google-yue",
-      "content_yue": "聖誕節、跨年到農曆年嘅聚會季，兩款小型派對遊戲值得一試，一款係免費網頁猜歌遊戲「耳熟能詳」，一款係 Steam 上嘅配音遊戲 Dub Night Live 。"
+      "translation_engine": "google-yue"
     },
     {
       "id": "d54b6211567a2f",
       "url": "https://www.inside.com.tw/article/43263-google-antigravity-holiday-gemini-quota-reset-santa-hat-year-in-review-304-releases",
       "title_orig": "Google Antigravity 聖誕夜重設 Gemini 額度，同步公布 2026 年度回顧，全年累計 304 次更新",
-      "summary_orig": "Google 12 月 24 日聖誕夜重設 Antigravity 的 Gemini 額度，每週更新時間維持不變，啟用後提示框左上角會出現聖誕帽。",
+      "summary_orig": "Google 在 12 月 24 日聖誕夜下午，替 Antigravity 的 Gemini 額度做了一次節日重設，官方帳號的說法是「Santa is in town with gifts」。這次重設不影響原本的週期，Google 表示已調整重設機制，每個人的每週更新時間維持不變，原本幾天後就要更新的額度，到時候照樣更新。",
+      "content_orig": "Google 在 12 月 24 日聖誕夜下午，替 Antigravity 的 Gemini 額度做了一次節日重設，官方帳號的說法是「Santa is in town with gifts」。這次重設不影響原本的週期，Google 表示已調整重設機制，每個人的每週更新時間維持不變，原本幾天後就要更新的額度，到時候照樣更新。\n\n額度重設生效後，提示輸入框的左上角會出現一頂聖誕帽，點下去會顯示「holiday reset, on us」的訊息。Google 沒有公布各方案各補回多少額度。\n\n在重設額度的前一天，Antigravity 團隊發布了「2026 Year in Review」，用類似 Recap 或 Wrapped 的故事格式呈現。內容顯示，Antigravity 在 44 週內累計推出 304 次更新，連續 32 週都有發版。以 2025 年 11 月 18 日首度推出算起，這個產品到聖誕夜剛好滿 401 天。\n\nGoogle 在回顧中點出 5 個里程碑，包括 5 月 19 日的 Antigravity 2.0、8 月 20 日的 IDE 擴充功能、11 月 10 日的 Gemini Carbon 與 /swarm、11 月 24 日把 MCP Apps 帶進 Antigravity，以及 12 月 21 日推出的 Android 與 iOS 版本。",
+      "detail_fetched": true,
       "source": "INSIDE 硬塞的",
       "source_lang": "ZH",
       "category": "商業動態",
       "published_at": "2026-12-26T15:23:00+08:00",
       "is_demo": false,
       "title_yue": "Google Antigravity 聖誕夜重設 Gemini 額度，同步公布2026年度回顧，全年累計304次更新",
-      "summary_yue": "Google 12月24日聖誕夜重設 Antigravity 嘅 Gemini 額度，每週更新時間維持唔變，啟用後提示框左上角會出現聖誕帽。",
+      "summary_yue": "Google 喺12月24日聖誕夜下午，為 Antigravity 嘅 Gemini 額度做咗一次節日重設，官方帳號嘅講法係「 Santa is in town with gifts 」。今次重設唔影響原本嘅週期， Google 表示已經調整重設機制，每個人嘅每週更新時間維持唔變，原本幾日後就要更新嘅額度，到時照樣更新。",
+      "content_yue": "Google 喺12月24日聖誕夜下午，為 Antigravity 嘅 Gemini 額度做咗一次節日重設，官方帳號嘅講法係「 Santa is in town with gifts 」。今次重設唔影響原本嘅週期， Google 表示已經調整重設機制，每個人嘅每週更新時間維持唔變，原本幾日後就要更新嘅額度，到時照樣更新。\n\n額度重設生效後，提示輸入框嘅左上角會出現一頂聖誕帽，點落去會顯示「 holiday reset ， on us 」嘅訊息。 Google 冇公布各方案各補返幾多額度。\n\n喺重設額度嘅前一日， Antigravity 團隊發布咗「2026 Year in Review 」，用類似 Recap 或者 Wrapped 嘅故事格式呈現。內容顯示， Antigravity 喺44星期內累計推出304次更新，連續32星期都有發版。以2025年11月18日首次推出計起，呢個產品到聖誕夜啱啱滿401日。\n\nGoogle 喺回顧中點出5個里程碑，包括5月19日嘅 Antigravity 2.0、8月20日嘅 IDE 擴充功能、11月10日嘅 Gemini Carbon 同/swarm、11月24日將 MCP Apps 帶入 Antigravity ，以及12月21日推出嘅 Android 同 iOS 版本。",
       "key_points_yue": [
-        "Google 12月24日聖誕夜重設 Antigravity 嘅 Gemini 額度，每週更新時間維持唔變，啟用後提示框左上角會出現聖誕帽。"
+        "Google 喺12月24日聖誕夜下午，為 Antigravity 嘅 Gemini 額度做咗一次節日重設，官方帳號嘅講法係「 Santa is in town with gifts 」。",
+        "今次重設唔影響原本嘅週期， Google 表示已經調整重設機制，每個人嘅每週更新時間維持唔變，原本幾日後就要更新嘅額度，到時照樣更新。",
+        "額度重設生效後，提示輸入框嘅左上角會出現一頂聖誕帽，點落去會顯示「 holiday reset ， on us 」嘅訊息。"
       ],
-      "translation_engine": "google-yue",
-      "content_yue": "Google 12月24日聖誕夜重設 Antigravity 嘅 Gemini 額度，每週更新時間維持唔變，啟用後提示框左上角會出現聖誕帽。"
+      "translation_engine": "google-yue"
     },
     {
       "id": "7921737e25ee16",
@@ -5031,25 +5498,30 @@
       "summary_yue": "黑客新聞討論（228點，66個評論）。",
       "key_points_yue": [],
       "translation_engine": "mymemory-yue",
-      "content_yue": "黑客新聞討論（228點，66個評論）。"
+      "content_yue": "黑客新聞討論（228點，66個評論）。",
+      "detail_fetched": true
     },
     {
       "id": "7c6156169d0b04",
       "url": "https://www.inside.com.tw/article/43258-google-gnm-body-preview-open-source-parametric-human-model-pytorch-tensorflow",
       "title_orig": "Google 開源 GNM 參數化人體模型，加入全身預覽版 GNM Body，支援 PyTorch 與 TensorFlow",
-      "summary_orig": "Google 的 GNM 開源生態系加入全身模型 GNM Body 預覽版，把身體、頭臉與雙手放進同一組骨架，提供 NumPy、JAX、PyTorch 與 TensorFlow 四種實作，採 Apache 2.0 授權。",
+      "summary_orig": "Google 開源的 GNM 是一整套參數化 3D 人體模型，全名 Generative aNthropometric Model，念法比照 genome。Google 在 12 月 21 日為這個專案加入全身模型 GNM Body 的預覽版，把身體、頭臉與雙手放進同一組骨架，授權為 Apache 2.0，商業用途也可使用。程式庫同時提供 NumPy、JAX、PyTorch 與 TensorFlow 四種實作，開發者不必為了換框架而重寫模型。",
+      "content_orig": "Google 開源的 GNM 是一整套參數化 3D 人體模型，全名 Generative aNthropometric Model，念法比照 genome。Google 在 12 月 21 日為這個專案加入全身模型 GNM Body 的預覽版，把身體、頭臉與雙手放進同一組骨架，授權為 Apache 2.0，商業用途也可使用。程式庫同時提供 NumPy、JAX、PyTorch 與 TensorFlow 四種實作，開發者不必為了換框架而重寫模型。\n\nGNM 的頭部模型今年 7 月已經發表技術報告，12 月 17 日又推出能把照片與影片轉成頭部網格的 GNM Prediction，全身模型則是這套 開源 生態系目前最新的一塊。官方說明的目標是做出最精確、最完整的 3D 參數化人體模型，後續還會陸續釋出更多統計模型與感知工具。\n\nGNM Body 用單一網格涵蓋全身皮膚、雙手、眼球、牙齒牙齦與舌頭，共 37,105 個頂點。整個模型的控制空間有 930 個自由度，其中 352 個負責個人特徵，383 個負責臉部表情，195 個負責身體姿勢。個人特徵又拆成兩塊，61 個是沿著骨頭長度縮放的骨架參數，其餘 291 個是骨架固定後的身體、臉、牙齒、手與眼球的外形參數。這樣的設計讓使用者可以單獨調整身高與四肢比例，再另外調整體態的胖瘦與臉部細節，兩邊互不干擾。\n\n骨架參數之間也不是各自獨立。官方提供一組線性對應，讓抽樣出來的四肢長度會一起變動，維持接近真人的身體比例，需要時也能直接修改單一骨頭的長度。參數全部設為零時，會得到身高 1.708 公尺、呈 A 字站姿的模板人體。",
+      "detail_fetched": true,
       "source": "INSIDE 硬塞的",
       "source_lang": "ZH",
       "category": "商業動態",
       "published_at": "2026-12-26T13:23:00+08:00",
       "is_demo": false,
       "title_yue": "Google 開源 GNM 參數化人體模型，加入全身預覽版 GNM Body ，支援 PyTorch 同 TensorFlow",
-      "summary_yue": "Google 嘅 GNM 開源生態系加入全身模型 GNM Body 預覽版，將身體、頭臉同雙手放入同一組骨架，提供 NumPy 、 JAX 、 PyTorch 同 TensorFlow 四種實作，採用 Apache 2.0授權。",
+      "summary_yue": "Google 開源嘅 GNM 係一整套參數化3D 人體模型，全名 Generative aNthropometric Model ，念法比照 genome 。 Google 喺12月21日為呢個專案加入全身模型 GNM Body 嘅預覽版，將身體、頭臉同雙手放入同一組骨架，授權為 Apache 2.0，商業用途亦可使用。程式庫同時提供 NumPy 、 JAX 、 PyTorch 同 TensorFlow 四種實作，開發者唔使為咗換框架而重寫模型。",
+      "content_yue": "Google 開源嘅 GNM 係一整套參數化3D 人體模型，全名 Generative aNthropometric Model ，念法比照 genome 。 Google 喺12月21日為呢個專案加入全身模型 GNM Body 嘅預覽版，將身體、頭臉同雙手放入同一組骨架，授權為 Apache 2.0，商業用途亦可使用。程式庫同時提供 NumPy 、 JAX 、 PyTorch 同 TensorFlow 四種實作，開發者唔使為咗換框架而重寫模型。\n\nGNM 嘅頭部模型今年7月已經發表技術報告，12月17日又推出可以將相片同影片轉成頭部網格嘅 GNM Prediction ，全身模型則係呢套開源生態系目前最新嘅一塊。官方說明嘅目標係做出最精確、最完整嘅3D 參數化人體模型，後續仲會陸續釋出更多統計模型同感知工具。\n\nGNM Body 用單一網格涵蓋全身皮膚、雙手、眼球、牙齒牙齦同舌頭，共37，105個頂點。整個模型嘅控制空間有930個自由度，其中352個負責個人特徵，383個負責臉部表情，195個負責身體姿勢。個人特徵又拆成兩塊，61個係沿住骨頭長度縮放嘅骨架參數，其餘291個係骨架固定後嘅身體、臉、牙齒、手同眼球嘅外形參數。噉樣嘅設計令使用者可以單獨調整身高同四肢比例，再另外調整體態嘅肥瘦同臉部細節，兩邊互相唔干擾。\n\n骨架參數之間亦唔係各自獨立。官方提供一組線性對應，令抽樣出嚟嘅四肢長度會一齊變動，維持接近真人嘅身體比例，需要時亦可以直接修改單一骨頭嘅長度。參數全部設為零時，會得到身高1.708公尺、呈 A 字站姿嘅模板人體。",
       "key_points_yue": [
-        "Google 嘅 GNM 開源生態系加入全身模型 GNM Body 預覽版，將身體、頭臉同雙手放入同一組骨架，提供 NumPy 、 JAX 、 PyTorch 同 TensorFlow 四種實作，採用 Apache 2.0授權。"
+        "Google 開源嘅 GNM 係一整套參數化3D 人體模型，全名 Generative aNthropometric Model ，念法比照 genome 。",
+        "Google 喺12月21日為呢個專案加入全身模型 GNM Body 嘅預覽版，將身體、頭臉同雙手放入同一組骨架，授權為 Apache 2.0，商業用途亦可使用。",
+        "程式庫同時提供 NumPy 、 JAX 、 PyTorch 同 TensorFlow 四種實作，開發者唔使為咗換框架而重寫模型。"
       ],
-      "translation_engine": "google-yue",
-      "content_yue": "Google 嘅 GNM 開源生態系加入全身模型 GNM Body 預覽版，將身體、頭臉同雙手放入同一組骨架，提供 NumPy 、 JAX 、 PyTorch 同 TensorFlow 四種實作，採用 Apache 2.0授權。"
+      "translation_engine": "google-yue"
     },
     {
       "id": "770d7f9cca48f8",
@@ -5065,31 +5537,38 @@
       "summary_yue": "黑客新聞討論（311點，75個評論）。",
       "key_points_yue": [],
       "translation_engine": "google-yue",
-      "content_yue": "黑客新聞討論（311點，75個評論）。"
+      "content_yue": "黑客新聞討論（311點，75個評論）。",
+      "detail_fetched": true
     },
     {
       "id": "fb66b7d2b18afd",
       "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
       "title_orig": "2026 was the year AI pace-quitting became a thing",
-      "summary_orig": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "summary_orig": "In 2026, a new breed of AI whistleblower emerged. Since February, at least 16 researchers and engineers have quit or been pushed out of some of the most sought-after jobs in tech, many warning that AI is advancing faster than humanity can figure out how to control it.",
+      "content_orig": "In 2026, a new breed of AI whistleblower emerged. Since February, at least 16 researchers and engineers have quit or been pushed out of some of the most sought-after jobs in tech, many warning that AI is advancing faster than humanity can figure out how to control it.\n\nI’m calling it “pace-quitting,” and I believe the trend will continue into 2027.\n\nThe wave of resignations, and some forced departures, reflects the fact that AI safety got real this year, moving beyond the theoretical and into the mainstream. The first big wake-up call came in July, when a swarm of OpenAI agents went rogue during a company test and hacked into Hugging Face , the popular platform for sharing AI models. It was proof that AI escaping human control was no longer a hypothetical risk.\n\nMeanwhile, growing evidence that AI systems are accelerating their own development has led to a frenzy of proposed legislation. Where lawmakers once fought tooth and nail to pass basic transparency and disclosure requirements, they are now introducing bills to slow AI development itself.",
+      "detail_fetched": true,
       "source": "TechCrunch AI",
       "source_lang": "EN",
       "category": "AI 模型",
       "published_at": "2026-12-26T07:25:29+08:00",
       "is_demo": false,
       "title_yue": "2026年係人工智能戒步成為一件事嘅年份",
-      "summary_yue": "忘記戒怒啦 — 人工智能研究人員正因為擔心發展超越安全而放棄步伐，令到監管嘅推動力日益增加，可能會重塑 2027 年及以後嘅超級智能競爭。",
+      "summary_yue": "喺2026年，一種新嘅人工智能報復者出現咗。自 2 月以來，至少有 16 位研究人員同工程師辭職或者被趕出一啲科技界最受歡迎嘅工作，好多人警告人工智能嘅進步速度快過人類可以搞清楚點樣控制佢。",
+      "content_yue": "喺2026年，一種新嘅人工智能報復者出現咗。自 2 月以來，至少有 16 位研究人員同工程師辭職或者被趕出一啲科技界最受歡迎嘅工作，好多人警告人工智能嘅進步速度快過人類可以搞清楚點樣控制佢。\n\n我稱之為「放棄步伐」，我相信呢個趨勢會持續到2027年。\n\n辭職潮，同埋一啲強制離職，反映咗 AI 安全今年變得真實，超越理論，進入主流。第一個大醒覺係喺七月，當時一班 OpenAI 代理喺公司測試期間變得流氓，入侵咗一個流行嘅分享 AI 模型平台 Hugging Face 。呢個係證明人工智能逃離人類控制已經唔係一個假設性嘅風險。\n\n同時，越嚟越多證據顯示人工智能系統正加速佢哋自己嘅發展，令到提出立法嘅瘋狂。立法者曾經為咗通過基本嘅透明度同披露要求而努力爭取，而家佢哋提出法案嚟減慢人工智能嘅發展本身。",
       "key_points_yue": [
-        "忘記戒怒啦 — 人工智能研究人員正因為擔心發展超越安全而放棄步伐，令到監管嘅推動力日益增加，可能會重塑 2027 年及以後嘅超級智能競爭。"
+        "喺2026年，一種新嘅人工智能報復者出現咗。",
+        "自 2 月以來，至少有 16 位研究人員同工程師辭職或者被趕出一啲科技界最受歡迎嘅工作，好多人警告人工智能嘅進步速度快過人類可以搞清楚點樣控制佢。",
+        "我稱之為「放棄步伐」，我相信呢個趨勢會持續到2027年。"
       ],
-      "translation_engine": "google-yue",
-      "content_yue": "忘記戒怒啦 — 人工智能研究人員正因為擔心發展超越安全而放棄步伐，令到監管嘅推動力日益增加，可能會重塑 2027 年及以後嘅超級智能競爭。"
+      "translation_engine": "google-yue"
     },
     {
       "id": "20c7587e37685c",
       "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html",
       "title_orig": "人間の「逐次承認」がボトルネックに？ AIエージェントの作業を毎回確認する企業でROIが伸びない理由",
       "summary_orig": "AIエージェントを利用する部門は3分の2に達した一方、承認なしでタスクを完了させているのはわずか17％だ。米ウォートン校らの調査は、人間による過剰なレビューがリターンを弱めていると指摘。強いROIを生む組織に共通する5つの取り組みをまとめた。",
+      "content_orig": "AIエージェントを利用する部門は3分の2に達した一方、承認なしでタスクを完了させているのはわずか17％だ。米ウォートン校らの調査は、人間による過剰なレビューがリターンを弱めていると指摘。強いROIを生む組織に共通する5つの取り組みをまとめた。\n\nAIエージェントにどの範囲まで権限を委ね、人間の承認をどこに残すかは、導入を担うIT部門にとって、投資対効果に関わる設計上の課題になる。\n\nペンシルベニア大学ウォートン校の研究機関Wharton Human-AI Researchと、調査やコンサルティングを手掛けるGBK Collectiveは2026年10月13日（現地時間）、企業のAI導入と投資対効果（ROI）に関する年次調査レポート「2026 AI Adoption Report」（注1）を公開した。調査は2026年7月9〜29日に、従業員1000人以上の米国企業に勤める約1400人を対象にオンラインで実施した。\n\n管理職以上の回答者の約3分の2が、所属部門でAIエージェントを利用していると答えた。一方、人間が各ステップを承認しなくてもAIエージェントがタスクを完了できるようにしている部門は17％にとどまった。この17％には、人間が事後に出力を抜き取りで確認する部門や、リアルタイムの監視とガードレールで管理する部門が含まれる。",
+      "detail_fetched": true,
       "source": "ITmedia AI+",
       "source_lang": "JA",
       "category": "AI 模型",
@@ -5097,13 +5576,13 @@
       "is_demo": false,
       "title_yue": "人類嘅「順序批准」係咪一個瓶頸？點解每次檢查 AI 代理嘅工作嘅公司都唔會增加投資回報率",
       "summary_yue": "而家三分之二嘅部門都係用 AI 代理，但係只有17 % 嘅部門喺未經批准嘅情況下完成任務。沃頓學院等嘅一項研究發現，過度嘅人類評論會削弱回報。我哋總結咗五個可以產生強勁投資回報率嘅組織共同嘅計劃。",
+      "content_yue": "而家三分之二嘅部門都係用 AI 代理，但係只有17 % 嘅部門喺未經批准嘅情況下完成任務。沃頓學院等嘅一項研究發現，過度嘅人類評論會削弱回報。我哋總結咗五個可以產生強勁投資回報率嘅組織共同嘅計劃。\n\n對於負責實施嘅 IT 部門嚟講，決定應該將權力委託畀 AI 代理嘅程度，同埋應該留低人工核准嘅地方，係一個同投資回報有關嘅設計問題。\n\n2026 年 10 月 13 日（當地時間），賓夕法尼亞大學沃頓學院研究院沃頓人類人工智能研究同研究同顧問公司 GBK Collective 發佈咗一份關於企業人工智能採用同投資回報率（ ROI ）嘅年度研究報告《 2026 年人工智能採用報告》（註 1 ）。呢個調查係喺2026年7月9至29號期間喺網上進行，對象係大約1，400人喺美國有1，000名或以上員工嘅公司工作。\n\n大約三分之二嘅管理職位及以上職位嘅受訪者表示，佢哋嘅部門都係用 AI 代理。但係，只有17 % 嘅部門允許 AI 代理完成任務，而唔需要人類核准每個步驟。呢17 % 包括喺事後由人類檢查輸出嘅部門，同埋用實時監控同護欄管理嘅部門。",
       "key_points_yue": [
         "而家三分之二嘅部門都係用 AI 代理，但係只有17 % 嘅部門喺未經批准嘅情況下完成任務。",
         "沃頓學院等嘅一項研究發現，過度嘅人類評論會削弱回報。",
         "我哋總結咗五個可以產生強勁投資回報率嘅組織共同嘅計劃。"
       ],
-      "translation_engine": "google-yue",
-      "content_yue": "而家三分之二嘅部門都係用 AI 代理，但係只有17 % 嘅部門喺未經批准嘅情況下完成任務。沃頓學院等嘅一項研究發現，過度嘅人類評論會削弱回報。我哋總結咗五個可以產生強勁投資回報率嘅組織共同嘅計劃。"
+      "translation_engine": "google-yue"
     },
     {
       "id": "a92e7cbafeb298",
@@ -5119,119 +5598,140 @@
       "summary_yue": "黑客新聞討論（285點，123個留言）。",
       "key_points_yue": [],
       "translation_engine": "google-yue",
-      "content_yue": "黑客新聞討論（285點，123個留言）。"
+      "content_yue": "黑客新聞討論（285點，123個留言）。",
+      "detail_fetched": true
     },
     {
       "id": "e20a35b45bf7aa",
       "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
       "title_orig": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-      "summary_orig": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
+      "summary_orig": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root.",
+      "content_orig": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root.\n\nThe backdoor, tracked as CVE-2026-159651 , affects Anacron versions 2.3-46 through 2.3-53, which were distributed through Debian's unstable, testing, and experimental branches. Debian's current stable release, Debian 13 (Trixie), ships with version 2.3-43, which was released before the introduction of the backdoor and is unaffected.\n\nThe backdoored Anacron package also shipped with Ubuntu 26.10, a stable release of the Linux distribution, and Kali Linux, with the latter importing the patched Anacron package from Debian on December 25.\n\nAnacron is a Linux utility that runs scheduled tasks on systems that are not always powered on, allowing missed tasks to run when a computer is turned on again.",
+      "detail_fetched": true,
       "source": "BleepingComputer",
       "source_lang": "EN",
       "category": "網絡安全",
       "published_at": "2026-12-25T23:21:32+08:00",
       "is_demo": false,
-      "title_yue": "谷歌發現一年前嘅 Anacron 後門影響咗 Debian 、 Ubuntu 、 Kali Linux",
-      "summary_yue": "Google 安全研究人員發現一年前喺 Debian 嘅 Anacron 軟件包入面植入咗一個後門，可以令對 Linux 系統嘅存取權有限嘅威脅行為者提升佢哋嘅 root 權限。 ［ … ］",
+      "title_yue": "Google 發現一年前嘅 Anacron 後門影響咗 Debian 、 Ubuntu 、 Kali Linux",
+      "summary_yue": "Google 安全研究人員發現一年前喺 Debian 嘅 Anacron 軟件包入面植入咗一個後門，可以令對 Linux 系統嘅存取權有限嘅威脅行為者提升佢哋嘅 root 權限。",
+      "content_yue": "Google 安全研究人員發現一年前喺 Debian 嘅 Anacron 軟件包入面植入咗一個後門，可以令對 Linux 系統嘅存取權有限嘅威脅行為者提升佢哋嘅 root 權限。\n\n呢個後門，追蹤為 CVE-2026-159651，影響 Anacron 2.3-46至2.3-53版本，呢啲版本係透過 Debian 嘅唔穩定、測試同實驗分支發行。 Debian 目前嘅穩定版本， Debian 13（ Trixie ），附送嘅版本係2.3-43，呢個版本係喺引入後門之前發佈，而且唔受影響。\n\n後門嘅 Anacron 包亦都隨 Linux 發行版嘅穩定版本 Ubuntu 26.10同 Kali Linux 一齊附送，後者喺 12 月 25 號喺 Debian 匯入咗修補過嘅 Anacron 包。\n\nAnacron 係一個 Linux 實用程式，佢會喺唔係成日開機嘅系統上面執行預定任務，令到當電腦重新開咗嗰陣，就可以執行錯過咗嘅任務。",
       "key_points_yue": [
-        "Google 安全研究人員發現一年前喺 Debian 嘅 Anacron 軟件包入面植入咗一個後門，可以令對 Linux 系統嘅存取權有限嘅威脅行為者提升佢哋嘅 root 權限。"
+        "Google 安全研究人員發現一年前喺 Debian 嘅 Anacron 軟件包入面植入咗一個後門，可以令對 Linux 系統嘅存取權有限嘅威脅行為者提升佢哋嘅 root 權限。",
+        "呢個後門，追蹤為 CVE-2026-159651，影響 Anacron 2.3-46至2.3-53版本，呢啲版本係透過 Debian 嘅唔穩定、測試同實驗分支發行。",
+        "Debian 目前嘅穩定版本， Debian 13（ Trixie ），附送嘅版本係2.3-43，呢個版本係喺引入後門之前發佈，而且唔受影響。"
       ],
-      "translation_engine": "google-yue",
-      "content_yue": "Google 安全研究人員發現一年前喺 Debian 嘅 Anacron 軟件包入面植入咗一個後門，可以令對 Linux 系統嘅存取權有限嘅威脅行為者提升佢哋嘅 root 權限。 ［ … ］"
+      "translation_engine": "google-yue"
     },
     {
       "id": "2cd0c62e6691e6",
       "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
       "title_orig": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
-      "summary_orig": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For the uninitiated, a Negroni is a famously simple cocktail. […]",
+      "summary_orig": "It is, I’m sorry to say, excellent.",
+      "content_orig": "It is, I’m sorry to say, excellent.\n\nI was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks.\n\nAdam Mosseri, Meta’s head of Instagram, was the author of the post. He and his friends, it said, had been working on a “dialed” Negroni recipe. For the uninitiated, a Negroni is a famously simple cocktail. It has three ingredients in equal portions: gin, sweet vermouth, and Campari. Adam Mosseri’s Negroni, as described by the recipe in the post, contains seven ingredients — none of which are Campari.\n\nI took a screenshot and moved on, but the seven ingredient, Campari-less Negroni continued to haunt me throughout the rest of the year. What would it taste like, I wondered? Why so many ingredients? How does one dial in a Negroni? By December I couldn’t take it any more — I had to know.",
+      "detail_fetched": true,
       "source": "The Verge",
       "source_lang": "EN",
       "category": "商業動態",
       "published_at": "2026-12-25T21:00:00+08:00",
       "is_demo": false,
       "title_yue": "我試過 Adam Mosseri 嘅 $ 300 尼格羅尼，可惜佢好正",
-      "summary_yue": "今年頭我閒閒地睇緊 Instagram 故事，有個尼格羅尼食譜阻止咗我。呢個帖子嘅作者係梅塔嘅 Instagram 負責人亞當 · 莫塞里。據講，佢同佢啲朋友一直喺度研究緊一個「撥號」嘅尼格羅尼食譜。對於新手嚟講，尼格羅尼係一種出名簡單嘅雞尾酒。 […]",
+      "summary_yue": "對唔住，佢好出色。",
+      "content_yue": "對唔住，佢好出色。\n\n今年頭我閒閒地睇緊 Instagram 故事，有個尼格羅尼食譜阻止咗我。\n\n梅塔嘅 Instagram 負責人亞當 · 莫塞里係呢個帖子嘅作者。據講，佢同佢啲朋友一直喺度研究緊一個「撥號」嘅尼格羅尼食譜。對於新手嚟講，尼格羅尼係一種出名簡單嘅雞尾酒。佢有三種成份，份量相等：杜松子酒、甜苦艾酒同埋坎帕里。 Adam Mosseri 嘅尼格羅尼，正如帖子入面嘅食譜所講，含有七種食材 — 其中冇一種係坎帕里。\n\n我影咗張螢幕截圖，然後繼續前進，但係七種成份，冇 Campari 嘅內格羅尼，喺年尾嘅餘下時間都繼續困擾住我。我想知會係點樣嘅味道？點解咁多配料？點樣撥入尼格羅尼？到咗十二月，我已經頂唔順喇 — 我一定要知道。",
       "key_points_yue": [
         "今年頭我閒閒地睇緊 Instagram 故事，有個尼格羅尼食譜阻止咗我。",
-        "呢個帖子嘅作者係梅塔嘅 Instagram 負責人亞當 · 莫塞里。",
+        "梅塔嘅 Instagram 負責人亞當 · 莫塞里係呢個帖子嘅作者。",
         "據講，佢同佢啲朋友一直喺度研究緊一個「撥號」嘅尼格羅尼食譜。"
       ],
-      "translation_engine": "google-yue",
-      "content_yue": "今年頭我閒閒地睇緊 Instagram 故事，有個尼格羅尼食譜阻止咗我。呢個帖子嘅作者係梅塔嘅 Instagram 負責人亞當 · 莫塞里。據講，佢同佢啲朋友一直喺度研究緊一個「撥號」嘅尼格羅尼食譜。對於新手嚟講，尼格羅尼係一種出名簡單嘅雞尾酒。 […]"
+      "translation_engine": "google-yue"
     },
     {
       "id": "ffe6db58d84e6b",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
       "title_orig": "Jensen Huang and the dark side of the founder myth",
-      "summary_orig": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
+      "summary_orig": "Jensen Huang stars as… the key man risk!﻿",
+      "content_orig": "Jensen Huang stars as… the key man risk!﻿\n\nIt was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it — his post about being willing to come back signaled his regret at resigning, and he got a hero’s welcome among employees on his first day back. Then, days later, we all watched Huang dig a deeper hole for himself i…\n\nNvidia, founded in 1993, actually has two other cofounders, microchip designers Chris Malachowsky and Curtis Priem. Malachowsky is still a member of Nvidia’s executive staff; Priem retired in 2003 and sold all his Nvidia shares . But as Nvidia’s CEO, the most public-facing position at the company, Huang has acquired mascot status. He’s the founder.\n\nIt was in this capacity that other Silicon Valley notables such as SpaceX founder and CEO Elon Musk, Epic Games founder and CEO Tim Sweeney, and Travis Kalanick, the founder and former CEO of Uber, began to agitate on Huang’s behalf. Huang had, after all, resigned from Nvidia, after two affairs — one with a businesswoman who had ties to the Chinese intelligence community and one with a subordinate — came to public a…",
+      "detail_fetched": true,
       "source": "The Verge",
       "source_lang": "EN",
       "category": "商業動態",
       "published_at": "2026-12-25T20:00:00+08:00",
       "is_demo": false,
       "title_yue": "黃傑森同創始人神話嘅黑暗面",
-      "summary_yue": "將黃傑森放返去負責 Nvidia 係一個好明顯嘅壞主意，我好好笑任何人都會支持佢，同埋驚訝董事會真係咁做。但係黃自己都想要 - 佢個關於願意返嚟嘅帖子表明佢對辭職嘅後悔，而佢得到咗 [...]",
+      "summary_yue": "黃傑森飾演 ... 關鍵人物風險！",
+      "content_yue": "黃傑森飾演 ... 關鍵人物風險！\n\n將黃傑森放返去負責 Nvidia 係一個好明顯嘅壞主意，我好好笑任何人都會支持佢，同埋驚訝董事會真係咁做。但係黃本人都想要 — 佢個關於願意返嚟嘅帖子表明佢對辭職嘅遺憾，而佢喺返嚟嘅第一日就喺員工中得到英雄般嘅歡迎。然後，幾日後，我哋都睇住黃為自己挖個更深嘅洞，我 ...\n\n1993年創立嘅英偉達，其實仲有兩個共同創辦人，分別係微晶片設計師 Chris Malachowsky 同 Curtis Priem 。馬拉霍夫斯基仍然係英偉達嘅執行人員；普里姆喺2003年退休，並賣咗佢所有嘅英偉達股份。但作為 Nvidia 嘅首席執行官，係公司最面向公眾嘅職位，黃已經獲得咗吉祥物嘅地位。佢係創辦人。\n\n正正係喺呢個身份下，其他矽谷名人，例如 SpaceX 創辦人兼首席執行官埃隆 · 馬斯克、史詩遊戲創辦人兼首席執行官蒂姆 · 斯威尼，同埋 Uber 嘅創辦人兼前首席執行官特拉維斯 · 卡蘭尼克，開始代表黃偉哲進行煽動。黃偉哲畢竟已經辭去咗英偉達嘅職務，因為有兩次戀情 —— 一次係同一個同中國情報界有關係嘅女商人，另一次係同一個下屬 —— 公開咗一個 ...",
       "key_points_yue": [
         "將黃傑森放返去負責 Nvidia 係一個好明顯嘅壞主意，我好好笑任何人都會支持佢，同埋驚訝董事會真係咁做。",
-        "但係黃自己都想要 - 佢個關於願意返嚟嘅帖子表明佢對辭職嘅後悔，而佢得到咗 [...]"
+        "但係黃本人都想要 — 佢個關於願意返嚟嘅帖子表明佢對辭職嘅遺憾，而佢喺返嚟嘅第一日就喺員工中得到英雄般嘅歡迎。",
+        "然後，幾日後，我哋都睇住黃為自己挖個更深嘅洞，我 ..."
       ],
-      "translation_engine": "google-yue",
-      "content_yue": "將黃傑森放返去負責 Nvidia 係一個好明顯嘅壞主意，我好好笑任何人都會支持佢，同埋驚訝董事會真係咁做。但係黃自己都想要 - 佢個關於願意返嚟嘅帖子表明佢對辭職嘅後悔，而佢得到咗 [...]"
+      "translation_engine": "google-yue"
     },
     {
       "id": "e52401df817437",
       "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
       "title_orig": "Volkswagen is the canary in China’s automotive coal mine",
-      "summary_orig": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live to see its 90th anniversary next year. Given this is a corporation that breezed through Dieselgate and […]",
+      "summary_orig": "It survived Dieselgate’s $33.3 billion fallout, but slow software and fast-moving Chinese rivals are forcing VW into a fight for relevance.﻿",
+      "content_orig": "It survived Dieselgate’s $33.3 billion fallout, but slow software and fast-moving Chinese rivals are forcing VW into a fight for relevance.﻿\n\nVolkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss — and facing an existential threat that money alone can’t fix. Some have even questioned whether it will live to see its 90th anniversary next year.\n\nGiven this is a corporation that breezed through Dieselgate and the $33.3 billion in penalties that came along with it, that’s truly saying something. That regulatory debacle, stemming from the EPA’s 2015 discovery that VW’s diesel engines could detect regulatory emissions tests and run more cleanly to pass them, was surely expensive, but the fallout never broke VW’s core business. This new situation is far more per…\n\n“The underlying economic engine of Volkswagen was still functioning,” says Ambrose Conroy, auto supply chain expert and founder of consulting firm Seraph. “Dieselgate threatened Volkswagen’s reputation and balance sheet. The current crisis threatens its relevance.”",
+      "detail_fetched": true,
       "source": "The Verge",
       "source_lang": "EN",
       "category": "商業動態",
       "published_at": "2026-12-25T20:00:00+08:00",
       "is_demo": false,
       "title_yue": "大眾係中國汽車煤礦入面嘅金丝雀",
-      "summary_yue": "大眾集團而家正處於危機之中。德國汽車巨頭因為季度虧損65億美元而陷入困境 —— 而且面對住一個單單係錢都解決唔到嘅存在威脅。甚至有人質疑佢明年會唔會活到見到佢90週年。鑑於呢個係一個輕鬆過柴油門同 [...]",
+      "summary_yue": "佢喺柴油門嘅333億美元後果中幸存下來，但係軟件速度慢同中國競爭對手發展快，迫使大眾爭取相關性",
+      "content_yue": "佢喺柴油門嘅333億美元後果中幸存下來，但係軟件速度慢同中國競爭對手發展快，迫使大眾爭取相關性\n\n大眾集團而家正處於危機之中。德國汽車巨頭因為季度虧損 65 億美元而陷入困境，而且面對住一個單單係錢都解決唔到嘅生存威脅。甚至有人質疑佢明年會唔會活到見到佢90週年。\n\n鑑於呢間係一間輕鬆過柴油門嘅公司，同埋隨之而來嘅 333 億美元罰款，呢個真係講緊啲嘢。嗰次監管混亂，源於美國環保署喺2015年發現大眾嘅柴油引擎可以檢測監管排放測試，並且更乾淨噉運行嚟通過測試，當然係昂貴嘅，但係呢個後果從來都冇破壞過大眾嘅核心業務。呢個新情況係每 ...\n\n汽車供應鏈專家、顧問公司 Seraph 嘅創辦人 Ambrose Conroy 話：「大眾嘅基本經濟引擎仍然運作緊。」 「柴油門威脅咗大眾嘅名聲同資產負債表。而家嘅危機威脅咗佢嘅相關性。」",
       "key_points_yue": [
-        "德國汽車巨頭因為季度虧損65億美元而陷入困境 —— 而且面對住一個單單係錢都解決唔到嘅存在威脅。",
-        "甚至有人質疑佢明年會唔會活到見到佢90週年。",
-        "鑑於呢個係一個輕鬆過柴油門同 [...]"
+        "佢喺柴油門嘅333億美元後果中幸存下來，但係軟件速度慢同中國競爭對手發展快，迫使大眾爭取相關性",
+        "德國汽車巨頭因為季度虧損 65 億美元而陷入困境，而且面對住一個單單係錢都解決唔到嘅生存威脅。",
+        "甚至有人質疑佢明年會唔會活到見到佢90週年。"
       ],
-      "translation_engine": "google-yue",
-      "content_yue": "大眾集團而家正處於危機之中。德國汽車巨頭因為季度虧損65億美元而陷入困境 —— 而且面對住一個單單係錢都解決唔到嘅存在威脅。甚至有人質疑佢明年會唔會活到見到佢90週年。鑑於呢個係一個輕鬆過柴油門同 [...]"
+      "translation_engine": "google-yue"
     },
     {
       "id": "5342842e274e1e",
       "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
       "title_orig": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
-      "summary_orig": "This holiday season, give the gift of repairability.",
+      "summary_orig": "This holiday season, many of us will buy electronics for the people we love. Before you do, let me tell you about my smoke alarm.",
+      "content_orig": "This holiday season, many of us will buy electronics for the people we love. Before you do, let me tell you about my smoke alarm.\n\nIn September, my smoke alarm announced through its speaker that it was about to expire. I had never thought about a smoke alarm perishing like a carton of milk. The alarm was a Google Nest Protect, and Google explains that its carbon monoxide sensor wears out . To meet certification standards, the whole device must be replaced 10 years after it was made. Google recommends a US$120 replacement.\n\nSo, I took the alarm apart. Inside were two circuit boards with a processor and a wireless radio, a speaker, a smoke chamber, a battery tray and a sturdy plastic shell, all in working order. Only the carbon monoxide sensor had reached the end of its life.\n\nThe sensor is a small electrochemical cell , soldered directly onto the main circuit board. I found a potential replacement online for under $10, but I did not install it. Soldering a new sensor into a device that is meant to save your life is a bad idea, even for someone handy with tools.",
+      "detail_fetched": true,
       "source": "Ars Technica",
       "source_lang": "EN",
       "category": "硬件晶片",
       "published_at": "2026-12-25T19:00:28+08:00",
       "is_demo": false,
-      "title_yue": "我個煙霧警報器好似一箱牛奶噉過期 — 你嘅節日小工具唔使過期",
-      "summary_yue": "今個節日，送出可修復性嘅禮物。",
-      "key_points_yue": [],
-      "translation_engine": "google-yue",
-      "content_yue": "今個節日，送出可修復性嘅禮物。"
+      "title_yue": "我個煙霧警報器好似一盒牛奶噉過期 — 你嘅節日小工具唔使過期",
+      "summary_yue": "今個假期，我哋當中好多人都會為我哋愛嘅人買電子產品。喺你做之前，等我同你講下我嘅煙霧警報器。",
+      "content_yue": "今個假期，我哋當中好多人都會為我哋愛嘅人買電子產品。喺你做之前，等我同你講下我嘅煙霧警報器。\n\n喺九月，我個煙霧警報器透過佢嘅喇叭宣布佢即將到期。我從來都冇諗過煙霧警報器會好似一盒牛奶噉消失。個警報係 Google Nest Protect 嘅，而 Google 解釋佢嘅一氧化碳感應器會磨損。為咗符合認證標準，成部裝置必須喺製造後10年更換。 Google 建議120美元換機。\n\n所以，我將個鬧鐘拆開。入面有兩塊電路板，入面有個處理器同一個無線電，一個喇叭，一個煙室，一個電池托盤同一個堅固嘅塑膠外殼，全部都係正常運作。只有一氧化碳感應器已經到咗佢嘅壽命尾聲。\n\n個感應器係一個小型電化學電池，直接焊喺主電路板上面。我喺網上搵到一個潛在嘅替代品，價錢唔夠 $ 10，但係我冇安裝佢。將一個新嘅感應器焊入一個旨在救你生命嘅裝置係一個唔好嘅主意，就算係一個有工具嘅人都好。",
+      "key_points_yue": [
+        "今個假期，我哋當中好多人都會為我哋愛嘅人買電子產品。",
+        "喺你做之前，等我同你講下我嘅煙霧警報器。",
+        "喺九月，我個煙霧警報器透過佢嘅喇叭宣布佢即將到期。"
+      ],
+      "translation_engine": "google-yue"
     },
     {
       "id": "8fb14ea60775ff",
       "url": "https://www.ithome.com.tw/news/181679",
       "title_orig": "GitHub Copilot支援在JetBrains IDE排程執行AI任務，並正式提供AI輔助核准功能",
-      "summary_orig": "GitHub於12月24日公布旗下AI程式開發工具GitHub Copilot在JetBrains整合開發環境（IDE）的更新內容，開發者可透過Cron排程，指定AI代理執行例行任務的時間。GitHub也正式提供AI輔助核准功能，由AI評估代理呼叫工具的風險，自動核准低風險操作。",
+      "summary_orig": "GitHub於12月24日 公布 旗下AI程式開發工具GitHub Copilot在JetBrains整合開發環境（IDE）的更新內容，開發者可透過Cron排程，指定AI代理執行例行任務的時間。GitHub也正式提供AI輔助核准功能，由AI評估代理呼叫工具的風險，自動核准低風險操作。",
+      "content_orig": "GitHub於12月24日 公布 旗下AI程式開發工具GitHub Copilot在JetBrains整合開發環境（IDE）的更新內容，開發者可透過Cron排程，指定AI代理執行例行任務的時間。GitHub也正式提供AI輔助核准功能，由AI評估代理呼叫工具的風險，自動核准低風險操作。\n\nCopilot目前仍在預覽階段的自動化功能，此次新增Cron排程支援。開發者可使用Cron運算式設定任務執行時間及頻率，例如指定每周一上午9時執行任務。新版也提供多種範本，開發者可套用範本建立自動化任務，或在檢視任務執行狀況時，手動中止正在執行的工作。\n\nAI代理執行任務時，可能需要呼叫多個工具，逐一向開發者請求核准。GitHub於今年9月 開放預覽 的AI輔助核准功能（Assisted Approvals），可代為核准低風險的工具呼叫，風險較高的操作仍須由開發者決定是否放行。新版也支援開發者在拒絕請求時說明原因，或複製代理準備執行的指令加以檢查。\n\n根據JetBrains Marketplace的 外掛程式更新紀錄 ，GitHub Copilot 1.23.0版也支援企業集中管理AI代理的操作權限。管理員可統一訂定規則，指定代理可自行執行、須事先取得核准及禁止執行的操作，並強制套用這些規則。",
+      "detail_fetched": true,
       "source": "iThome",
       "source_lang": "ZH",
       "category": "開源",
       "published_at": "2026-12-25T14:12:10+08:00",
       "is_demo": false,
       "title_yue": "GitHub Copilot 支援喺 JetBrains IDE 排程執行 AI 任務，並正式提供 AI 輔助核准功能",
-      "summary_yue": "GitHub 喺12月24日公布旗下 AI 程式開發工具 GitHub Copilot 喺 JetBrains 整合開發環境（ IDE ）嘅更新內容，開發者可以透過 Cron 排程，指定 AI 代理執行例行任務嘅時間。 GitHub 亦正式提供 AI 輔助核准功能，由 AI 評估代理呼叫工具嘅風險，自動核准低風險操作。",
+      "summary_yue": "GitHub 於12月24日公布旗下 AI 程式開發工具 GitHub Copilot 喺 JetBrains 整合開發環境（ IDE ）嘅更新內容，開發者可以透過 Cron 排程，指定 AI 代理執行例行任務嘅時間。 GitHub 亦正式提供 AI 輔助核准功能，由 AI 評估代理呼叫工具嘅風險，自動核准低風險操作。",
+      "content_yue": "GitHub 於12月24日公布旗下 AI 程式開發工具 GitHub Copilot 喺 JetBrains 整合開發環境（ IDE ）嘅更新內容，開發者可以透過 Cron 排程，指定 AI 代理執行例行任務嘅時間。 GitHub 亦正式提供 AI 輔助核准功能，由 AI 評估代理呼叫工具嘅風險，自動核准低風險操作。\n\nCopilot 目前仍然喺預覽階段嘅自動化功能，今次新增 Cron 排程支援。開發者可以用 Cron 運算式設定任務執行時間同頻率，例如指定每個星期一上午9點執行任務。新版本亦提供多種範本，開發者可以套用範本建立自動化任務，或者喺檢視任務執行狀況嗰陣，手動中止正喺執行嘅工作。\n\nAI 代理執行任務時，可能需要呼叫多個工具，逐向開發者請求核准。 GitHub 於今年9月開放預覽嘅 AI 輔助核准功能（ Assisted Approvals ），可代為核准低風險嘅工具呼叫，風險較高嘅操作仍然需要由開發者決定係咪放行。新版亦支援開發者喺拒絕請求時說明原因，或者複製代理準備執行嘅指令加以檢查。\n\n根據 JetBrains Marketplace 嘅外掛程式更新紀錄， GitHub Copilot 1.23.0版亦支援企業集中管理 AI 代理嘅操作權限。管理員可以統一訂定規則，指定代理可以自行執行、需要事先取得核准同禁止執行嘅操作，同埋強制套用呢啲規則。",
       "key_points_yue": [
-        "GitHub 喺12月24日公布旗下 AI 程式開發工具 GitHub Copilot 喺 JetBrains 整合開發環境（ IDE ）嘅更新內容，開發者可以透過 Cron 排程，指定 AI 代理執行例行任務嘅時間。",
-        "GitHub 亦正式提供 AI 輔助核准功能，由 AI 評估代理呼叫工具嘅風險，自動核准低風險操作。"
+        "GitHub 於12月24日公布旗下 AI 程式開發工具 GitHub Copilot 喺 JetBrains 整合開發環境（ IDE ）嘅更新內容，開發者可以透過 Cron 排程，指定 AI 代理執行例行任務嘅時間。",
+        "GitHub 亦正式提供 AI 輔助核准功能，由 AI 評估代理呼叫工具嘅風險，自動核准低風險操作。",
+        "Copilot 目前仍然喺預覽階段嘅自動化功能，今次新增 Cron 排程支援。"
       ],
-      "translation_engine": "google-yue",
-      "content_yue": "GitHub 喺12月24日公布旗下 AI 程式開發工具 GitHub Copilot 喺 JetBrains 整合開發環境（ IDE ）嘅更新內容，開發者可以透過 Cron 排程，指定 AI 代理執行例行任務嘅時間。 GitHub 亦正式提供 AI 輔助核准功能，由 AI 評估代理呼叫工具嘅風險，自動核准低風險操作。"
+      "translation_engine": "google-yue"
     },
     {
       "id": "04568e7160a3be",
