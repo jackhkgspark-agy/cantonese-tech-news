@@ -32,6 +32,8 @@ CONFIG_PATH = ROOT / "config" / "sources.json"
 DATA_DIR = ROOT / "data"
 ARCHIVE_DIR = DATA_DIR / "archive"
 NEWS_PATH = DATA_DIR / "news.json"
+TRANSLATIONS_CACHE_PATH = DATA_DIR / "translations-cache.json"
+MANUAL_ENGINE_NAME = "manual-agent-batch"
 
 HK_TZ = timezone(timedelta(hours=8))
 CATEGORIES = ["AI 模型", "開發工具", "硬件晶片", "網絡安全", "商業動態", "開源"]
@@ -649,6 +651,47 @@ def merge_articles(existing: list[dict[str, Any]], incoming: list[dict[str, Any]
     return merged
 
 
+def load_manual_translations_cache() -> dict[str, dict[str, Any]]:
+    payload = load_json(TRANSLATIONS_CACHE_PATH, {})
+    if not isinstance(payload, dict):
+        return {}
+    entries = payload.get("entries")
+    if isinstance(entries, dict):
+        return {k: v for k, v in entries.items() if isinstance(v, dict)}
+    return {}
+
+
+def apply_manual_cache(articles: list[dict[str, Any]], cache_entries: dict[str, dict[str, Any]]) -> int:
+    applied = 0
+    for art in articles:
+        art_id = art.get("id")
+        entry = cache_entries.get(art_id) if art_id else None
+        if not entry:
+            continue
+        title_yue = str(entry.get("titleYue") or entry.get("title_yue") or "").strip()
+        summary_yue = str(entry.get("summaryYue") or entry.get("summary_yue") or "").strip()
+        if not title_yue or not summary_yue:
+            continue
+        art["title_yue"] = title_yue
+        art["summary_yue"] = summary_yue
+        content_yue = str(entry.get("contentYue") or entry.get("content_yue") or "").strip()
+        art["content_yue"] = content_yue or summary_yue
+        cat = str(entry.get("category") or "").strip()
+        if cat in CATEGORIES:
+            art["category"] = cat
+        src_lang = str(entry.get("sourceLang") or entry.get("source_lang") or "").strip().upper()
+        if src_lang:
+            art["source_lang"] = src_lang
+        kps = entry.get("keyPointsYue") or entry.get("key_points_yue")
+        if isinstance(kps, list):
+            kps_clean = [str(x).strip() for x in kps[:4] if str(x).strip()]
+            if kps_clean:
+                art["key_points_yue"] = kps_clean
+        art["translation_engine"] = MANUAL_ENGINE_NAME
+        applied += 1
+    return applied
+
+
 def main() -> int:
     config = load_json(CONFIG_PATH, {})
     sources = config.get("sources", [])
@@ -656,16 +699,19 @@ def main() -> int:
     archive_days = int(os.getenv("ARCHIVE_AFTER_DAYS", config.get("default_archive_days", 30)))
     max_enrich = int(os.getenv("MAX_ENRICH_PER_RUN", "16"))
 
+    manual_cache = load_manual_translations_cache()
     existing_payload = load_json(NEWS_PATH, {"articles": []})
     existing_articles = existing_payload.get("articles", [])
     existing_translated_ids = {
         a["id"]
         for a in existing_articles
         if not a.get("is_demo") and a.get("translation_engine") != "untranslated"
-    }
+    } | set(manual_cache.keys())
     retry_untranslated = [
         a for a in existing_articles
-        if not a.get("is_demo") and a.get("translation_engine") == "untranslated"
+        if not a.get("is_demo")
+        and a.get("translation_engine") == "untranslated"
+        and a.get("id") not in manual_cache
     ]
 
     fetched: list[dict[str, Any]] = []
@@ -706,6 +752,8 @@ def main() -> int:
                 a for a in existing_articles
                 if not a.get("is_demo")
                 and a["id"] not in seen_ids
+                and a["id"] not in manual_cache
+                and a.get("translation_engine") != MANUAL_ENGINE_NAME
                 and not a.get("detail_fetched")
                 and len(a.get("content_yue") or a.get("summary_yue") or "") < 260
             ],
@@ -748,6 +796,11 @@ def main() -> int:
     if not all_articles and existing_articles:
         # Keep existing demo data if network fetch returned zero items on first run
         all_articles = existing_articles
+
+    if manual_cache:
+        applied_manual = apply_manual_cache(all_articles, manual_cache)
+        if applied_manual:
+            print(f"[INFO] Preserved {applied_manual} manual-agent-batch translation(s) from {TRANSLATIONS_CACHE_PATH.name}.")
 
     # Ensure every translated article with sufficient text has bullet takeaways
     for art in all_articles:

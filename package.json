@@ -1,0 +1,12 @@
+{
+  "name": "cantonese-tech-news",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "AI・IT 廣東話日報 — zero-API-cost manual-agent-batch translation helpers",
+  "scripts": {
+    "export-untranslated": "node scripts/manual_translations.mjs export",
+    "merge-translations": "node scripts/manual_translations.mjs merge",
+    "check-translations": "node scripts/manual_translations.mjs status"
+  }
+}
